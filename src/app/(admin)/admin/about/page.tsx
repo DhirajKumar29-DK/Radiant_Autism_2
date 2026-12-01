@@ -36,11 +36,11 @@ interface AboutData {
 
 export default function AdminAboutOverviewPage() {
   const [about, setAbout] = useState<AboutData>({
-    badgeText: "ABOUT RADIANT AUTISM & SKILL CENTER",
+    badgeText: "ABOUT RADIANT AUTISM CENTER",
     imageBadge: "OAP Covered Services",
     title: "Dedicated Clinical Support for Every Child's Unique Potential",
     description:
-      "Radiant Autism & Skill Center is a multidisciplinary pediatric clinic dedicated to delivering research-backed, compassionate developmental therapies.",
+      "Radiant Autism Center is a multidisciplinary pediatric clinic dedicated to delivering research-backed, compassionate developmental therapies.",
     centerImage: "/about_center_photo.jpg",
     highlights: [
       "100% RBA Supervised Clinical Programs",
@@ -99,7 +99,7 @@ export default function AdminAboutOverviewPage() {
 
           setAbout({
             id: data.about.id,
-            badgeText: data.about.badgeText || "ABOUT RADIANT AUTISM & SKILL CENTER",
+            badgeText: data.about.badgeText || "ABOUT RADIANT AUTISM CENTER",
             imageBadge: data.about.imageBadge || "OAP Covered Services",
             title: data.about.title || "Dedicated Clinical Support for Every Child's Unique Potential",
             description: singleDesc,
@@ -519,7 +519,7 @@ export default function AdminAboutOverviewPage() {
                   type="text"
                   value={formData.badgeText}
                   onChange={(e) => setFormData((prev) => ({ ...prev, badgeText: e.target.value }))}
-                  placeholder="e.g. ABOUT RADIANT AUTISM & SKILL CENTER"
+                  placeholder="e.g. ABOUT RADIANT AUTISM CENTER"
                   className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all text-sm"
                 />
               </div>

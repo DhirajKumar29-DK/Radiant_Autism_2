@@ -282,10 +282,10 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
               <ShieldCheck className="w-6 h-6" />
             </div>
             <div>
-              <span className="text-base font-black tracking-tight text-white block">
-                RADIANT <span className="text-sky-400 font-light">CLINIC</span>
+              <span className="text-sm font-black tracking-tight text-white block leading-tight">
+                RADIANT <span className="text-sky-400 font-light">AUTISM CENTER</span>
               </span>
-              <span className="text-[10px] font-extrabold uppercase tracking-widest text-slate-400 block">
+              <span className="text-[10px] font-extrabold uppercase tracking-widest text-slate-400 block mt-0.5">
                 Admin Control
               </span>
             </div>
@@ -352,7 +352,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
             </button>
             <div className="hidden sm:block">
               <h1 className="text-sm font-black text-slate-900 uppercase tracking-wider">
-                Radiant Autism & Skill Center — Management Portal
+                Radiant Autism Center — Management Portal
               </h1>
             </div>
           </div>

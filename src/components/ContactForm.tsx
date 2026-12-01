@@ -23,6 +23,7 @@ import {
   ExternalLink,
   Copy,
 } from "lucide-react";
+import DirectEmailLink from "@/components/common/DirectEmailLink";
 
 const DEFAULT_SERVICE_OPTIONS = [
   "ABA Therapy (Applied Behavior Analysis)",
@@ -104,7 +105,7 @@ export default function ContactForm() {
 
   const handleCopyAddress = () => {
     if (typeof navigator !== "undefined" && navigator.clipboard) {
-      navigator.clipboard.writeText("Radiant Autism & Skill Center, Main Healthcare Boulevard, Suite 400, Ontario, Canada");
+      navigator.clipboard.writeText("Radiant Autism Center, Courtice, Ontario");
       setCopiedAddress(true);
       setTimeout(() => setCopiedAddress(false), 2200);
     }
@@ -300,8 +301,8 @@ export default function ContactForm() {
                 </div>
                 <div>
                   <h4 className="font-extrabold text-sm text-slate-900">Call Line</h4>
-                  <a href="tel:+18005557890" className="text-xs text-blue-600 font-bold hover:underline">
-                    +1 (800) 555-RADIANT
+                  <a href="tel:+14374108237" className="text-xs text-blue-600 font-bold hover:underline">
+                    437-410-8237
                   </a>
                   <p className="text-xs text-slate-500 mt-0.5">Instant phone consultation</p>
                 </div>
@@ -313,10 +314,17 @@ export default function ContactForm() {
                 </div>
                 <div>
                   <h4 className="font-extrabold text-sm text-slate-900">Email Inquiry</h4>
-                  <a href="mailto:care@radiantautism.com" className="text-xs text-blue-600 font-bold hover:underline">
-                    care@radiantautism.com
-                  </a>
-                  <p className="text-xs text-slate-500 mt-0.5">24-hour response time</p>
+                  <div className="flex flex-col gap-0.5 mt-0.5">
+                    <DirectEmailLink
+                      email="akz.can@gmail.com"
+                      className="text-xs text-blue-600 font-bold hover:underline"
+                    />
+                    <DirectEmailLink
+                      email="shhameed11@gmail.com"
+                      className="text-xs text-blue-600 font-bold hover:underline"
+                    />
+                  </div>
+                  <p className="text-xs text-slate-500 mt-1">Click to send direct message • 24-hour response</p>
                 </div>
               </div>
 
@@ -327,9 +335,9 @@ export default function ContactForm() {
                 <div>
                   <h4 className="font-extrabold text-sm text-slate-900">Center Location</h4>
                   <p className="text-xs text-slate-700 font-medium">
-                    Radiant Autism & Skill Center, Main Healthcare Boulevard, Suite 400
+                    Radiant Autism Center, Courtice, Ontario
                   </p>
-                  <p className="text-[11px] text-slate-500 mt-0.5">Ontario, Canada • Mon-Sat: 8:00 AM - 6:00 PM</p>
+                  <p className="text-[11px] text-slate-500 mt-0.5">Mon-Sat: 8:00 AM - 6:00 PM</p>
                 </div>
               </div>
 
@@ -346,7 +354,7 @@ export default function ContactForm() {
 
                 {/* Floating Top Right Directions Button */}
                 <a
-                  href="https://www.google.com/maps/dir/?api=1&destination=43.6570,-79.3870"
+                  href="https://www.google.com/maps/dir/?api=1&destination=Courtice,+Ontario"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="absolute top-3 right-3 z-10 bg-white/95 backdrop-blur-md hover:bg-white text-blue-600 font-extrabold text-xs px-3 py-1.5 rounded-full shadow-md border border-slate-200/80 flex items-center gap-1.5 transition-all hover:scale-105"
@@ -356,10 +364,10 @@ export default function ContactForm() {
                   <span>Directions</span>
                 </a>
 
-                {/* Detailed Ontario Healthcare District Google Map */}
+                {/* Detailed Courtice, Ontario Google Map */}
                 <iframe
                   title="Radiant Autism Center Location Map"
-                  src="https://maps.google.com/maps?q=43.6570,-79.3870&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                  src="https://maps.google.com/maps?q=Courtice,+Ontario&t=&z=13&ie=UTF8&iwloc=&output=embed"
                   className="w-full h-[250px] sm:h-[270px] border-0 filter contrast-[1.05]"
                   allowFullScreen
                   loading="lazy"
@@ -371,8 +379,8 @@ export default function ContactForm() {
                   <div className="flex items-center gap-2">
                     <MapPin className="w-4 h-4 text-amber-400 shrink-0" />
                     <div>
-                      <p className="font-bold text-slate-100 text-xs">Main Healthcare Blvd, Suite 400</p>
-                      <p className="text-[11px] text-slate-400">Ontario, Canada • Free Dedicated Parking</p>
+                      <p className="font-bold text-slate-100 text-xs">Courtice, Ontario</p>
+                      <p className="text-[11px] text-slate-400">Free Dedicated Parking</p>
                     </div>
                   </div>
                   <div className="flex items-center gap-2 shrink-0">
@@ -394,7 +402,7 @@ export default function ContactForm() {
                       )}
                     </button>
                     <a
-                      href="https://www.google.com/maps/search/?api=1&query=43.6570,-79.3870"
+                      href="https://www.google.com/maps/search/?api=1&query=Courtice,+Ontario"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-bold text-[11px] transition-all flex items-center gap-1.5 shadow-sm"

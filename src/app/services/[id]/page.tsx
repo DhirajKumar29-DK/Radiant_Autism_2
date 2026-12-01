@@ -90,7 +90,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
   const whatsappMessage = encodeURIComponent(
     `Hi Radiant Autism Center, I would like to inquire about details for: ${service.title}. Please share more information.`
   );
-  const whatsappUrl = `https://wa.me/18005557890?text=${whatsappMessage}`;
+  const whatsappUrl = `https://wa.me/14374108237?text=${whatsappMessage}`;
 
   // Get other services for bottom recommendation grid
   const otherServices = Object.values(SERVICES_DATA).filter((s) => s.id !== service.id).slice(0, 3);

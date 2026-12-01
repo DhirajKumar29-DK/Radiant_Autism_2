@@ -26,6 +26,7 @@ import {
 } from "lucide-react";
 import ConfirmModal from "@/components/common/ConfirmModal";
 import AdminPagination from "@/components/common/AdminPagination";
+import DirectEmailLink from "@/components/common/DirectEmailLink";
 
 interface Appointment {
   id: string;
@@ -776,13 +777,15 @@ function AdminInquiriesContent() {
 
                   {/* Quick Direct Actions */}
                   <div className="flex items-center gap-2">
-                    <a
-                      href={`mailto:${selectedInquiry.email}`}
+                    <DirectEmailLink
+                      email={selectedInquiry.email}
+                      subject={`Re: Consultation Inquiry #${selectedInquiry.ticketId} - Radiant Autism Center`}
+                      body={`Hi ${selectedInquiry.fullName},\n\nThank you for reaching out to Radiant Autism Center regarding ${selectedInquiry.service}.\n\n`}
                       className="inline-flex items-center gap-1.5 px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200 rounded-lg text-xs font-bold transition-colors cursor-pointer"
                     >
                       <Mail className="w-3 h-3" />
                       <span>Email</span>
-                    </a>
+                    </DirectEmailLink>
 
                     {selectedInquiry.phone && (
                       <a

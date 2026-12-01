@@ -110,7 +110,7 @@ function LoginPageContent() {
 
         <div>
           <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
-            RADIANT <span className="text-sky-400 font-light">AUTISM</span>
+            RADIANT <span className="text-sky-400 font-light">AUTISM CENTER</span>
           </h2>
           <p className="text-xs uppercase tracking-widest text-slate-400 font-black mt-1">
             Clinical Portal & Management System

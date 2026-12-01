@@ -10,25 +10,38 @@ export default function JsonLd() {
         "@type": "MedicalClinic",
         "@id": `${baseUrl}/#clinic`,
         "name": "Radiant Autism Center",
-        "alternateName": "Radiant Autism & Skill Development Center",
+        "alternateName": "RADIANT AUTISM CENTER",
         "url": baseUrl,
         "logo": `${baseUrl}/hero_child_therapy.jpg`,
         "image": `${baseUrl}/hero_child_therapy.jpg`,
         "description": "OAP Covered & RBA Supervised ABA Therapy, Speech Therapy, Occupational Therapy, and Early Intervention Programs.",
-        "telephone": "+1-800-555-7890",
-        "email": "dhirajhzp62@gmail.com",
+        "telephone": "+1-437-410-8237",
+        "email": "akz.can@gmail.com",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-437-410-8237",
+            "email": "akz.can@gmail.com",
+            "contactType": "customer support"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-437-410-8237",
+            "email": "shhameed11@gmail.com",
+            "contactType": "customer support"
+          }
+        ],
         "priceRange": "$$",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Main Healthcare Boulevard, Suite 400",
-          "addressLocality": "Ontario",
+          "addressLocality": "Courtice",
           "addressRegion": "ON",
           "addressCountry": "CA"
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 43.6532,
-          "longitude": -79.3832
+          "latitude": 43.9117,
+          "longitude": -78.7950
         },
         "openingHoursSpecification": [
           {

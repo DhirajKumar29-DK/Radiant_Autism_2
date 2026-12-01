@@ -73,7 +73,7 @@ export default function Navbar() {
                 RADIANT
               </span>
               <span className="block text-[10px] font-black tracking-widest text-slate-500 uppercase">
-                Autism & Skill Center
+                Autism Center
               </span>
             </div>
           </Link>

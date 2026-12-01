@@ -20,11 +20,11 @@ interface AboutData {
 }
 
 const DEFAULT_ABOUT: AboutData = {
-  badgeText: "ABOUT RADIANT AUTISM & SKILL CENTER",
+  badgeText: "ABOUT RADIANT AUTISM CENTER",
   imageBadge: "OAP Covered Services",
   title: "Dedicated Clinical Support for Every Child's Unique Potential",
   description1:
-    "Radiant Autism & Skill Center is a multidisciplinary pediatric clinic dedicated to delivering research-backed, compassionate developmental therapies.\n\nSupervised by our Registered Behaviour Analyst (RBA, Ontario), our team collaborates closely with families to establish individualized milestones.",
+    "Radiant Autism Center is a multidisciplinary pediatric clinic dedicated to delivering research-backed, compassionate developmental therapies.\n\nSupervised by our Registered Behaviour Analyst (RBA, Ontario), our team collaborates closely with families to establish individualized milestones.",
   description2: "",
   centerImage: "/about_center_photo.jpg",
   highlights: [

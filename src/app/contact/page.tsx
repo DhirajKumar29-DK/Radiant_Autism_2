@@ -95,8 +95,8 @@ export default async function ContactPage() {
                 </div>
                 <h3 className="font-extrabold text-lg">Visit Center</h3>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  Radiant Autism & Skill Center<br />
-                  Main Healthcare Boulevard, Suite 400<br />
+                  Radiant Autism Center<br />
+                  Courtice, Ontario<br />
                   Accessible facility with parking.
                 </p>
               </div>
@@ -122,7 +122,7 @@ export default async function ContactPage() {
                   Connect directly with our care intake officer on WhatsApp.
                 </p>
                 <a
-                  href="https://wa.me/18005557890?text=Hi%20Radiant%20Autism%20Center%2C%20I%20want%20to%20inquire%20about%20therapy%20services."
+                  href="https://wa.me/14374108237?text=Hi%20Radiant%20Autism%20Center%2C%20I%20want%20to%20inquire%20about%20therapy%20services."
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow-sm"

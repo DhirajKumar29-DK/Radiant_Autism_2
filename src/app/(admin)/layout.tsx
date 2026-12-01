@@ -4,7 +4,7 @@ import AdminLayout from "@/components/layout/AdminLayout";
 
 export const metadata: Metadata = {
   title: "Clinical Portal | Radiant Autism Center Admin",
-  description: "Radiant Autism & Skill Center Clinical Administration & Management System",
+  description: "Radiant Autism Center Clinical Administration & Management System",
   robots: {
     index: false,
     follow: false,

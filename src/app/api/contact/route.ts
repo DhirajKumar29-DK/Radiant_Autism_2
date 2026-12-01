@@ -54,7 +54,7 @@ export async function POST(req: NextRequest) {
 
     const userEmail = process.env.EMAIL_USER;
     const userPass = process.env.EMAIL_PASS;
-    const recipientEmail = process.env.TO_EMAIL || userEmail || "care@radiantautism.com";
+    const recipientEmail = process.env.TO_EMAIL || userEmail || "akz.can@gmail.com, shhameed11@gmail.com";
 
     // Dynamic base URL for direct Admin Portal button
     const host = req.headers.get("x-forwarded-host") || req.headers.get("host");
@@ -96,13 +96,13 @@ export async function POST(req: NextRequest) {
         <body>
           <div class="container">
             <div class="header">
-              <h2>Radiant Autism & Skill Center</h2>
+              <h2>Radiant Autism Center</h2>
               <p>New Appointment & Consultation Request</p>
             </div>
             <div class="content">
               <div class="ticket-badge">Appointment Ticket #${ticketId}</div>
               <p style="font-size: 14px; color: #334155; margin-top: 0;">
-                A new appointment inquiry has been submitted through the Radiant Autism website:
+                A new appointment inquiry has been submitted through the Radiant Autism Center website:
               </p>
               
               <table class="table-info">
@@ -163,7 +163,7 @@ export async function POST(req: NextRequest) {
               </div>
             </div>
             <div class="footer">
-              Radiant Autism & Skill Center • Automatic Web Consultation System
+              Radiant Autism Center • Automatic Web Consultation System
             </div>
           </div>
         </body>

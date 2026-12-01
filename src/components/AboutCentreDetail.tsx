@@ -19,11 +19,11 @@ interface AboutDetailData {
 }
 
 const DEFAULT_DETAIL: AboutDetailData = {
-  badgeText: "ABOUT RADIANT AUTISM & SKILL CENTER",
+  badgeText: "ABOUT RADIANT AUTISM CENTER",
   imageBadge: "OAP Covered Services",
   title: "Dedicated Clinical Support for Every Child's Unique Potential",
   description1:
-    "Radiant Autism & Skill Center is a multidisciplinary pediatric clinic dedicated to delivering research-backed, compassionate developmental therapies.\n\nSupervised by our Registered Behaviour Analyst (RBA, Ontario), our team collaborates closely with families to establish individualized milestones.",
+    "Radiant Autism Center is a multidisciplinary pediatric clinic dedicated to delivering research-backed, compassionate developmental therapies.\n\nSupervised by our Registered Behaviour Analyst (RBA, Ontario), our team collaborates closely with families to establish individualized milestones.",
   centerImage: "/about_center_photo.jpg",
   highlights: [
     "100% RBA Supervised Clinical Programs",
@@ -33,7 +33,7 @@ const DEFAULT_DETAIL: AboutDetailData = {
   ],
   facilityHeading: "Our Purpose-Built Facility & Spaces",
   facilityDesc:
-    "Our Radiant Autism Services centre offers purpose-built space thoughtfully designed to support learning, sensory comfort, dignity, and child safety.",
+    "Our Radiant Autism Center facility offers purpose-built space thoughtfully designed to support learning, sensory comfort, dignity, and child safety.",
   facilityImage: "/gallery_sensory_gym.jpg",
   facilityPoints: [
     "On-site large gymnasium area for gross motor skills, movement, and play.",
@@ -144,7 +144,7 @@ export default function AboutCentreDetail({ initialData }: { initialData?: Parti
               <div className="space-y-4">
                 <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-100/90 text-blue-700 border border-blue-200/80 text-xs font-black tracking-wide">
                   <Building className="w-4 h-4 text-blue-600" />
-                  <span>{detail.badgeText || "About Radiant Autism & Skill Center"}</span>
+                  <span>{detail.badgeText || "About Radiant Autism Center"}</span>
                 </div>
 
                 <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-black text-slate-900 tracking-tight leading-[1.12]">

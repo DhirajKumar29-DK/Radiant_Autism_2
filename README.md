@@ -1,12 +1,12 @@
-# 🌟 Radiant Autism & Skill Center — Technical Architecture Documentation
+# 🌟 Radiant Autism Center — Technical Architecture Documentation
 
-Welcome to the **Radiant Autism & Skill Center** web platform and Clinical Administration Portal. This document provides an exhaustive, production-grade architectural and technical reference for engineering teams to maintain, configure, and scale the application.
+Welcome to the **Radiant Autism Center** web platform and Clinical Administration Portal. This document provides an exhaustive, production-grade architectural and technical reference for engineering teams to maintain, configure, and scale the application.
 
 ---
 
 ## 📌 1. Project Overview & Clinical Domain
 
-* **Organization:** Radiant Autism & Skill Center (Ontario, Canada)
+* **Organization:** Radiant Autism Center (Courtice, Ontario, Canada)
 * **Specialization:** Evidence-based pediatric behavioral therapies including Applied Behavior Analysis (ABA), Registered Behaviour Analyst (RBA) supervision, Speech & Language Pathology (SLP), Occupational Therapy (OT), Intensive Behavioral Intervention (IBI), and Ontario Autism Program (OAP) funding support.
 * **Core Objectives:**
   1. **Public Clinical Portal:** Accessible, high-converting public web application with dedicated pages for Clinic Overview, Therapy Offerings, Sensory Facility Showcase, Articles & Parent Guides, and Intake Assessment Bookings.

@@ -12,6 +12,7 @@ import {
   ShieldCheck,
   Code2,
 } from "lucide-react";
+import DirectEmailLink from "@/components/common/DirectEmailLink";
 
 export default function Footer() {
   const serviceLinks = [
@@ -42,9 +43,14 @@ export default function Footer() {
               <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-sky-500 to-blue-600 flex items-center justify-center text-white shadow-md shadow-sky-500/20">
                 <HeartHandshake className="w-5 h-5" />
               </div>
-              <span className="text-xl font-black tracking-tight text-white">
-                RADIANT <span className="text-sky-400 font-light">AUTISM</span>
-              </span>
+              <div>
+                <span className="text-lg font-black tracking-tight text-white block leading-none">
+                  RADIANT
+                </span>
+                <span className="text-[11px] font-extrabold tracking-widest text-sky-400 uppercase block mt-0.5">
+                  Autism Center
+                </span>
+              </div>
             </Link>
             <p className="text-slate-400 text-sm leading-relaxed">
               Empowering children with autism and determination through compassionate, evidence-based ABA, speech, and occupational therapy supervised by Registered Behaviour Analysts (RBA, Ontario).
@@ -109,19 +115,26 @@ export default function Footer() {
             </h3>
             <div className="flex items-start gap-3">
               <MapPin className="w-4 h-4 text-blue-400 shrink-0 mt-1" />
-              <span>Radiant Autism & Skill Center, Main Healthcare Boulevard, Suite 400</span>
+              <span>Radiant Autism Center, Courtice, Ontario</span>
             </div>
             <div className="flex items-center gap-3">
               <Phone className="w-4 h-4 text-blue-400 shrink-0" />
-              <a href="tel:+18005557890" className="hover:text-blue-300 transition-colors">
-                +1 (800) 555-RADIANT
+              <a href="tel:+14374108237" className="hover:text-blue-300 transition-colors">
+                437-410-8237
               </a>
             </div>
-            <div className="flex items-center gap-3">
-              <Mail className="w-4 h-4 text-blue-400 shrink-0" />
-              <a href="mailto:care@radiantautism.com" className="hover:text-blue-300 transition-colors">
-                care@radiantautism.com
-              </a>
+            <div className="flex items-start gap-3">
+              <Mail className="w-4 h-4 text-blue-400 shrink-0 mt-1" />
+              <div className="flex flex-col gap-1">
+                <DirectEmailLink
+                  email="akz.can@gmail.com"
+                  className="hover:text-blue-300 transition-colors"
+                />
+                <DirectEmailLink
+                  email="shhameed11@gmail.com"
+                  className="hover:text-blue-300 transition-colors"
+                />
+              </div>
             </div>
             <div className="flex items-center gap-3 pt-2 text-xs text-slate-400">
               <Clock className="w-4 h-4 text-blue-400 shrink-0" />

@@ -762,7 +762,7 @@ export default function AdminTestimonialsPage() {
                   rows={5}
                   value={formData.text}
                   onChange={(e) => setFormData((prev) => ({ ...prev, text: e.target.value }))}
-                  placeholder="Share the family's journey, milestones achieved at Radiant Autism Services, and personal experiences with our clinical team..."
+                  placeholder="Share the family's journey, milestones achieved at Radiant Autism Center, and personal experiences with our clinical team..."
                   className="w-full p-4 bg-slate-50 border border-slate-200 rounded-2xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 leading-relaxed"
                 />
               </div>

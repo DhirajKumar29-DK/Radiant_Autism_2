@@ -39,7 +39,7 @@ export default function AdminAboutFacilityPage() {
   const [facility, setFacility] = useState<FacilityData>({
     facilityHeading: "Our Purpose-Built Facility & Spaces",
     facilityDesc:
-      "Our Radiant Autism Services centre offers purpose-built space thoughtfully designed to support learning, sensory comfort, dignity, and child safety.",
+      "Our Radiant Autism Center facility offers purpose-built space thoughtfully designed to support learning, sensory comfort, dignity, and child safety.",
     facilityImage: "/gallery_sensory_gym.jpg",
     facilityPoints: DEFAULT_POINTS,
     status: "ACTIVE",
@@ -89,7 +89,7 @@ export default function AdminAboutFacilityPage() {
               data.about.facilityHeading || "Our Purpose-Built Facility & Spaces",
             facilityDesc:
               data.about.facilityDesc ||
-              "Our Radiant Autism Services centre offers purpose-built space thoughtfully designed to support learning, sensory comfort, dignity, and child safety.",
+              "Our Radiant Autism Center facility offers purpose-built space thoughtfully designed to support learning, sensory comfort, dignity, and child safety.",
             facilityImage: data.about.facilityImage || "/gallery_sensory_gym.jpg",
             facilityPoints: points,
             status: (data.about.status as StatusType) || "ACTIVE",
@@ -519,7 +519,7 @@ export default function AdminAboutFacilityPage() {
                   required
                   value={formData.facilityDesc}
                   onChange={(e) => setFormData((prev) => ({ ...prev, facilityDesc: e.target.value }))}
-                  placeholder="Our Radiant Autism Services centre offers purpose-built space thoughtfully designed to support learning, sensory comfort, dignity, and child safety..."
+                  placeholder="Our Radiant Autism Center facility offers purpose-built space thoughtfully designed to support learning, sensory comfort, dignity, and child safety..."
                   className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all text-sm leading-relaxed"
                 />
               </div>

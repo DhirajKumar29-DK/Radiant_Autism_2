@@ -16,7 +16,7 @@ async function main() {
 <p>Evidence-based pediatric Applied Behavior Analysis (ABA) leverages this natural neuroplasticity. Rather than trying to change who the child is, modern person-centered ABA focuses on teaching essential functional communication, self-advocacy, emotional regulation, and daily living skills.</p>
 
 <h2>Core Developmental Milestones Targeted in Early ABA</h2>
-<p>Our clinical team at Radiant Autism & Skill Center emphasizes play-based, naturalistic developmental interventions (NDBI) targeting:</p>
+<p>Our clinical team at Radiant Autism Center emphasizes play-based, naturalistic developmental interventions (NDBI) targeting:</p>
 <ul>
   <li><strong>Functional Communication Training (FCT):</strong> Helping non-speaking or speech-delayed children express their needs, drastically reducing frustration-related behaviors.</li>
   <li><strong>Joint Attention & Social Engagement:</strong> Learning to share enjoyment, follow pointing, and participate in reciprocal play routines.</li>

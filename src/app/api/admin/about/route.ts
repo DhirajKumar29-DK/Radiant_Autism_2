@@ -10,10 +10,10 @@ export async function GET() {
     if (!about) {
       about = await prisma.aboutSection.create({
         data: {
-          badgeText: "ABOUT RADIANT AUTISM & SKILL CENTER",
+          badgeText: "ABOUT RADIANT AUTISM CENTER",
           title: "Dedicated Clinical Support for Every Child's Unique Potential",
           description1:
-            "Radiant Autism & Skill Center is a multidisciplinary pediatric clinic dedicated to delivering research-backed, compassionate developmental therapies.",
+            "Radiant Autism Center is a multidisciplinary pediatric clinic dedicated to delivering research-backed, compassionate developmental therapies.",
           description2:
             "Supervised by our Registered Behaviour Analyst (RBA, Ontario), our team collaborates closely with families to establish individualized milestones.",
           centerImage: "/about_center_photo.jpg",
