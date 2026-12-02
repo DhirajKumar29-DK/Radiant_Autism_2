@@ -60,14 +60,13 @@ export default async function ServicesPage() {
                 alt={hero.title}
                 className="w-full h-full object-cover object-center transform animate-kenburns"
               />
-              <div className="absolute inset-0 bg-gradient-to-r from-slate-950/75 via-slate-950/50 to-slate-950/30" />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-slate-950/20" />
+              <div className="absolute inset-0 bg-slate-950/30" />
             </div>
           )}
 
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-4">
             {hero.badge && (
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/20 backdrop-blur-md text-blue-300 border border-blue-500/30 text-xs font-black tracking-wide shadow-lg">
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#233F8C] text-white border border-white/25 text-xs font-black tracking-wide shadow-lg">
                 <span>{hero.badge}</span>
               </div>
             )}
@@ -84,7 +83,7 @@ export default async function ServicesPage() {
               <div className="pt-2">
                 <Link
                   href={hero.primaryButtonLink || "/contact"}
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs tracking-wider shadow-md transition-all"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-xs tracking-wider shadow-md transition-all"
                 >
                   <span>{hero.primaryButtonText}</span>
                 </Link>
@@ -102,7 +101,7 @@ export default async function ServicesPage() {
         <section className="mt-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="rounded-3xl p-8 sm:p-12 bg-gradient-to-r from-blue-900 via-indigo-900 to-slate-900 text-white shadow-xl flex flex-col md:flex-row items-center justify-between gap-6 border border-blue-800/40">
             <div className="space-y-2 text-center md:text-left">
-              <span className="text-xs font-black uppercase tracking-wider text-sky-400 bg-blue-950/80 px-3 py-1 rounded-full border border-sky-400/20">
+              <span className="inline-block text-xs font-black uppercase tracking-wider text-white bg-[#233F8C] px-3 py-1 rounded-full border border-white/25">
                 Personalized Care Assessment
               </span>
               <h3 className="text-2xl sm:text-3xl font-black tracking-tight">
@@ -114,7 +113,7 @@ export default async function ServicesPage() {
             </div>
             <Link
               href="/contact"
-              className="px-8 py-3.5 rounded-2xl bg-blue-500 hover:bg-blue-400 text-white font-black text-xs uppercase tracking-wider shadow-lg transition-all shrink-0 cursor-pointer"
+              className="px-8 py-3.5 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-black text-xs uppercase tracking-wider shadow-lg transition-all shrink-0 cursor-pointer"
             >
               Book An Intake Consultation
             </Link>

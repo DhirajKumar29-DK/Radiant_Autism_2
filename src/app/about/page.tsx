@@ -62,13 +62,13 @@ export default async function AboutPage() {
       try {
         const parsed = JSON.parse(aboutRecord.facilityPointsJson);
         if (Array.isArray(parsed) && parsed.length > 0) initialFacilityPoints = parsed;
-      } catch {}
+      } catch { }
     }
     if (aboutRecord.highlightsJson) {
       try {
         const parsed = JSON.parse(aboutRecord.highlightsJson);
         if (Array.isArray(parsed) && parsed.length > 0) initialHighlights = parsed;
-      } catch {}
+      } catch { }
     }
     if (aboutRecord.pillarsJson) {
       try {
@@ -77,24 +77,24 @@ export default async function AboutPage() {
           const activeOnly = parsed.filter((p: any) => !p.status || p.status === "ACTIVE");
           initialPillars = activeOnly.length > 0 ? activeOnly : parsed;
         }
-      } catch {}
+      } catch { }
     }
   }
 
   const initialDetail = aboutRecord
     ? {
-        badgeText: aboutRecord.badgeText || undefined,
-        imageBadge: aboutRecord.imageBadge || undefined,
-        title: aboutRecord.title || undefined,
-        description1: aboutRecord.description1 || undefined,
-        description2: aboutRecord.description2 || undefined,
-        centerImage: aboutRecord.centerImage || undefined,
-        highlights: initialHighlights,
-        facilityHeading: aboutRecord.facilityHeading || undefined,
-        facilityDesc: aboutRecord.facilityDesc || undefined,
-        facilityImage: aboutRecord.facilityImage || undefined,
-        facilityPoints: initialFacilityPoints,
-      }
+      badgeText: aboutRecord.badgeText || undefined,
+      imageBadge: aboutRecord.imageBadge || undefined,
+      title: aboutRecord.title || undefined,
+      description1: aboutRecord.description1 || undefined,
+      description2: aboutRecord.description2 || undefined,
+      centerImage: aboutRecord.centerImage || undefined,
+      highlights: initialHighlights,
+      facilityHeading: aboutRecord.facilityHeading || undefined,
+      facilityDesc: aboutRecord.facilityDesc || undefined,
+      facilityImage: aboutRecord.facilityImage || undefined,
+      facilityPoints: initialFacilityPoints,
+    }
     : undefined;
 
   const bgImage = hero?.backgroundImage?.trim() || null;
@@ -112,14 +112,13 @@ export default async function AboutPage() {
                 alt={hero.title}
                 className="w-full h-full object-cover object-center transform animate-kenburns"
               />
-              <div className="absolute inset-0 bg-gradient-to-r from-slate-950/75 via-slate-950/50 to-slate-950/30" />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-slate-950/20" />
+              <div className="absolute inset-0 bg-slate-950/30" />
             </div>
           )}
 
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-4">
             {hero.badge && (
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/20 backdrop-blur-md text-blue-300 border border-blue-500/30 text-xs font-extrabold uppercase tracking-wider shadow-lg">
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#233F8C] text-white border border-white/25 text-xs font-extrabold uppercase tracking-wider shadow-lg">
                 <span>{hero.badge}</span>
               </div>
             )}
@@ -136,7 +135,7 @@ export default async function AboutPage() {
               <div className="pt-2">
                 <Link
                   href={hero.primaryButtonLink || "/contact"}
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs uppercase tracking-wider shadow-md transition-all"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-xs uppercase tracking-wider shadow-md transition-all"
                 >
                   <span>{hero.primaryButtonText}</span>
                 </Link>
@@ -160,7 +159,7 @@ export default async function AboutPage() {
         <div className="text-center pt-8">
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-9 py-4 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-sm shadow-xl shadow-blue-600/25 transition-all group"
+            className="inline-flex items-center gap-2 px-9 py-4 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-sm shadow-xl shadow-[#233F8C]/25 transition-all group"
           >
             <span>Schedule A Visit To Our Center</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

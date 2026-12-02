@@ -120,9 +120,8 @@ export default function Hero({ initialSlides }: { initialSlides?: any[] }) {
                 className={`w-full h-full object-cover object-center transform transition-transform duration-1000 ${currentSlide === idx ? "opacity-100 animate-kenburns" : "opacity-90"
                   }`}
               />
-              {/* Gradient Overlay for high readability & vibrant image visibility */}
-              <div className="absolute inset-0 bg-gradient-to-r from-slate-950/75 via-slate-950/45 to-transparent" />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-slate-950/20" />
+              {/* 55% Left Overlay behind text, 30% Center & Right */}
+              <div className="absolute inset-0 bg-gradient-to-r from-slate-950/55 via-slate-950/30 to-slate-950/30" />
             </>
           )}
         </div>
@@ -151,7 +150,7 @@ export default function Hero({ initialSlides }: { initialSlides?: any[] }) {
           <div className="flex flex-wrap items-center gap-4 pt-2 sm:pt-4">
             <Link
               href={slides[currentSlide].ctaPrimaryLink}
-              className="px-7 sm:px-8 py-3.5 sm:py-4 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs sm:text-sm tracking-wider shadow-lg shadow-blue-600/40 hover:shadow-blue-600/60 transition-all flex items-center gap-2 group transform hover:-translate-y-0.5"
+              className="px-7 sm:px-8 py-3.5 sm:py-4 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-xs sm:text-sm tracking-wider shadow-lg shadow-[#233F8C]/40 hover:shadow-[#233F8C]/60 transition-all flex items-center gap-2 group transform hover:-translate-y-0.5"
             >
               <Calendar className="w-4 h-4" />
               <span>{slides[currentSlide].ctaPrimary}</span>
@@ -175,7 +174,7 @@ export default function Hero({ initialSlides }: { initialSlides?: any[] }) {
               <button
                 key={idx}
                 onClick={() => setCurrentSlide(idx)}
-                className={`h-2.5 rounded-full transition-all duration-300 ${currentSlide === idx ? "w-8 bg-blue-500" : "w-2.5 bg-white/40"
+                className={`h-2.5 rounded-full transition-all duration-300 ${currentSlide === idx ? "w-8 bg-[#233F8C]" : "w-2.5 bg-white/40"
                   }`}
                 aria-label={`Go to slide ${idx + 1}`}
               />

@@ -109,14 +109,7 @@ export default function AboutCentreDetail({ initialData }: { initialData?: Parti
   }, []);
 
   return (
-    <section className="py-20 md:py-28 bg-slate-50 relative overflow-hidden">
-      {/* Soft Light Ambient Glows & Dot Grid Background */}
-      <div className="absolute inset-0 pointer-events-none z-0">
-        <div className="absolute -top-32 -left-32 w-[550px] h-[550px] bg-sky-200/40 rounded-full blur-3xl" />
-        <div className="absolute top-1/2 -right-32 w-[550px] h-[550px] bg-indigo-100/50 rounded-full blur-3xl" />
-        <div className="absolute inset-0 bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:28px_28px] opacity-40" />
-      </div>
-
+    <section className="py-20 md:py-28 bg-white relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24 relative z-10">
         {/* Row 1: Image Left + Text Right (Overview & Mission) */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -142,8 +135,8 @@ export default function AboutCentreDetail({ initialData }: { initialData?: Parti
           <div className="lg:col-span-6 space-y-6">
             <ScrollReveal direction="left">
               <div className="space-y-4">
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-100/90 text-blue-700 border border-blue-200/80 text-xs font-black tracking-wide">
-                  <Building className="w-4 h-4 text-blue-600" />
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#233F8C]/10 text-[#233F8C] border border-[#233F8C]/25 text-xs font-black tracking-wide">
+                  <Building className="w-4 h-4 text-[#233F8C]" />
                   <span>{detail.badgeText || "About Radiant Autism Center"}</span>
                 </div>
 
@@ -170,7 +163,7 @@ export default function AboutCentreDetail({ initialData }: { initialData?: Parti
                         key={idx}
                         className="flex items-start gap-2.5 p-3 rounded-2xl bg-white border border-slate-200/80 shadow-xs"
                       >
-                        <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
+                        <CheckCircle2 className="w-4 h-4 text-[#233F8C] shrink-0 mt-0.5" />
                         <span className="text-xs font-bold text-slate-800">{item}</span>
                       </div>
                     ))}
@@ -186,8 +179,8 @@ export default function AboutCentreDetail({ initialData }: { initialData?: Parti
           <div className="lg:col-span-6 space-y-6 order-2 lg:order-1">
             <ScrollReveal direction="right">
               <div className="space-y-4">
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-100/90 text-blue-700 border border-blue-200/80 text-xs font-black tracking-wide">
-                  <HeartHandshake className="w-4 h-4 text-blue-600" />
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#233F8C]/10 text-[#233F8C] border border-[#233F8C]/25 text-xs font-black tracking-wide">
+                  <HeartHandshake className="w-4 h-4 text-[#233F8C]" />
                   <span>{detail.facilityHeading ? "Facility Highlights" : "Designed for Learning & Comfort"}</span>
                 </div>
 
@@ -203,7 +196,7 @@ export default function AboutCentreDetail({ initialData }: { initialData?: Parti
                 <div className="space-y-3 pt-2">
                   {detail.facilityPoints.map((item, idx) => (
                     <div key={idx} className="flex items-start gap-3 p-3 rounded-2xl bg-slate-50 border border-slate-200/80">
-                      <CheckCircle2 className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
+                      <CheckCircle2 className="w-5 h-5 text-[#233F8C] shrink-0 mt-0.5" />
                       <span className="text-slate-800 text-sm font-bold leading-normal">{item}</span>
                     </div>
                   ))}

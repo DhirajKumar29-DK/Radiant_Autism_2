@@ -4,7 +4,7 @@ import { HeartHandshake, Home, Brain, PhoneCall } from "lucide-react";
 
 export default function NotFound() {
   return (
-    <div className="fixed inset-0 z-[100] min-h-screen w-screen bg-[#070b14] flex flex-col items-center justify-center p-6 overflow-y-auto selection:bg-blue-600 selection:text-white">
+    <div className="fixed inset-0 z-[100] min-h-screen w-screen bg-[#070b14] flex flex-col items-center justify-center p-6 overflow-y-auto selection:bg-[#233F8C] selection:text-white">
       {/* Background Technical Grid & Ambient Lighting Glows */}
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         {/* Soft Clinical Blue Spotlight Glow */}
@@ -29,10 +29,10 @@ export default function NotFound() {
         </div>
 
         {/* 404 Pill Badge */}
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-950/70 border border-blue-500/30 text-sky-400 text-xs font-black uppercase tracking-widest backdrop-blur-md">
-          <span className="w-1.5 h-1.5 rounded-full bg-sky-400 animate-pulse" />
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#233F8C] border border-white/25 text-white text-xs font-black uppercase tracking-widest backdrop-blur-md">
+          <span className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" />
           <span>404 // CLINICAL PATHWAY UNAVAILABLE</span>
-          <span className="w-1.5 h-1.5 rounded-full bg-sky-400 animate-pulse" />
+          <span className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" />
         </div>
 
         {/* Giant Monolithic 404 Headline */}
@@ -60,7 +60,7 @@ export default function NotFound() {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-3 w-full max-w-md sm:max-w-xl">
           <Link
             href="/"
-            className="w-full sm:w-auto flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-black text-xs uppercase tracking-wider shadow-lg shadow-blue-600/30 hover:shadow-xl hover:shadow-blue-600/40 transition-all cursor-pointer"
+            className="w-full sm:w-auto flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-black text-xs uppercase tracking-wider shadow-lg shadow-[#233F8C]/30 hover:shadow-xl hover:shadow-[#233F8C]/40 transition-all cursor-pointer"
           >
             <Home className="w-4 h-4" />
             <span>HOME BASE &rarr;</span>

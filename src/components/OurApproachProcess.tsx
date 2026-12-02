@@ -55,14 +55,7 @@ export default function OurApproachProcess() {
   ];
 
   return (
-    <section className="py-20 md:py-28 bg-[#faf8f2] text-slate-900 relative border-y border-slate-200/80 overflow-hidden">
-      {/* Soft Light Ambient Glows & Radial Grid Background */}
-      <div className="absolute inset-0 pointer-events-none z-0">
-        <div className="absolute -top-32 -left-32 w-[550px] h-[550px] bg-amber-100/50 rounded-full blur-3xl" />
-        <div className="absolute -bottom-32 -right-32 w-[550px] h-[550px] bg-sky-100/60 rounded-full blur-3xl" />
-        <div className="absolute inset-0 bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:28px_28px] opacity-40" />
-      </div>
-
+    <section className="py-20 md:py-28 bg-[#FFF1E6] text-slate-900 relative border-y border-[#F3DFCF] overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <ScrollReveal direction="up">
@@ -70,7 +63,7 @@ export default function OurApproachProcess() {
             <h2 className="text-xl sm:text-2xl font-black text-slate-900 tracking-widest uppercase">
               OUR APPROACH
             </h2>
-            <div className="w-12 h-1 bg-blue-600 rounded-full mx-auto mt-3" />
+            <div className="w-12 h-1 bg-[#233F8C] rounded-full mx-auto mt-3" />
             <p className="text-slate-600 text-sm sm:text-base mt-4 font-medium leading-relaxed">
               A transparent, 5-step clinical roadmap designed to ensure clarity and steady developmental progress.
             </p>
@@ -82,7 +75,7 @@ export default function OurApproachProcess() {
           {/* Desktop Wavy Dashed Connecting Line SVG */}
           <div className="hidden lg:block absolute top-14 left-[8%] right-[8%] h-12 pointer-events-none z-0">
             <svg
-              className="w-full h-full text-blue-300/60"
+              className="w-full h-full text-[#233F8C]/25"
               viewBox="0 0 1000 60"
               fill="none"
               preserveAspectRatio="none"
@@ -105,18 +98,18 @@ export default function OurApproachProcess() {
                   <div className="flex flex-col items-center text-center group cursor-pointer">
                     {/* Deep Blue Circular Icon Box with Floating Step Badge */}
                     <div className="relative">
-                      <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-gradient-to-tr from-slate-900 via-blue-900 to-indigo-900 text-white flex items-center justify-center shadow-xl shadow-blue-900/20 group-hover:scale-110 group-hover:bg-blue-600 transition-all duration-300 shrink-0 border-4 border-white">
+                      <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-gradient-to-tr from-slate-900 via-[#233F8C] to-[#1a3070] text-white flex items-center justify-center shadow-xl shadow-[#233F8C]/20 group-hover:scale-110 group-hover:bg-[#233F8C] transition-all duration-300 shrink-0 border-4 border-white">
                         <Icon className="w-10 h-10 sm:w-12 sm:h-12 stroke-[1.5]" />
                       </div>
 
                       {/* Floating Step Number Pill */}
-                      <span className="absolute -top-1 -right-1 px-2.5 py-0.5 rounded-full bg-blue-600 text-white text-[11px] font-black font-mono shadow-md border-2 border-white">
+                      <span className="absolute -top-1 -right-1 px-2.5 py-0.5 rounded-full bg-[#233F8C] text-white text-[11px] font-black font-mono shadow-md border-2 border-white">
                         {step.stepNum}
                       </span>
                     </div>
 
                     {/* Step Title */}
-                    <h3 className="mt-5 mb-2 font-black text-slate-900 text-xs sm:text-sm tracking-wider uppercase group-hover:text-blue-600 transition-colors leading-snug">
+                    <h3 className="mt-5 mb-2 font-black text-slate-900 text-xs sm:text-sm tracking-wider uppercase group-hover:text-[#233F8C] transition-colors leading-snug">
                       {step.title}
                     </h3>
 

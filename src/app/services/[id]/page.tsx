@@ -15,7 +15,6 @@ import {
   Clock,
   Award,
   ChevronRight,
-  MessageSquare,
   HelpCircle,
   ArrowLeft,
   LucideIcon
@@ -87,11 +86,6 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
 
   const IconComponent: LucideIcon = iconMap[service.iconName] || Brain;
 
-  const whatsappMessage = encodeURIComponent(
-    `Hi Radiant Autism Center, I would like to inquire about details for: ${service.title}. Please share more information.`
-  );
-  const whatsappUrl = `https://wa.me/14374108237?text=${whatsappMessage}`;
-
   // Get other services for bottom recommendation grid
   const otherServices = Object.values(SERVICES_DATA).filter((s) => s.id !== service.id).slice(0, 3);
 
@@ -103,14 +97,14 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
           <div className="flex items-center gap-2 overflow-x-auto whitespace-nowrap">
             <Link href="/" className="hover:text-blue-600 transition-colors">Home</Link>
             <ChevronRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
-            <Link href="/services" className="hover:text-blue-600 transition-colors">Services</Link>
+            <Link href="/services" className="hover:text-[#233F8C] transition-colors">Services</Link>
             <ChevronRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
             <span className="font-bold text-slate-900 truncate">{service.title}</span>
           </div>
 
           <Link
             href="/services"
-            className="hidden sm:inline-flex items-center gap-1.5 text-xs font-bold text-blue-600 hover:text-blue-800 transition-colors"
+            className="hidden sm:inline-flex items-center gap-1.5 text-xs font-bold text-[#233F8C] hover:text-[#1a3070] transition-colors"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
             <span>All Services</span>
@@ -119,20 +113,13 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
       </div>
 
       {/* 2. Hero Header Section */}
-      <section className="relative bg-gradient-to-b from-blue-50/70 via-sky-50/20 to-white border-b border-slate-200/80 py-10 md:py-14 overflow-hidden">
-        {/* Soft Ambient Glows & Dot Texture */}
-        <div className="absolute inset-0 pointer-events-none z-0">
-          <div className="absolute -top-24 -right-24 w-96 h-96 bg-blue-300/20 rounded-full blur-3xl" />
-          <div className="absolute -bottom-24 -left-24 w-96 h-96 bg-teal-200/20 rounded-full blur-3xl" />
-          <div className="absolute inset-0 bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:24px_24px] opacity-25" />
-        </div>
-
+      <section className="relative bg-slate-50 border-b border-slate-200/80 py-10 md:py-14 overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             {/* Left Content */}
             <div className="lg:col-span-7 space-y-6">
               <ScrollReveal direction="up">
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur-xs border border-blue-200 text-blue-700 text-xs font-black tracking-wide shadow-xs">
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#233F8C]/10 border border-[#233F8C]/25 text-[#233F8C] text-xs font-black tracking-wide shadow-xs">
                   <IconComponent className="w-4 h-4" />
                   <span>{service.badge}</span>
                 </div>
@@ -153,8 +140,8 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
               {/* Quick Info Grid */}
               <ScrollReveal direction="up" delay={200}>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-                  <div className="bg-white/95 backdrop-blur-xs p-4 rounded-2xl border border-blue-100/90 shadow-xs hover:border-blue-300 hover:shadow-md transition-all flex items-start gap-3.5 group">
-                    <div className="p-2.5 rounded-xl bg-blue-50 text-blue-600 shrink-0 group-hover:scale-105 transition-transform">
+                  <div className="bg-white/95 backdrop-blur-xs p-4 rounded-2xl border border-[#233F8C]/20 shadow-xs hover:border-[#233F8C]/50 hover:shadow-md transition-all flex items-start gap-3.5 group">
+                    <div className="p-2.5 rounded-xl bg-[#233F8C]/10 text-[#233F8C] shrink-0 group-hover:scale-105 transition-transform">
                       <Users className="w-5 h-5" />
                     </div>
                     <div>
@@ -200,22 +187,12 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                 <div className="flex flex-wrap items-center gap-4 pt-4">
                   <Link
                     href={`/contact?service=${encodeURIComponent(service.title)}`}
-                    className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-sm shadow-lg shadow-blue-600/25 transition-all group"
+                    className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-sm shadow-lg shadow-[#233F8C]/25 transition-all group"
                   >
                     <Calendar className="w-4 h-4" />
                     <span>Book an Appointment</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                   </Link>
-
-                  <a
-                    href={whatsappUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm shadow-md transition-all"
-                  >
-                    <MessageSquare className="w-4 h-4 fill-white" />
-                    <span>Ask on WhatsApp</span>
-                  </a>
                 </div>
               </ScrollReveal>
             </div>
@@ -250,9 +227,6 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
 
       {/* 3. Detailed Overview & Who Needs This */}
       <section className="py-12 md:py-16 bg-white relative overflow-hidden">
-        {/* Subtle decorative dot pattern */}
-        <div className="absolute inset-0 bg-[radial-gradient(#e2e8f0_1px,transparent_1px)] [background-size:24px_24px] opacity-40 pointer-events-none" />
-
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
             {/* Left: Multi-paragraph clinical overview */}
@@ -295,8 +269,8 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                       } gap-3`}
                     >
                       {service.features.map((feat, fIdx) => (
-                        <div key={fIdx} className="bg-gradient-to-br from-blue-50/60 via-slate-50 to-indigo-50/30 border border-blue-100/80 rounded-2xl p-4 text-center shadow-2xs hover:border-blue-300 hover:shadow-xs transition-all">
-                          <CheckCircle2 className="w-5 h-5 text-blue-600 mx-auto mb-2" />
+                        <div key={fIdx} className="bg-[#233F8C]/5 border border-[#233F8C]/20 rounded-2xl p-4 text-center shadow-2xs hover:border-[#233F8C]/50 hover:shadow-xs transition-all">
+                          <CheckCircle2 className="w-5 h-5 text-[#233F8C] mx-auto mb-2" />
                           <span className="text-xs font-black text-slate-900 block">{feat}</span>
                         </div>
                       ))}
@@ -334,7 +308,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                   <div className="pt-2">
                     <Link
                       href="/contact"
-                      className="w-full py-3.5 px-4 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-xs text-center shadow-lg transition-all flex items-center justify-center gap-2 group"
+                      className="w-full py-3.5 px-4 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-xs text-center shadow-lg transition-all flex items-center justify-center gap-2 group"
                     >
                       <span>Schedule Free Screening Call</span>
                       <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -362,17 +336,17 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
             {service.clinicalProcess.map((proc, idx) => (
               <ScrollReveal key={idx} delay={idx * 120} direction="up">
-                <div className="bg-white rounded-3xl p-7 border-2 border-blue-100/90 shadow-xs hover:shadow-xl hover:shadow-blue-500/10 hover:border-blue-500 transition-all duration-300 flex flex-col justify-between h-full relative group">
+                <div className="bg-white rounded-3xl p-7 border-2 border-[#233F8C]/20 shadow-xs hover:shadow-xl hover:shadow-[#233F8C]/10 hover:border-[#233F8C] transition-all duration-300 flex flex-col justify-between h-full relative group">
                   <div className="space-y-4">
                     <div className="flex items-center justify-between">
-                      <span className="text-3xl font-black bg-gradient-to-r from-blue-600 to-teal-500 bg-clip-text text-transparent group-hover:scale-105 transition-transform">
+                      <span className="text-3xl font-black text-[#233F8C] group-hover:scale-105 transition-transform">
                         {proc.stepNumber}
                       </span>
-                      <span className="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-100">
+                      <span className="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#233F8C]/10 text-[#233F8C] border border-[#233F8C]/25">
                         Step {idx + 1}
                       </span>
                     </div>
-                    <h3 className="text-base font-black text-slate-900 leading-snug group-hover:text-blue-600 transition-colors">
+                    <h3 className="text-base font-black text-slate-900 leading-snug group-hover:text-[#233F8C] transition-colors">
                       {proc.title}
                     </h3>
                     <p className="text-slate-600 text-xs leading-relaxed">
@@ -394,7 +368,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
             <div className="absolute bottom-0 left-0 -ml-16 -mb-16 w-80 h-80 bg-teal-500/15 rounded-full blur-3xl pointer-events-none" />
             
             <div className="relative z-10 max-w-3xl space-y-6">
-              <span className="px-3.5 py-1 rounded-full text-xs font-extrabold bg-blue-600 text-white uppercase tracking-wider shadow-sm">
+              <span className="px-3.5 py-1 rounded-full text-xs font-extrabold bg-[#233F8C] text-white border border-white/25 uppercase tracking-wider shadow-sm">
                 Start Your Child's Journey
               </span>
               <h2 className="text-3xl sm:text-4xl font-black leading-tight">
@@ -406,21 +380,12 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
               <div className="flex flex-wrap gap-4 pt-2">
                 <Link
                   href={`/contact?service=${encodeURIComponent(service.title)}`}
-                  className="px-7 py-3.5 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white font-extrabold text-sm shadow-lg shadow-blue-600/30 transition-all flex items-center gap-2 group"
+                  className="px-7 py-3.5 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-sm shadow-lg shadow-[#233F8C]/30 transition-all flex items-center gap-2 group"
                 >
                   <Calendar className="w-4 h-4" />
                   <span>Book an Appointment</span>
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </Link>
-                <a
-                  href={whatsappUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-7 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-extrabold text-sm backdrop-blur-md transition-all flex items-center gap-2 border border-white/20"
-                >
-                  <MessageSquare className="w-4 h-4" />
-                  <span>Chat with Clinical Expert</span>
-                </a>
               </div>
             </div>
           </div>

@@ -33,7 +33,7 @@ export default function ServiceFaqAccordion({ faqs }: ServiceFaqAccordionProps) 
             key={idx}
             className={`bg-white rounded-2xl border transition-all duration-200 overflow-hidden ${
               isOpen
-                ? "border-blue-500/60 shadow-md shadow-blue-500/5 ring-1 ring-blue-500/20"
+                ? "border-[#233F8C]/60 shadow-md shadow-[#233F8C]/10 ring-1 ring-[#233F8C]/20"
                 : "border-slate-200/90 shadow-2xs hover:border-slate-300 hover:shadow-xs"
             }`}
           >
@@ -47,15 +47,15 @@ export default function ServiceFaqAccordion({ faqs }: ServiceFaqAccordionProps) 
                 <div
                   className={`w-8 h-8 rounded-xl flex items-center justify-center shrink-0 transition-colors ${
                     isOpen
-                      ? "bg-blue-50 text-blue-600"
-                      : "bg-slate-100 text-slate-500 group-hover:text-blue-600 group-hover:bg-blue-50/50"
+                      ? "bg-[#233F8C]/10 text-[#233F8C]"
+                      : "bg-slate-100 text-slate-500 group-hover:text-[#233F8C] group-hover:bg-[#233F8C]/10"
                   }`}
                 >
                   <HelpCircle className="w-4 h-4" />
                 </div>
                 <h3
                   className={`text-sm sm:text-base font-bold transition-colors ${
-                    isOpen ? "text-blue-900" : "text-slate-900 group-hover:text-blue-600"
+                    isOpen ? "text-[#233F8C]" : "text-slate-900 group-hover:text-[#233F8C]"
                   }`}
                 >
                   {faq.question}
@@ -65,7 +65,7 @@ export default function ServiceFaqAccordion({ faqs }: ServiceFaqAccordionProps) 
               <div
                 className={`w-7 h-7 rounded-lg flex items-center justify-center shrink-0 transition-all duration-300 ${
                   isOpen
-                    ? "bg-blue-100/70 text-blue-700 rotate-180"
+                    ? "bg-[#233F8C]/10 text-[#233F8C] rotate-180"
                     : "bg-slate-100 text-slate-400 group-hover:text-slate-600 group-hover:bg-slate-200/70"
                 }`}
               >

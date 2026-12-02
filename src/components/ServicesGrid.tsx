@@ -26,79 +26,79 @@ const iconMap: Record<string, any> = {
 };
 
 const DEFAULT_SERVICES = [
-    {
-      id: "aba-therapy",
-      title: "ABA Therapy (Applied Behavior Analysis)",
-      badge: "OAP Covered",
-      badgeBg: "bg-blue-600",
-      iconBg: "bg-blue-600",
-      bulletColor: "text-blue-600",
-      icon: Brain,
-      image: "/hero_child_therapy.jpg",
-      imgAlt: "ABA Therapy session",
-      description:
-        "Evidence-based Applied Behaviour Analysis (ABA) targeting functional communication, positive behavior reinforcement, play skills, self-help, and individualized developmental milestones for ages 2 to 20.",
-      features: [
-        "RBA Supervised Clinical Care",
-        "Ages 2 to 20 Years",
-        "Target Verbal & Daily Life Skills",
-      ],
-    },
-    {
-      id: "speech-therapy",
-      title: "Speech and Language Service (SLP)",
-      badge: "Communication Care",
-      badgeBg: "bg-teal-600",
-      iconBg: "bg-teal-600",
-      bulletColor: "text-teal-600",
-      icon: MessageCircle,
-      image: "/hero_speech_therapy.jpg",
-      imgAlt: "Speech and language therapy session",
-      description:
-        "Comprehensive Speech-Language Pathology (SLP) assessments and individualized therapy targeting verbal articulation, early vocalizations, receptive language, and alternative communication (AAC).",
-      features: [
-        "Registered SLP Clinical Lead",
-        "Language & Articulation Skills",
-        "Combined SLP + ABA Methods",
-      ],
-    },
-    {
-      id: "occupational-therapy",
-      title: "Occupational Therapy (OT)",
-      badge: "Motor & Sensory",
-      badgeBg: "bg-indigo-600",
-      iconBg: "bg-indigo-600",
-      bulletColor: "text-indigo-600",
-      icon: Activity,
-      image: "/gallery_sensory_gym.jpg",
-      imgAlt: "Sensory gym occupational therapy",
-      description:
-        "Targeted occupational therapy directly addressing fine and gross motor development, sensory regulation, core coordination, handwriting, and essential daily living independence.",
-      features: [
-        "Fine & Gross Motor Skills",
-        "Sensory Processing & Regulation",
-        "Daily Living Independence",
-      ],
-    },
-    {
-      id: "life-skills",
-      title: "Life Skills & Group Programs",
-      badge: "Ages 9–18 & Groups",
-      badgeBg: "bg-purple-600",
-      iconBg: "bg-purple-600",
-      bulletColor: "text-purple-600",
-      icon: Compass,
-      image: "/gallery_group_play.jpg",
-      imgAlt: "Life skills and social peer group session",
-      description:
-        "Integrated peer social groups and practical life skills training for ages 9–18, plus pre-employment readiness to build lasting friendship, independence, and career exploration.",
-      features: [
-        "Ages 9–18 Dedicated Focus",
-        "Structured Peer Social Groups",
-        "Pre-Employment Skills (Prerequisite Needed)",
-      ],
-    },
-  ];
+  {
+    id: "aba-therapy",
+    title: "ABA Therapy (Applied Behavior Analysis)",
+    badge: "OAP Covered",
+    badgeBg: "bg-[#233F8C]",
+    iconBg: "bg-[#233F8C]",
+    bulletColor: "text-[#233F8C]",
+    icon: Brain,
+    image: "/hero_child_therapy.jpg",
+    imgAlt: "ABA Therapy session",
+    description:
+      "Evidence-based Applied Behaviour Analysis (ABA) targeting functional communication, positive behavior reinforcement, play skills, self-help, and individualized developmental milestones for ages 2 to 20.",
+    features: [
+      "RBA Supervised Clinical Care",
+      "Ages 2 to 20 Years",
+      "Target Verbal & Daily Life Skills",
+    ],
+  },
+  {
+    id: "speech-therapy",
+    title: "Speech and Language Service (SLP)",
+    badge: "Communication Care",
+    badgeBg: "bg-teal-600",
+    iconBg: "bg-teal-600",
+    bulletColor: "text-teal-600",
+    icon: MessageCircle,
+    image: "/hero_speech_therapy.jpg",
+    imgAlt: "Speech and language therapy session",
+    description:
+      "Comprehensive Speech-Language Pathology (SLP) assessments and individualized therapy targeting verbal articulation, early vocalizations, receptive language, and alternative communication (AAC).",
+    features: [
+      "Registered SLP Clinical Lead",
+      "Language & Articulation Skills",
+      "Combined SLP + ABA Methods",
+    ],
+  },
+  {
+    id: "occupational-therapy",
+    title: "Occupational Therapy (OT)",
+    badge: "Motor & Sensory",
+    badgeBg: "bg-indigo-600",
+    iconBg: "bg-indigo-600",
+    bulletColor: "text-indigo-600",
+    icon: Activity,
+    image: "/gallery_sensory_gym.jpg",
+    imgAlt: "Sensory gym occupational therapy",
+    description:
+      "Targeted occupational therapy directly addressing fine and gross motor development, sensory regulation, core coordination, handwriting, and essential daily living independence.",
+    features: [
+      "Fine & Gross Motor Skills",
+      "Sensory Processing & Regulation",
+      "Daily Living Independence",
+    ],
+  },
+  {
+    id: "life-skills",
+    title: "Life Skills & Group Programs",
+    badge: "Ages 9–18 & Groups",
+    badgeBg: "bg-purple-600",
+    iconBg: "bg-purple-600",
+    bulletColor: "text-purple-600",
+    icon: Compass,
+    image: "/gallery_group_play.jpg",
+    imgAlt: "Life skills and social peer group session",
+    description:
+      "Integrated peer social groups and practical life skills training for ages 9–18, plus pre-employment readiness to build lasting friendship, independence, and career exploration.",
+    features: [
+      "Ages 9–18 Dedicated Focus",
+      "Structured Peer Social Groups",
+      "Pre-Employment Skills (Prerequisite Needed)",
+    ],
+  },
+];
 
 function formatDbService(s: any) {
   let parsedFeatures: string[] = [];
@@ -115,9 +115,9 @@ function formatDbService(s: any) {
     id: s.slug || s.id,
     title: s.title,
     badge: s.badge || "Clinical Care",
-    badgeBg: s.badgeBg || "bg-blue-600",
-    iconBg: s.iconBg || s.badgeBg || "bg-blue-600",
-    bulletColor: s.bulletColor || "text-blue-600",
+    badgeBg: s.badgeBg || "bg-[#233F8C]",
+    iconBg: s.iconBg || s.badgeBg || "bg-[#233F8C]",
+    bulletColor: s.bulletColor || "text-[#233F8C]",
     icon: iconMap[s.iconName || "Brain"] || Brain,
     image: s.image || "/hero_child_therapy.jpg",
     imgAlt: s.title,
@@ -165,14 +165,7 @@ export default function ServicesGrid({ limit, initialServices }: { limit?: numbe
   const displayedServices = limit ? services.slice(0, limit) : services;
 
   return (
-    <section className="py-16 md:py-24 bg-slate-50/70 relative overflow-hidden">
-      {/* Soft Light Ambient Glows & Dot Grid Background */}
-      <div className="absolute inset-0 pointer-events-none z-0">
-        <div className="absolute -top-32 -right-32 w-[550px] h-[550px] bg-sky-200/40 rounded-full blur-3xl" />
-        <div className="absolute -bottom-32 -left-32 w-[550px] h-[550px] bg-indigo-100/50 rounded-full blur-3xl" />
-        <div className="absolute inset-0 bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:28px_28px] opacity-40" />
-      </div>
-
+    <section className="py-16 md:py-24 bg-[#E9F3E6] relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
         <ScrollReveal direction="up">
@@ -194,7 +187,7 @@ export default function ServicesGrid({ limit, initialServices }: { limit?: numbe
 
             return (
               <ScrollReveal key={svc.id} delay={(idx % 2) * 120} direction="up">
-                <div className="bg-white rounded-3xl overflow-hidden border-2 border-slate-200/90 shadow-md hover:shadow-2xl hover:shadow-blue-600/10 hover:border-blue-600 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full group">
+                <div className="bg-white rounded-3xl overflow-hidden border-2 border-slate-200/90 shadow-md hover:shadow-2xl hover:shadow-[#233F8C]/10 hover:border-[#233F8C] hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full group">
                   <div>
                     {/* Clickable Image Frame */}
                     <Link href={cardUrl} className="block relative aspect-16/10 w-full overflow-hidden bg-slate-100 group/img">
@@ -224,8 +217,8 @@ export default function ServicesGrid({ limit, initialServices }: { limit?: numbe
                             <Icon className="w-5.5 h-5.5 stroke-[2.5]" />
                           </div>
                         </Link>
-                        <Link href={cardUrl} className="group-hover:text-blue-600 transition-colors">
-                          <h3 className="text-xl sm:text-2xl font-black text-slate-900 group-hover:text-blue-600 transition-colors leading-tight pt-0.5">
+                        <Link href={cardUrl} className="group-hover:text-[#233F8C] transition-colors">
+                          <h3 className="text-xl sm:text-2xl font-black text-slate-900 group-hover:text-[#233F8C] transition-colors leading-tight pt-0.5">
                             {svc.title}
                           </h3>
                         </Link>
@@ -254,7 +247,7 @@ export default function ServicesGrid({ limit, initialServices }: { limit?: numbe
                       /* Homepage Card Button -> Redirects to /services */
                       <Link
                         href="/services"
-                        className="w-full py-3.5 px-5 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs tracking-wider transition-all duration-300 flex items-center justify-center gap-2 shadow-md shadow-blue-600/20 hover:shadow-lg hover:shadow-blue-600/30 transform hover:-translate-y-0.5 text-center group/btn"
+                        className="w-full py-3.5 px-5 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-xs tracking-wider transition-all duration-300 flex items-center justify-center gap-2 shadow-md shadow-[#233F8C]/20 hover:shadow-lg hover:shadow-[#233F8C]/30 transform hover:-translate-y-0.5 text-center group/btn"
                       >
                         <span>Explore In Services</span>
                         <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
@@ -264,7 +257,7 @@ export default function ServicesGrid({ limit, initialServices }: { limit?: numbe
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         <Link
                           href={`/contact?service=${encodeURIComponent(svc.title)}`}
-                          className="py-3 px-4 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs tracking-wider transition-all duration-300 flex items-center justify-center gap-2 shadow-md shadow-blue-600/20 hover:shadow-lg hover:shadow-blue-600/30 transform hover:-translate-y-0.5 text-center"
+                          className="py-3 px-4 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-xs tracking-wider transition-all duration-300 flex items-center justify-center gap-2 shadow-md shadow-[#233F8C]/20 hover:shadow-lg hover:shadow-[#233F8C]/30 transform hover:-translate-y-0.5 text-center"
                         >
                           <Calendar className="w-4 h-4 shrink-0" />
                           <span>Book Appointment</span>
@@ -272,7 +265,7 @@ export default function ServicesGrid({ limit, initialServices }: { limit?: numbe
 
                         <Link
                           href={detailUrl}
-                          className="py-3 px-4 rounded-2xl bg-slate-100 hover:bg-blue-50 text-slate-800 hover:text-blue-700 border border-slate-200 hover:border-blue-300 font-extrabold text-xs tracking-wider transition-all duration-300 flex items-center justify-center gap-1.5 text-center group/btn"
+                          className="py-3 px-4 rounded-2xl bg-slate-100 hover:bg-[#233F8C]/10 text-slate-800 hover:text-[#233F8C] border border-slate-200 hover:border-[#233F8C]/40 font-extrabold text-xs tracking-wider transition-all duration-300 flex items-center justify-center gap-1.5 text-center group/btn"
                         >
                           <span>View Details</span>
                           <ArrowRight className="w-3.5 h-3.5 shrink-0 group-hover/btn:translate-x-1 transition-transform" />
@@ -291,7 +284,7 @@ export default function ServicesGrid({ limit, initialServices }: { limit?: numbe
           <div className="text-center pt-12">
             <Link
               href="/services"
-              className="inline-flex items-center gap-2.5 px-8 py-4 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-xs uppercase tracking-wider shadow-lg hover:shadow-xl transition-all group"
+              className="inline-flex items-center gap-2.5 px-8 py-4 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-xs uppercase tracking-wider shadow-lg shadow-[#233F8C]/25 hover:shadow-xl transition-all group"
             >
               <span>Explore All Clinical Services</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform text-sky-400" />

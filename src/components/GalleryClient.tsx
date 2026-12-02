@@ -195,15 +195,14 @@ export default function GalleryClient({
                 alt={heroData.title}
                 className="w-full h-full object-cover object-center transform animate-kenburns"
               />
-              <div className="absolute inset-0 bg-gradient-to-r from-slate-950/75 via-slate-950/50 to-slate-950/30" />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-slate-950/20" />
+              <div className="absolute inset-0 bg-slate-950/30" />
             </div>
           )}
 
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-4">
             {heroData.badge && (
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/20 backdrop-blur-md text-blue-300 border border-blue-500/30 text-xs font-extrabold uppercase tracking-wider shadow-lg">
-                <Camera className="w-4 h-4 text-blue-400" />
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#233F8C] text-white border border-white/25 text-xs font-extrabold uppercase tracking-wider shadow-lg">
+                <Camera className="w-4 h-4 text-white/90" />
                 <span>{heroData.badge}</span>
               </div>
             )}
@@ -220,14 +219,7 @@ export default function GalleryClient({
       )}
 
       {/* Filter Tabs & Clean Image Gallery Grid */}
-      <section className="py-16 bg-slate-50 relative overflow-hidden">
-        {/* Soft Light Ambient Glows & Dot Grid Background */}
-        <div className="absolute inset-0 pointer-events-none z-0">
-          <div className="absolute -top-32 -left-32 w-[550px] h-[550px] bg-sky-200/40 rounded-full blur-3xl" />
-          <div className="absolute -bottom-32 -right-32 w-[550px] h-[550px] bg-indigo-100/50 rounded-full blur-3xl" />
-          <div className="absolute inset-0 bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:28px_28px] opacity-40" />
-        </div>
-
+      <section className="py-16 bg-white relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           {/* Section Heading */}
           <ScrollReveal direction="up">
@@ -251,11 +243,10 @@ export default function GalleryClient({
                       setSelectedIndex(null);
                     }}
                     type="button"
-                    className={`px-5 py-2.5 rounded-2xl text-xs font-extrabold transition-all duration-300 cursor-pointer ${
-                      activeTab === cat
-                        ? "bg-blue-600 text-white shadow-lg shadow-blue-600/25 scale-105"
-                        : "bg-white text-slate-700 hover:bg-slate-200/80 border border-slate-200/90 shadow-2xs"
-                    }`}
+                    className={`px-5 py-2.5 rounded-2xl text-xs font-extrabold transition-all duration-300 cursor-pointer ${activeTab === cat
+                      ? "bg-[#233F8C] text-white shadow-lg shadow-[#233F8C]/25 scale-105"
+                      : "bg-white text-slate-700 hover:bg-slate-200/80 border border-slate-200/90 shadow-2xs"
+                      }`}
                   >
                     {cat}
                   </button>
@@ -271,7 +262,7 @@ export default function GalleryClient({
                 <ScrollReveal key={item.id} delay={(idx % 3) * 120} direction="up">
                   <div
                     onClick={() => setSelectedIndex(idx)}
-                    className="group relative aspect-4/3 rounded-3xl overflow-hidden border-2 border-slate-200/90 shadow-md hover:shadow-2xl hover:border-blue-500 hover:-translate-y-1.5 transition-all duration-300 cursor-pointer bg-slate-950"
+                    className="group relative aspect-4/3 rounded-3xl overflow-hidden border-2 border-slate-200/90 shadow-md hover:shadow-2xl hover:border-[#233F8C] hover:-translate-y-1.5 transition-all duration-300 cursor-pointer bg-slate-950"
                   >
                     <img
                       src={item.image}
@@ -280,7 +271,7 @@ export default function GalleryClient({
                     />
 
                     <div className="absolute inset-0 bg-slate-950/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                      <span className="px-5 py-2.5 rounded-full bg-blue-600 text-white font-extrabold text-xs flex items-center gap-2 shadow-2xl backdrop-blur-md border border-blue-400/40 transform scale-90 group-hover:scale-100 transition-transform duration-300">
+                      <span className="px-5 py-2.5 rounded-full bg-[#233F8C] text-white font-extrabold text-xs flex items-center gap-2 shadow-2xl backdrop-blur-md border border-white/25 transform scale-90 group-hover:scale-100 transition-transform duration-300">
                         <Eye className="w-4 h-4" />
                         <span>View Photo</span>
                       </span>
@@ -305,7 +296,7 @@ export default function GalleryClient({
                 <div className="pt-2">
                   <Link
                     href="/contact"
-                    className="inline-flex items-center gap-2 px-7 py-3.5 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-sm shadow-lg shadow-blue-600/30 transition-all"
+                    className="inline-flex items-center gap-2 px-7 py-3.5 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-sm shadow-lg shadow-[#233F8C]/30 transition-all"
                   >
                     <span>Schedule Facility Visit</span>
                     <ArrowRight className="w-4 h-4" />
@@ -338,7 +329,7 @@ export default function GalleryClient({
               handlePrev();
             }}
             type="button"
-            className="fixed left-4 sm:left-8 top-1/2 -translate-y-1/2 z-50 p-3.5 sm:p-4 rounded-full bg-white/10 hover:bg-blue-600 text-white backdrop-blur-md transition-all shadow-xl hover:scale-110 cursor-pointer border border-white/15"
+            className="fixed left-4 sm:left-8 top-1/2 -translate-y-1/2 z-50 p-3.5 sm:p-4 rounded-full bg-white/10 hover:bg-[#233F8C] text-white backdrop-blur-md transition-all shadow-xl hover:scale-110 cursor-pointer border border-white/15"
             aria-label="Previous Image"
           >
             <ChevronLeft className="w-6 h-6 sm:w-7 sm:h-7 stroke-[3]" />
@@ -350,7 +341,7 @@ export default function GalleryClient({
               handleNext();
             }}
             type="button"
-            className="fixed right-4 sm:right-8 top-1/2 -translate-y-1/2 z-50 p-3.5 sm:p-4 rounded-full bg-white/10 hover:bg-blue-600 text-white backdrop-blur-md transition-all shadow-xl hover:scale-110 cursor-pointer border border-white/15"
+            className="fixed right-4 sm:right-8 top-1/2 -translate-y-1/2 z-50 p-3.5 sm:p-4 rounded-full bg-white/10 hover:bg-[#233F8C] text-white backdrop-blur-md transition-all shadow-xl hover:scale-110 cursor-pointer border border-white/15"
             aria-label="Next Image"
           >
             <ChevronRight className="w-6 h-6 sm:w-7 sm:h-7 stroke-[3]" />
@@ -367,7 +358,7 @@ export default function GalleryClient({
             />
 
             <div className="mt-4 px-5 py-2.5 rounded-full bg-slate-900/90 border border-white/15 backdrop-blur-md text-white flex flex-wrap items-center justify-center gap-3 text-xs font-bold shadow-xl">
-              <span className="px-3 py-0.5 rounded-full bg-blue-600 text-white font-extrabold text-[11px]">
+              <span className="px-3 py-0.5 rounded-full bg-[#233F8C] text-white font-extrabold text-[11px]">
                 {filteredItems[selectedIndex].category}
               </span>
               <span className="text-slate-200 font-extrabold truncate max-w-xs sm:max-w-md">

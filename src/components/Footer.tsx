@@ -3,7 +3,6 @@
 import React from "react";
 import Link from "next/link";
 import {
-  HeartHandshake,
   Phone,
   Mail,
   MapPin,
@@ -39,18 +38,15 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800/80">
           {/* Col 1: Logo & Overview */}
           <div className="space-y-4">
-            <Link href="/" className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-sky-500 to-blue-600 flex items-center justify-center text-white shadow-md shadow-sky-500/20">
-                <HeartHandshake className="w-5 h-5" />
-              </div>
-              <div>
-                <span className="text-lg font-black tracking-tight text-white block leading-none">
-                  RADIANT
-                </span>
-                <span className="text-[11px] font-extrabold tracking-widest text-sky-400 uppercase block mt-0.5">
-                  Autism Center
-                </span>
-              </div>
+            <Link
+              href="/"
+              className="inline-flex items-center bg-white/95 px-4 py-2.5 rounded-2xl shadow-md hover:shadow-lg transition-shadow"
+            >
+              <img
+                src="/radiant-logo.png"
+                alt="Radiant Autism Center — Learn, Grow, Thrive"
+                className="h-16 w-auto object-contain"
+              />
             </Link>
             <p className="text-slate-400 text-sm leading-relaxed">
               Empowering children with autism and determination through compassionate, evidence-based ABA, speech, and occupational therapy supervised by Registered Behaviour Analysts (RBA, Ontario).
@@ -74,6 +70,9 @@ export default function Footer() {
                 { name: "About Us", path: "/about" },
                 { name: "Services", path: "/services" },
                 { name: "Contact Us", path: "/contact" },
+                { name: "Privacy Policy", path: "/privacy-policy" },
+                { name: "Refund & Cancellation Policy", path: "/refund-policy" },
+                { name: "Terms & Conditions", path: "/terms-and-conditions" },
               ].map((item) => (
                 <li key={item.path}>
                   <Link
@@ -143,9 +142,24 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom copyright & Developer Credit */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        {/* Bottom copyright, Legal Links & Developer Credit */}
+        <div className="pt-8 flex flex-col lg:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p>© {new Date().getFullYear()} Radiant Autism Center. All Rights Reserved.</p>
+
+          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-slate-400 font-medium">
+            <Link href="/privacy-policy" className="hover:text-sky-400 transition-colors">
+              Privacy Policy
+            </Link>
+            <span className="text-slate-700">•</span>
+            <Link href="/refund-policy" className="hover:text-sky-400 transition-colors">
+              Refund Policy
+            </Link>
+            <span className="text-slate-700">•</span>
+            <Link href="/terms-and-conditions" className="hover:text-sky-400 transition-colors">
+              Terms & Conditions
+            </Link>
+          </div>
+
           <div className="flex items-center gap-2 text-slate-400">
             <Code2 className="w-3.5 h-3.5 text-sky-400" />
             <span>Designed & Developed by</span>

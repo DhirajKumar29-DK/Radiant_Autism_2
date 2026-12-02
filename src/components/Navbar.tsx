@@ -3,12 +3,46 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { HeartHandshake, Menu, X, PhoneCall, ChevronRight } from "lucide-react";
+import { Menu, X, PhoneCall, ChevronRight, Phone, Mail } from "lucide-react";
+import DirectEmailLink from "@/components/common/DirectEmailLink";
 
 interface NavLink {
   name: string;
   path: string;
 }
+
+const TOP_SOCIAL_LINKS = [
+  {
+    label: "Facebook",
+    href: "https://facebook.com/radiantautism",
+    icon: (
+      <svg className="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+      </svg>
+    ),
+  },
+  {
+    label: "Instagram",
+    href: "https://instagram.com/radiantautism",
+    icon: (
+      <svg className="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+      </svg>
+    ),
+  },
+  {
+    label: "YouTube",
+    href: "https://youtube.com/@radiantautism",
+    icon: (
+      <svg className="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
+        <path d="m10 15 5-3-5-3v6Z" />
+      </svg>
+    ),
+  },
+];
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -53,29 +87,63 @@ export default function Navbar() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-50 bg-slate-50/95 backdrop-blur-md border-b-2 border-slate-200/90 shadow-sm relative overflow-hidden">
-      {/* Contact Section Style Soft Light Ambient Glows & Dot Grid */}
-      <div className="absolute inset-0 pointer-events-none z-0">
-        <div className="absolute -top-12 left-1/4 w-72 h-72 bg-sky-200/35 rounded-full blur-2xl" />
-        <div className="absolute -bottom-12 right-1/4 w-72 h-72 bg-indigo-100/40 rounded-full blur-2xl" />
-        <div className="absolute inset-0 bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:24px_24px] opacity-40" />
+    <>
+      {/* Top Contact Bar (Phone, Email & Social Links) */}
+      <div className="bg-[#233F8C] text-white text-[11px] sm:text-xs font-semibold border-b border-[#1a3070]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1 flex flex-wrap items-center justify-center sm:justify-between gap-x-6 gap-y-1">
+          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+            <a
+              href="tel:+14374108237"
+              className="inline-flex items-center gap-1.5 text-white/95 hover:text-white transition-colors"
+            >
+              <Phone className="w-3 h-3 shrink-0" />
+              <span>437-410-8237</span>
+            </a>
+
+            <span className="hidden md:inline text-white/25">|</span>
+
+            <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-0.5">
+              <span className="inline-flex items-center gap-1.5 text-white/95 hover:text-white transition-colors">
+                <Mail className="w-3 h-3 shrink-0" />
+                <DirectEmailLink email="akz.can@gmail.com" className="hover:underline" />
+              </span>
+              <span className="text-white/40 hidden sm:inline">•</span>
+              <DirectEmailLink
+                email="shhameed11@gmail.com"
+                className="text-white/95 hover:text-white hover:underline transition-colors"
+              />
+            </div>
+          </div>
+
+          {/* Social Icons: Facebook, Instagram, YouTube */}
+          <div className="flex items-center gap-1.5">
+            {TOP_SOCIAL_LINKS.map((social) => (
+              <a
+                key={social.label}
+                href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={social.label}
+                title={social.label}
+                className="w-5 h-5 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors"
+              >
+                {social.icon}
+              </a>
+            ))}
+          </div>
+        </div>
       </div>
 
+      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-sm relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-3 group">
-            <div className="w-11 h-11 rounded-2xl bg-gradient-to-tr from-sky-500 via-blue-600 to-indigo-600 flex items-center justify-center text-white shadow-md shadow-blue-600/25 group-hover:scale-105 transition-transform duration-300">
-              <HeartHandshake className="w-6 h-6" />
-            </div>
-            <div>
-              <span className="text-xl font-black tracking-tight bg-gradient-to-r from-blue-900 via-sky-700 to-indigo-800 bg-clip-text text-transparent">
-                RADIANT
-              </span>
-              <span className="block text-[10px] font-black tracking-widest text-slate-500 uppercase">
-                Autism Center
-              </span>
-            </div>
+          <Link href="/" className="flex items-center shrink-0 group focus:outline-none">
+            <img
+              src="/radiant-logo.png"
+              alt="Radiant Autism Center — Learn, Grow, Thrive"
+              className="h-14 sm:h-[68px] w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+            />
           </Link>
 
           {/* Desktop Nav Links */}
@@ -87,11 +155,10 @@ export default function Navbar() {
                   key={`${link.path}-${idx}`}
                   href={link.path}
                   prefetch={true}
-                  className={`px-4 py-2 rounded-xl text-xs font-black transition-all duration-200 ${
-                    isActive
-                      ? "bg-white text-blue-700 shadow-sm border border-slate-200/90"
-                      : "text-slate-700 hover:text-blue-600 hover:bg-white/80"
-                  }`}
+                  className={`px-3 lg:px-4 py-2 text-sm lg:text-base font-black transition-colors duration-200 focus:outline-none focus-visible:outline-none ${isActive
+                    ? "text-[#233F8C]"
+                    : "text-slate-700 hover:text-[#233F8C]"
+                    }`}
                 >
                   {link.name}
                 </Link>
@@ -104,7 +171,7 @@ export default function Navbar() {
             <Link
               href="/contact"
               prefetch={true}
-              className="flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs tracking-wider shadow-md shadow-blue-600/25 hover:shadow-lg hover:shadow-blue-600/35 transition-all duration-300 transform hover:-translate-y-0.5"
+              className="flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-xs tracking-wider shadow-md shadow-[#233F8C]/25 hover:shadow-lg hover:shadow-[#233F8C]/35 transition-all duration-300 transform hover:-translate-y-0.5"
             >
               <PhoneCall className="w-4 h-4" />
               <span>Get Support</span>
@@ -116,7 +183,7 @@ export default function Navbar() {
             <button
               onClick={() => setIsOpen(!isOpen)}
               type="button"
-              className="p-2.5 rounded-xl bg-slate-100 text-slate-800 hover:text-blue-600 hover:bg-slate-200 focus:outline-none transition-colors border border-slate-200"
+              className="p-2.5 rounded-xl bg-slate-100 text-slate-800 hover:text-[#233F8C] hover:bg-slate-200 focus:outline-none transition-colors border border-slate-200"
               aria-label="Toggle menu"
             >
               {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -136,11 +203,10 @@ export default function Navbar() {
                 href={link.path}
                 prefetch={true}
                 onClick={() => setIsOpen(false)}
-                className={`flex items-center justify-between px-4 py-3 rounded-xl text-base font-semibold transition-all ${
-                  isActive
-                    ? "bg-sky-50 text-sky-700 font-bold border border-sky-200/60"
-                    : "text-slate-700 hover:bg-slate-50 hover:text-sky-600"
-                }`}
+                className={`flex items-center justify-between px-4 py-3 text-base font-semibold transition-colors focus:outline-none focus-visible:outline-none ${isActive
+                  ? "text-[#233F8C] font-bold"
+                  : "text-slate-700 hover:text-[#233F8C]"
+                  }`}
               >
                 <span>{link.name}</span>
                 <ChevronRight className="w-4 h-4 text-slate-400" />
@@ -151,7 +217,7 @@ export default function Navbar() {
             <Link
               href="/contact"
               onClick={() => setIsOpen(false)}
-              className="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-blue-600 text-white font-bold text-center shadow-md shadow-blue-600/20"
+              className="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-bold text-center shadow-md shadow-[#233F8C]/20 transition-colors"
             >
               <PhoneCall className="w-4 h-4" />
               <span>Get Support</span>
@@ -159,6 +225,7 @@ export default function Navbar() {
           </div>
         </div>
       )}
-    </header>
+      </header>
+    </>
   );
 }

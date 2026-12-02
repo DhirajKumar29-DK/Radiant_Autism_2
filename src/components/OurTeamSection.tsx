@@ -125,8 +125,8 @@ export default function OurTeamSection({ initialMembers }: { initialMembers?: Te
         {/* Section Header */}
         <ScrollReveal direction="up">
           <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/20 backdrop-blur-md text-blue-300 border border-blue-500/30 text-xs font-black tracking-wide shadow-lg">
-              <Award className="w-4 h-4 text-blue-400" />
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#233F8C] text-white border border-white/25 text-xs font-black tracking-wide shadow-lg">
+              <Award className="w-4 h-4 text-white/90" />
               <span>Clinical Leadership & Staff</span>
             </div>
 
@@ -146,7 +146,7 @@ export default function OurTeamSection({ initialMembers }: { initialMembers?: Te
             <ScrollReveal key={member.id || idx} delay={(idx % 4) * 120} direction="up">
               <div
                 onClick={() => setSelectedMember(member)}
-                className="bg-slate-800/90 rounded-3xl overflow-hidden border-2 border-slate-700/80 shadow-xl hover:border-blue-400 hover:shadow-blue-500/20 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group cursor-pointer"
+                className="bg-slate-800/90 rounded-3xl overflow-hidden border-2 border-slate-700/80 shadow-xl hover:border-[#233F8C] hover:shadow-[#233F8C]/25 hover:-translate-y-1.5 transition-all duration-300 flex flex-col group cursor-pointer"
               >
                 {/* Compact Photo Box */}
                 <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-900">
@@ -193,7 +193,7 @@ export default function OurTeamSection({ initialMembers }: { initialMembers?: Te
 
             {/* Clinician Header with Photo */}
             <div className="flex flex-col sm:flex-row items-center sm:items-start gap-5">
-              <div className="w-24 h-24 rounded-2xl overflow-hidden bg-slate-100 border-2 border-blue-500/30 relative shrink-0 shadow-md">
+              <div className="w-24 h-24 rounded-2xl overflow-hidden bg-slate-100 border-2 border-[#233F8C]/30 relative shrink-0 shadow-md">
                 <img
                   src={selectedMember.image || "/founder_portrait.jpg"}
                   alt={selectedMember.name}
@@ -203,14 +203,14 @@ export default function OurTeamSection({ initialMembers }: { initialMembers?: Te
 
               <div className="text-center sm:text-left space-y-1.5 flex-1">
                 {selectedMember.badge && (
-                  <span className="inline-block px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-[11px] font-black tracking-wide border border-blue-200">
+                  <span className="inline-block px-3 py-1 rounded-full bg-[#233F8C]/10 text-[#233F8C] text-[11px] font-black tracking-wide border border-[#233F8C]/25">
                     {selectedMember.badge}
                   </span>
                 )}
                 <h3 className="text-2xl font-black text-slate-900 leading-tight">
                   {selectedMember.name}
                 </h3>
-                <p className="text-xs font-bold text-blue-600 tracking-wide">
+                <p className="text-xs font-bold text-[#233F8C] tracking-wide">
                   {selectedMember.role}
                 </p>
               </div>

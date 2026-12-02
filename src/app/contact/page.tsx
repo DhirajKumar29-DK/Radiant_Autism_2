@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import prisma from "@/lib/prisma";
 import { isPageRouteActive, getPageSections } from "@/lib/page-visibility";
 import ContactForm from "@/components/ContactForm";
-import { MapPin, Clock, MessageSquare } from "lucide-react";
+import { MapPin, Clock } from "lucide-react";
 
 export const revalidate = 60;
 
@@ -54,14 +54,13 @@ export default async function ContactPage() {
                 alt={hero.title}
                 className="w-full h-full object-cover object-center transform animate-kenburns"
               />
-              <div className="absolute inset-0 bg-gradient-to-r from-slate-950/75 via-slate-950/50 to-slate-950/30" />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-slate-950/20" />
+              <div className="absolute inset-0 bg-slate-950/30" />
             </div>
           )}
 
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-4">
             {hero.badge && (
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/20 backdrop-blur-md text-blue-300 border border-blue-500/30 text-xs font-extrabold uppercase tracking-wider shadow-lg">
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#233F8C] text-white border border-white/25 text-xs font-extrabold uppercase tracking-wider shadow-lg">
                 <span>{hero.badge}</span>
               </div>
             )}
@@ -88,7 +87,7 @@ export default async function ContactPage() {
       {sections.hoursCard !== false && (
         <section className="py-12 bg-white border-t border-slate-200">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 shadow-xl grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 shadow-xl grid grid-cols-1 md:grid-cols-2 gap-8">
               <div className="space-y-3">
                 <div className="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold">
                   <MapPin className="w-5 h-5" />
@@ -111,25 +110,6 @@ export default async function ContactPage() {
                   Saturday: 9:00 AM - 4:00 PM<br />
                   Sunday: Closed (Emergency on call)
                 </p>
-              </div>
-
-              <div className="space-y-3">
-                <div className="w-10 h-10 rounded-xl bg-sky-500/20 text-sky-400 flex items-center justify-center font-bold">
-                  <MessageSquare className="w-5 h-5" />
-                </div>
-                <h3 className="font-extrabold text-lg">Instant Connect</h3>
-                <p className="text-xs text-slate-300 leading-relaxed mb-3">
-                  Connect directly with our care intake officer on WhatsApp.
-                </p>
-                <a
-                  href="https://wa.me/14374108237?text=Hi%20Radiant%20Autism%20Center%2C%20I%20want%20to%20inquire%20about%20therapy%20services."
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow-sm"
-                >
-                  <MessageSquare className="w-4 h-4" />
-                  <span>Open WhatsApp Chat</span>
-                </a>
               </div>
             </div>
           </div>

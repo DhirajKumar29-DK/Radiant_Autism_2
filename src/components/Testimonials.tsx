@@ -85,13 +85,6 @@ export default function Testimonials() {
 
   return (
     <section className="py-16 md:py-28 bg-slate-50 relative overflow-clip">
-      {/* Soft Light Ambient Glows & Dot Grid Background */}
-      <div className="absolute inset-0 pointer-events-none z-0">
-        <div className="absolute -top-32 -right-32 w-[550px] h-[550px] bg-sky-200/40 rounded-full blur-3xl" />
-        <div className="absolute -bottom-32 -left-32 w-[550px] h-[550px] bg-indigo-100/50 rounded-full blur-3xl" />
-        <div className="absolute inset-0 bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:28px_28px] opacity-40" />
-      </div>
-
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start relative">
           {/* Left Column: Sticky Header & Rating Summary Box */}
@@ -99,14 +92,14 @@ export default function Testimonials() {
             <ScrollReveal direction="right">
               <div className="space-y-6">
                 {/* Badge */}
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-100/80 text-blue-700 border border-blue-200/80 text-xs font-black tracking-wide shadow-xs">
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#233F8C]/10 text-[#233F8C] border border-[#233F8C]/25 text-xs font-black tracking-wide shadow-xs">
                   <span>Parent Reflections</span>
                 </div>
 
                 {/* Title */}
                 <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-black tracking-tight leading-[1.12] text-slate-900">
                   Hear From Families <br />
-                  <span className="text-blue-600">Whose Lives Have Been Transformed</span>
+                  <span className="text-[#233F8C]">Whose Lives Have Been Transformed</span>
                 </h2>
 
                 {/* Subtitle */}
@@ -155,7 +148,7 @@ export default function Testimonials() {
                           unoptimized
                         />
                       ) : (
-                        <div className="w-full h-full flex items-center justify-center bg-gradient-to-tr from-sky-400 to-blue-600 text-white font-black text-3xl">
+                        <div className="w-full h-full flex items-center justify-center bg-gradient-to-tr from-[#233F8C] to-[#1a3070] text-white font-black text-3xl">
                           {rev.name.charAt(0)}
                         </div>
                       )}
@@ -171,7 +164,7 @@ export default function Testimonials() {
                             <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
                           ))}
                         </div>
-                        <Quote className="w-8 h-8 text-blue-200 group-hover:text-blue-500 transition-colors" />
+                        <Quote className="w-8 h-8 text-[#233F8C]/25 group-hover:text-[#233F8C] transition-colors" />
                       </div>
 
                       {/* Review Quote Text */}
@@ -182,7 +175,7 @@ export default function Testimonials() {
                       {/* Parent Info & Verified Badge */}
                       <div className="pt-2 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
                         <div>
-                          <h3 className="font-black text-sm text-slate-900 group-hover:text-blue-600 transition-colors">
+                          <h3 className="font-black text-sm text-slate-900 group-hover:text-[#233F8C] transition-colors">
                             {rev.name}
                           </h3>
                           <p className="text-xs text-slate-500 font-semibold">{rev.service || rev.role}</p>

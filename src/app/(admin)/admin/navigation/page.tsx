@@ -89,7 +89,7 @@ const PAGE_CONFIG: Record<
     sections: [
       { key: "hero", label: "Top Hero Banner", desc: "Contact page headline and information badge" },
       { key: "bookingForm", label: "Book an Appointment Form", desc: "Inquiry form with DDL multi-select & compact map" },
-      { key: "hoursCard", label: "Hours, Location & WhatsApp Card", desc: "Operating hours, physical address and instant chat" },
+      { key: "hoursCard", label: "Hours & Location Card", desc: "Operating hours and physical center address" },
     ],
   },
   gallery: {

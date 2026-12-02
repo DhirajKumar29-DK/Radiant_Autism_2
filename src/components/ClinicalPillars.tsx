@@ -96,16 +96,12 @@ export default function ClinicalPillars({ initialPillars }: { initialPillars?: P
   };
 
   return (
-    <section className="py-20 md:py-28 bg-gradient-to-b from-slate-50 via-sky-50/40 to-slate-50 relative border-t border-slate-200/80 overflow-hidden">
-      {/* Background Ambient Glow & Dot Grid */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-blue-400/10 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute inset-0 bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:28px_28px] opacity-40 pointer-events-none" />
-
+    <section className="py-20 md:py-28 bg-slate-50 relative border-t border-slate-200/80 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <ScrollReveal direction="up">
           <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-100/90 text-blue-700 border border-blue-200/80 text-xs font-black tracking-wide shadow-xs">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#233F8C]/10 text-[#233F8C] border border-[#233F8C]/25 text-xs font-black tracking-wide shadow-xs">
               <span>CLINICAL EXCELLENCE</span>
             </div>
 
@@ -125,25 +121,25 @@ export default function ClinicalPillars({ initialPillars }: { initialPillars?: P
             const Icon = getIcon(pillar, idx);
             return (
               <ScrollReveal key={`${pillar.id || "pillar"}-${idx}`} delay={idx * 120} direction="up">
-                <div className="bg-white rounded-3xl p-7 sm:p-8 border-2 border-slate-200/90 shadow-md hover:shadow-2xl hover:shadow-blue-600/10 hover:border-blue-600 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between h-full relative overflow-hidden group">
+                <div className="bg-white rounded-3xl p-7 sm:p-8 border-2 border-slate-200/90 shadow-md hover:shadow-2xl hover:shadow-[#233F8C]/10 hover:border-[#233F8C] hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between h-full relative overflow-hidden group">
                   {/* Subtle Corner Glow */}
-                  <div className="absolute -bottom-10 -right-10 w-28 h-28 bg-blue-500/10 rounded-full blur-xl group-hover:scale-150 transition-transform duration-500 pointer-events-none" />
+                  <div className="absolute -bottom-10 -right-10 w-28 h-28 bg-[#233F8C]/10 rounded-full blur-xl group-hover:scale-150 transition-transform duration-500 pointer-events-none" />
 
                   <div>
                     {/* Top Row: Number Badge */}
                     <div className="flex items-center justify-start">
-                      <span className="w-10 h-10 rounded-2xl bg-blue-50 text-blue-700 font-black text-xs flex items-center justify-center border border-blue-200/60 shadow-xs group-hover:bg-blue-600 group-hover:text-white transition-colors duration-300">
+                      <span className="w-10 h-10 rounded-2xl bg-[#233F8C]/10 text-[#233F8C] font-black text-xs flex items-center justify-center border border-[#233F8C]/25 shadow-xs group-hover:bg-[#233F8C] group-hover:text-white transition-colors duration-300">
                         {pillar.id || `0${idx + 1}`}
                       </span>
                     </div>
 
                     {/* Icon Box */}
-                    <div className="w-14 h-14 rounded-2xl bg-blue-600 text-white shadow-lg shadow-blue-600/20 flex items-center justify-center my-6 group-hover:scale-110 transition-transform duration-300">
+                    <div className="w-14 h-14 rounded-2xl bg-[#233F8C] text-white shadow-lg shadow-[#233F8C]/20 flex items-center justify-center my-6 group-hover:scale-110 transition-transform duration-300">
                       <Icon className="w-7 h-7 stroke-[2]" />
                     </div>
 
                     {/* Title */}
-                    <h3 className="text-xl font-black text-slate-900 group-hover:text-blue-600 transition-colors leading-snug">
+                    <h3 className="text-xl font-black text-slate-900 group-hover:text-[#233F8C] transition-colors leading-snug">
                       {pillar.title}
                     </h3>
 
@@ -154,7 +150,7 @@ export default function ClinicalPillars({ initialPillars }: { initialPillars?: P
                   </div>
 
                   {/* Bottom Accent Bar */}
-                  <div className="w-8 h-1 bg-slate-200 rounded-full mt-6 group-hover:w-16 group-hover:bg-blue-600 transition-all duration-300" />
+                  <div className="w-8 h-1 bg-slate-200 rounded-full mt-6 group-hover:w-16 group-hover:bg-[#233F8C] transition-all duration-300" />
                 </div>
               </ScrollReveal>
             );

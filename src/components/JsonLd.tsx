@@ -12,7 +12,7 @@ export default function JsonLd() {
         "name": "Radiant Autism Center",
         "alternateName": "RADIANT AUTISM CENTER",
         "url": baseUrl,
-        "logo": `${baseUrl}/hero_child_therapy.jpg`,
+        "logo": `${baseUrl}/radiant-logo.png`,
         "image": `${baseUrl}/hero_child_therapy.jpg`,
         "description": "OAP Covered & RBA Supervised ABA Therapy, Speech Therapy, Occupational Therapy, and Early Intervention Programs.",
         "telephone": "+1-437-410-8237",

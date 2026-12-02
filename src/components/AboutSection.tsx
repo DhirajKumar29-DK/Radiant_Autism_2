@@ -81,14 +81,7 @@ export default function AboutSection({ initialData }: { initialData?: AboutData 
   }, []);
 
   return (
-    <section className="py-16 md:py-24 bg-slate-50 relative overflow-hidden">
-      {/* Soft Light Ambient Glows & Dot Grid Background */}
-      <div className="absolute inset-0 pointer-events-none z-0">
-        <div className="absolute -top-32 -left-32 w-[500px] h-[500px] bg-sky-200/40 rounded-full blur-3xl" />
-        <div className="absolute -bottom-32 -right-32 w-[500px] h-[500px] bg-indigo-100/50 rounded-full blur-3xl" />
-        <div className="absolute inset-0 bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:28px_28px] opacity-40" />
-      </div>
-
+    <section className="py-16 md:py-24 bg-white relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left Column: Center Showcase Photo Frame */}
@@ -115,7 +108,7 @@ export default function AboutSection({ initialData }: { initialData?: AboutData 
 
                 {/* Outer Floating Badge (Bottom Right) */}
                 <div className="absolute -bottom-6 -right-4 bg-white p-4 rounded-2xl shadow-xl border border-slate-100 hidden sm:flex items-center gap-3 max-w-xs z-20">
-                  <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 border border-blue-100 flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-[#233F8C]/10 text-[#233F8C] border border-[#233F8C]/20 flex items-center justify-center shrink-0">
                     <ShieldCheck className="w-6 h-6" />
                   </div>
                   <div>
@@ -149,7 +142,7 @@ export default function AboutSection({ initialData }: { initialData?: AboutData 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                     {about.highlights.map((item, idx) => (
                       <div key={idx} className="flex items-start gap-2.5 p-2.5 rounded-xl bg-white border border-slate-200/60 shadow-xs">
-                        <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
+                        <CheckCircle2 className="w-4 h-4 text-[#233F8C] shrink-0 mt-0.5" />
                         <span className="text-xs font-bold text-slate-800">{item}</span>
                       </div>
                     ))}
@@ -160,7 +153,7 @@ export default function AboutSection({ initialData }: { initialData?: AboutData 
                 <div className="pt-4 flex flex-wrap items-center gap-4">
                   <Link
                     href="/about"
-                    className="px-6 py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-md shadow-blue-600/20 transition-all flex items-center gap-2 group"
+                    className="px-6 py-3 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-bold text-sm shadow-md shadow-[#233F8C]/20 transition-all flex items-center gap-2 group"
                   >
                     <span>Read Our Full Story</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

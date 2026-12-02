@@ -124,7 +124,7 @@ export default async function SingleBlogPage({ params }: BlogPageProps) {
             <div>
               <Link
                 href="/blogs"
-                className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-wider text-slate-500 hover:text-blue-600 transition-colors group cursor-pointer"
+                className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-wider text-slate-500 hover:text-[#233F8C] transition-colors group cursor-pointer"
               >
                 <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
                 <span>Back to All Articles</span>
@@ -133,7 +133,7 @@ export default async function SingleBlogPage({ params }: BlogPageProps) {
 
             {/* Badges Row: Category + Read Time */}
             <div className="flex flex-wrap items-center gap-3">
-              <span className="px-3.5 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-black uppercase tracking-wider border border-blue-200/80 shadow-2xs">
+              <span className="px-3.5 py-1 rounded-full bg-[#233F8C]/10 text-[#233F8C] text-xs font-black uppercase tracking-wider border border-[#233F8C]/25 shadow-2xs">
                 {blog.category}
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-bold border border-slate-200/80">
@@ -150,7 +150,7 @@ export default async function SingleBlogPage({ params }: BlogPageProps) {
             {/* Author & Published Date Bar */}
             <div className="flex flex-wrap items-center justify-between gap-4 py-3.5 border-y border-slate-200 text-xs text-slate-500">
               <div className="flex items-center gap-3">
-                <div className="w-11 h-11 rounded-full bg-blue-600 text-white flex items-center justify-center font-black text-sm shadow-md shrink-0">
+                <div className="w-11 h-11 rounded-full bg-[#233F8C] text-white flex items-center justify-center font-black text-sm shadow-md shrink-0">
                   {authorInitials}
                 </div>
                 <div>
@@ -186,7 +186,7 @@ export default async function SingleBlogPage({ params }: BlogPageProps) {
 
             {/* Short Description Quote: Clean White UI with Left Blue Accent Line */}
             {blog.excerpt && (
-              <div className="my-7 bg-white border-l-4 sm:border-l-[5px] border-blue-600 py-3.5 px-6 sm:px-7 rounded-r-xl shadow-2xs">
+              <div className="my-7 bg-white border-l-4 sm:border-l-[5px] border-[#233F8C] py-3.5 px-6 sm:px-7 rounded-r-xl shadow-2xs">
                 <p className="text-base sm:text-lg text-slate-800 font-medium italic leading-relaxed sm:leading-8">
                   &ldquo;{blog.excerpt}&rdquo;
                 </p>
@@ -229,7 +229,7 @@ export default async function SingleBlogPage({ params }: BlogPageProps) {
                 <h3 className="font-black text-xs uppercase tracking-wider text-slate-900">
                   Recent Posts
                 </h3>
-                <Sparkles className="w-4 h-4 text-blue-600" />
+                <Sparkles className="w-4 h-4 text-[#233F8C]" />
               </div>
 
               {recentBlogs.length === 0 ? (
@@ -253,10 +253,10 @@ export default async function SingleBlogPage({ params }: BlogPageProps) {
                         />
                       </div>
                       <div className="min-w-0 flex-1 space-y-0.5">
-                        <span className="inline-block text-[10px] font-black text-blue-600 uppercase tracking-wider">
+                        <span className="inline-block text-[10px] font-black text-[#233F8C] uppercase tracking-wider">
                           {item.category}
                         </span>
-                        <h4 className="text-xs font-bold text-slate-800 group-hover:text-blue-600 line-clamp-2 leading-snug transition-colors">
+                        <h4 className="text-xs font-bold text-slate-800 group-hover:text-[#233F8C] line-clamp-2 leading-snug transition-colors">
                           {item.title}
                         </h4>
                         <p className="text-[10px] font-semibold text-slate-400 flex items-center gap-1 pt-0.5">
@@ -291,7 +291,7 @@ export default async function SingleBlogPage({ params }: BlogPageProps) {
 
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center w-full py-2.5 bg-blue-600 text-white font-extrabold text-xs tracking-wider uppercase rounded-xl hover:bg-blue-500 transition-all duration-300 shadow-[0_0_20px_rgba(37,99,235,0.4)]"
+                className="inline-flex items-center justify-center w-full py-2.5 bg-[#233F8C] text-white font-extrabold text-xs tracking-wider uppercase rounded-xl hover:bg-[#1a3070] transition-all duration-300 shadow-[0_0_20px_rgba(35,63,140,0.4)]"
               >
                 <span>BOOK FREE ASSESSMENT</span>
                 <ArrowRight className="ml-2 w-4 h-4" />

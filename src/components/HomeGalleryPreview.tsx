@@ -86,19 +86,19 @@ export default function HomeGalleryPreview() {
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
+
         {/* Section Header */}
         <ScrollReveal direction="up">
           <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/20 backdrop-blur-md text-blue-300 border border-blue-500/30 text-xs font-black tracking-wide shadow-lg">
-              <Camera className="w-4 h-4 text-blue-400" />
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#233F8C] text-white border border-white/25 text-xs font-black tracking-wide shadow-lg">
+              <Camera className="w-4 h-4 text-white/90" />
               <span>Facility Showcase</span>
             </div>
-            
+
             <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-black tracking-tight leading-[1.12] text-white">
               Explore Our Modern Therapy Center
             </h2>
-            
+
             <p className="text-slate-300 text-base sm:text-lg leading-[1.65] font-medium">
               Take a visual glimpse into our sensory gyms, 1:1 learning rooms, group activity areas, and cheerful child development environment.
             </p>
@@ -112,7 +112,7 @@ export default function HomeGalleryPreview() {
             <ScrollReveal direction="up" delay={100} className="h-full">
               <div
                 onClick={() => setSelectedIndex(0)}
-                className="bg-slate-800 rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl hover:border-blue-400/90 hover:shadow-blue-500/10 hover:-translate-y-1.5 transition-all duration-500 group cursor-pointer h-full min-h-[300px] relative"
+                className="bg-slate-800 rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl hover:border-[#233F8C] hover:shadow-[#233F8C]/20 hover:-translate-y-1.5 transition-all duration-500 group cursor-pointer h-full min-h-[300px] relative"
               >
                 <img
                   src={galleryPhotos[0].image}
@@ -121,7 +121,7 @@ export default function HomeGalleryPreview() {
                 />
                 {/* Single Hover Overlay with View Photo Button (Visible ONLY on hover) */}
                 <div className="absolute inset-0 bg-slate-950/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                  <span className="px-6 py-3 rounded-full bg-blue-600 text-white font-extrabold text-xs flex items-center gap-2 shadow-2xl backdrop-blur-md border border-blue-400/40 transform scale-90 group-hover:scale-100 transition-transform duration-300">
+                  <span className="px-6 py-3 rounded-full bg-[#233F8C] text-white font-extrabold text-xs flex items-center gap-2 shadow-2xl backdrop-blur-md border border-white/25 transform scale-90 group-hover:scale-100 transition-transform duration-300">
                     <Eye className="w-4.5 h-4.5 text-white" />
                     <span>View Featured Photo</span>
                   </span>
@@ -138,7 +138,7 @@ export default function HomeGalleryPreview() {
                 <ScrollReveal key={photo.id} delay={(idx + 1) * 100} direction="up" className="h-full">
                   <div
                     onClick={() => setSelectedIndex(realIdx)}
-                    className="bg-slate-800 rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl hover:border-blue-400/90 hover:shadow-blue-500/10 hover:-translate-y-1.5 transition-all duration-500 group cursor-pointer aspect-4/3 relative"
+                    className="bg-slate-800 rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl hover:border-[#233F8C] hover:shadow-[#233F8C]/20 hover:-translate-y-1.5 transition-all duration-500 group cursor-pointer aspect-4/3 relative"
                   >
                     <img
                       src={photo.image}
@@ -147,7 +147,7 @@ export default function HomeGalleryPreview() {
                     />
                     {/* Single Hover Overlay */}
                     <div className="absolute inset-0 bg-slate-950/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                      <span className="px-5 py-2.5 rounded-full bg-blue-600 text-white font-extrabold text-xs flex items-center gap-2 shadow-2xl backdrop-blur-md border border-blue-400/40 transform scale-90 group-hover:scale-100 transition-transform duration-300">
+                      <span className="px-5 py-2.5 rounded-full bg-[#233F8C] text-white font-extrabold text-xs flex items-center gap-2 shadow-2xl backdrop-blur-md border border-white/25 transform scale-90 group-hover:scale-100 transition-transform duration-300">
                         <Eye className="w-4 h-4 text-white" />
                         <span>View Photo</span>
                       </span>
@@ -184,7 +184,7 @@ export default function HomeGalleryPreview() {
               handlePrev();
             }}
             type="button"
-            className="fixed left-4 sm:left-8 top-1/2 -translate-y-1/2 z-50 p-3.5 sm:p-4 rounded-full bg-white/10 hover:bg-blue-600 text-white backdrop-blur-md transition-all shadow-xl hover:scale-110 cursor-pointer border border-white/15"
+            className="fixed left-4 sm:left-8 top-1/2 -translate-y-1/2 z-50 p-3.5 sm:p-4 rounded-full bg-white/10 hover:bg-[#233F8C] text-white backdrop-blur-md transition-all shadow-xl hover:scale-110 cursor-pointer border border-white/15"
             aria-label="Previous Image"
           >
             <ChevronLeft className="w-6 h-6 sm:w-7 sm:h-7 stroke-[3]" />
@@ -197,7 +197,7 @@ export default function HomeGalleryPreview() {
               handleNext();
             }}
             type="button"
-            className="fixed right-4 sm:right-8 top-1/2 -translate-y-1/2 z-50 p-3.5 sm:p-4 rounded-full bg-white/10 hover:bg-blue-600 text-white backdrop-blur-md transition-all shadow-xl hover:scale-110 cursor-pointer border border-white/15"
+            className="fixed right-4 sm:right-8 top-1/2 -translate-y-1/2 z-50 p-3.5 sm:p-4 rounded-full bg-white/10 hover:bg-[#233F8C] text-white backdrop-blur-md transition-all shadow-xl hover:scale-110 cursor-pointer border border-white/15"
             aria-label="Next Image"
           >
             <ChevronRight className="w-6 h-6 sm:w-7 sm:h-7 stroke-[3]" />
@@ -216,7 +216,7 @@ export default function HomeGalleryPreview() {
 
             {/* Minimal Floating Bottom Info Pill */}
             <div className="mt-4 px-5 py-2.5 rounded-full bg-slate-900/90 border border-white/15 backdrop-blur-md text-white flex flex-wrap items-center justify-center gap-3 text-xs font-bold shadow-xl">
-              <span className="px-3 py-0.5 rounded-full bg-blue-600 text-white font-extrabold text-[11px]">
+              <span className="px-3 py-0.5 rounded-full bg-[#233F8C] text-white font-extrabold text-[11px]">
                 {galleryPhotos[selectedIndex].category}
               </span>
               <span className="text-slate-200 font-extrabold truncate max-w-xs sm:max-w-md">

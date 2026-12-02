@@ -268,21 +268,13 @@ export default function ContactForm() {
   };
 
   return (
-    <section className="py-16 md:py-24 bg-slate-50 relative overflow-hidden select-none border-t border-slate-200/80" id="inquiry-form">
-      {/* Soft Light Ambient Glows & Dot Grid Background */}
-      <div className="absolute inset-0 pointer-events-none z-0">
-        <div className="absolute -top-32 -left-32 w-[550px] h-[550px] bg-sky-200/40 rounded-full blur-3xl" />
-        <div className="absolute -bottom-32 -right-32 w-[550px] h-[550px] bg-indigo-100/50 rounded-full blur-3xl" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[450px] h-[450px] bg-amber-100/30 rounded-full blur-3xl" />
-        <div className="absolute inset-0 bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:28px_28px] opacity-40" />
-      </div>
-
+    <section className="py-16 md:py-24 bg-white relative overflow-hidden select-none border-t border-slate-200/80" id="inquiry-form">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left Column: Contact Cards & Info */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-blue-700 text-xs font-extrabold uppercase tracking-wider shadow-2xs">
-              <MessageSquare className="w-4 h-4 text-blue-600" />
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#233F8C]/10 border border-[#233F8C]/25 text-[#233F8C] text-xs font-extrabold uppercase tracking-wider shadow-2xs">
+              <MessageSquare className="w-4 h-4 text-[#233F8C]" />
               <span>Get In Touch With Our Care Team</span>
             </div>
 
@@ -295,20 +287,20 @@ export default function ContactForm() {
             </p>
 
             <div className="space-y-4 pt-2">
-              <div className="flex items-start gap-4 p-4.5 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:border-blue-400 transition-all">
+              <div className="flex items-start gap-4 p-4.5 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:border-[#233F8C]/50 transition-all">
                 <div className="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0 font-bold">
                   <Phone className="w-5 h-5" />
                 </div>
                 <div>
                   <h4 className="font-extrabold text-sm text-slate-900">Call Line</h4>
-                  <a href="tel:+14374108237" className="text-xs text-blue-600 font-bold hover:underline">
+                  <a href="tel:+14374108237" className="text-xs text-[#233F8C] font-bold hover:underline">
                     437-410-8237
                   </a>
                   <p className="text-xs text-slate-500 mt-0.5">Instant phone consultation</p>
                 </div>
               </div>
 
-              <div className="flex items-start gap-4 p-4.5 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:border-blue-400 transition-all">
+              <div className="flex items-start gap-4 p-4.5 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:border-[#233F8C]/50 transition-all">
                 <div className="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 font-bold">
                   <Mail className="w-5 h-5" />
                 </div>
@@ -317,18 +309,18 @@ export default function ContactForm() {
                   <div className="flex flex-col gap-0.5 mt-0.5">
                     <DirectEmailLink
                       email="akz.can@gmail.com"
-                      className="text-xs text-blue-600 font-bold hover:underline"
+                      className="text-xs text-[#233F8C] font-bold hover:underline"
                     />
                     <DirectEmailLink
                       email="shhameed11@gmail.com"
-                      className="text-xs text-blue-600 font-bold hover:underline"
+                      className="text-xs text-[#233F8C] font-bold hover:underline"
                     />
                   </div>
                   <p className="text-xs text-slate-500 mt-1">Click to send direct message • 24-hour response</p>
                 </div>
               </div>
 
-              <div className="flex items-start gap-4 p-4.5 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:border-blue-400 transition-all">
+              <div className="flex items-start gap-4 p-4.5 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:border-[#233F8C]/50 transition-all">
                 <div className="w-10 h-10 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center shrink-0 font-bold">
                   <MapPin className="w-5 h-5" />
                 </div>
@@ -357,10 +349,10 @@ export default function ContactForm() {
                   href="https://www.google.com/maps/dir/?api=1&destination=Courtice,+Ontario"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="absolute top-3 right-3 z-10 bg-white/95 backdrop-blur-md hover:bg-white text-blue-600 font-extrabold text-xs px-3 py-1.5 rounded-full shadow-md border border-slate-200/80 flex items-center gap-1.5 transition-all hover:scale-105"
+                  className="absolute top-3 right-3 z-10 bg-white/95 backdrop-blur-md hover:bg-white text-[#233F8C] font-extrabold text-xs px-3 py-1.5 rounded-full shadow-md border border-slate-200/80 flex items-center gap-1.5 transition-all hover:scale-105"
                   title="Get Directions on Google Maps"
                 >
-                  <Navigation className="w-3.5 h-3.5 text-blue-600" />
+                  <Navigation className="w-3.5 h-3.5 text-[#233F8C]" />
                   <span>Directions</span>
                 </a>
 
@@ -405,7 +397,7 @@ export default function ContactForm() {
                       href="https://www.google.com/maps/search/?api=1&query=Courtice,+Ontario"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-bold text-[11px] transition-all flex items-center gap-1.5 shadow-sm"
+                      className="px-3 py-1.5 rounded-lg bg-[#233F8C] hover:bg-[#1a3070] text-white font-bold text-[11px] transition-all flex items-center gap-1.5 shadow-sm"
                     >
                       <span>Open Maps</span>
                       <ExternalLink className="w-3.5 h-3.5" />
@@ -443,13 +435,13 @@ export default function ContactForm() {
                   </div>
 
                   {/* Clean Appointment Summary Box */}
-                  <div className="bg-slate-50 border-2 border-blue-200/80 rounded-2xl p-5 max-w-md mx-auto shadow-sm space-y-3 text-left">
+                  <div className="bg-slate-50 border-2 border-[#233F8C]/25 rounded-2xl p-5 max-w-md mx-auto shadow-sm space-y-3 text-left">
                     <div className="flex items-center justify-between border-b border-slate-200 pb-2.5">
                       <span className="font-extrabold text-slate-600 text-xs uppercase tracking-wider flex items-center gap-1.5">
-                        <FileText className="w-4 h-4 text-blue-600" />
+                        <FileText className="w-4 h-4 text-[#233F8C]" />
                         Booking Reference
                       </span>
-                      <span className="font-black text-blue-700 text-sm font-mono bg-white px-3 py-1 rounded-xl border border-blue-200 shadow-xs">
+                      <span className="font-black text-[#233F8C] text-sm font-mono bg-white px-3 py-1 rounded-xl border border-[#233F8C]/25 shadow-xs">
                         #{ticketId}
                       </span>
                     </div>
@@ -474,7 +466,7 @@ export default function ContactForm() {
                     <button
                       onClick={handleResetForm}
                       type="button"
-                      className="px-7 py-3 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-black text-xs uppercase tracking-wider shadow-md hover:shadow-lg transition-all flex items-center gap-2 cursor-pointer"
+                      className="px-7 py-3 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-black text-xs uppercase tracking-wider shadow-md hover:shadow-lg transition-all flex items-center gap-2 cursor-pointer"
                     >
                       <RotateCcw className="w-4 h-4 text-sky-400" />
                       <span>Book Another Appointment</span>
@@ -502,15 +494,14 @@ export default function ContactForm() {
                         placeholder=" "
                         value={formData.fullName}
                         onChange={(e) => handleChange("fullName", e.target.value)}
-                        className={`peer w-full px-4 py-3.5 rounded-2xl border transition-all text-sm font-bold text-slate-800 outline-none bg-white placeholder-transparent ${
-                          errors.fullName
-                            ? "border-red-500 focus:border-red-500 focus:ring-4 focus:ring-red-500/15"
-                            : "border-slate-300 focus:border-blue-600 focus:ring-4 focus:ring-blue-600/15"
-                        }`}
+                        className={`peer w-full px-4 py-3.5 rounded-2xl border transition-all text-sm font-bold text-slate-800 outline-none bg-white placeholder-transparent ${errors.fullName
+                          ? "border-red-500 focus:border-red-500 focus:ring-4 focus:ring-red-500/15"
+                          : "border-slate-300 focus:border-[#233F8C] focus:ring-4 focus:ring-[#233F8C]/15"
+                          }`}
                       />
                       <label
                         htmlFor="fullName"
-                        className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-500 text-xs font-semibold transition-all duration-200 pointer-events-none peer-focus:top-0 peer-focus:translate-y-0 peer-focus:text-[11px] peer-focus:font-extrabold peer-focus:text-blue-600 peer-focus:bg-white peer-focus:px-1.5 peer-[:not(:placeholder-shown)]:top-0 peer-[:not(:placeholder-shown)]:translate-y-0 peer-[:not(:placeholder-shown)]:text-[11px] peer-[:not(:placeholder-shown)]:font-extrabold peer-[:not(:placeholder-shown)]:text-blue-700 peer-[:not(:placeholder-shown)]:bg-white peer-[:not(:placeholder-shown)]:px-1.5 flex items-center gap-1"
+                        className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-500 text-xs font-semibold transition-all duration-200 pointer-events-none peer-focus:top-0 peer-focus:translate-y-0 peer-focus:text-[11px] peer-focus:font-extrabold peer-focus:text-[#233F8C] peer-focus:bg-white peer-focus:px-1.5 peer-[:not(:placeholder-shown)]:top-0 peer-[:not(:placeholder-shown)]:translate-y-0 peer-[:not(:placeholder-shown)]:text-[11px] peer-[:not(:placeholder-shown)]:font-extrabold peer-[:not(:placeholder-shown)]:text-[#233F8C] peer-[:not(:placeholder-shown)]:bg-white peer-[:not(:placeholder-shown)]:px-1.5 flex items-center gap-1"
                       >
                         <User className="w-3.5 h-3.5" />
                         <span>Parent / Guardian Full Name <span className="text-red-500">*</span></span>
@@ -535,15 +526,14 @@ export default function ContactForm() {
                           placeholder=" "
                           value={formData.email}
                           onChange={(e) => handleChange("email", e.target.value)}
-                          className={`peer w-full px-4 py-3.5 rounded-2xl border transition-all text-sm font-bold text-slate-800 outline-none bg-white placeholder-transparent ${
-                            errors.email
-                              ? "border-red-500 focus:border-red-500 focus:ring-4 focus:ring-red-500/15"
-                              : "border-slate-300 focus:border-blue-600 focus:ring-4 focus:ring-blue-600/15"
-                          }`}
+                          className={`peer w-full px-4 py-3.5 rounded-2xl border transition-all text-sm font-bold text-slate-800 outline-none bg-white placeholder-transparent ${errors.email
+                            ? "border-red-500 focus:border-red-500 focus:ring-4 focus:ring-red-500/15"
+                            : "border-slate-300 focus:border-[#233F8C] focus:ring-4 focus:ring-[#233F8C]/15"
+                            }`}
                         />
                         <label
                           htmlFor="email"
-                          className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-500 text-xs font-semibold transition-all duration-200 pointer-events-none peer-focus:top-0 peer-focus:translate-y-0 peer-focus:text-[11px] peer-focus:font-extrabold peer-focus:text-blue-600 peer-focus:bg-white peer-focus:px-1.5 peer-[:not(:placeholder-shown)]:top-0 peer-[:not(:placeholder-shown)]:translate-y-0 peer-[:not(:placeholder-shown)]:text-[11px] peer-[:not(:placeholder-shown)]:font-extrabold peer-[:not(:placeholder-shown)]:text-blue-700 peer-[:not(:placeholder-shown)]:bg-white peer-[:not(:placeholder-shown)]:px-1.5 flex items-center gap-1"
+                          className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-500 text-xs font-semibold transition-all duration-200 pointer-events-none peer-focus:top-0 peer-focus:translate-y-0 peer-focus:text-[11px] peer-focus:font-extrabold peer-focus:text-[#233F8C] peer-focus:bg-white peer-focus:px-1.5 peer-[:not(:placeholder-shown)]:top-0 peer-[:not(:placeholder-shown)]:translate-y-0 peer-[:not(:placeholder-shown)]:text-[11px] peer-[:not(:placeholder-shown)]:font-extrabold peer-[:not(:placeholder-shown)]:text-[#233F8C] peer-[:not(:placeholder-shown)]:bg-white peer-[:not(:placeholder-shown)]:px-1.5 flex items-center gap-1"
                         >
                           <Mail className="w-3.5 h-3.5" />
                           <span>Email Address <span className="text-red-500">*</span></span>
@@ -566,15 +556,14 @@ export default function ContactForm() {
                           placeholder=" "
                           value={formData.phone}
                           onChange={(e) => handleChange("phone", e.target.value)}
-                          className={`peer w-full px-4 py-3.5 rounded-2xl border transition-all text-sm font-bold text-slate-800 outline-none bg-white placeholder-transparent ${
-                            errors.phone
-                              ? "border-red-500 focus:border-red-500 focus:ring-4 focus:ring-red-500/15"
-                              : "border-slate-300 focus:border-blue-600 focus:ring-4 focus:ring-blue-600/15"
-                          }`}
+                          className={`peer w-full px-4 py-3.5 rounded-2xl border transition-all text-sm font-bold text-slate-800 outline-none bg-white placeholder-transparent ${errors.phone
+                            ? "border-red-500 focus:border-red-500 focus:ring-4 focus:ring-red-500/15"
+                            : "border-slate-300 focus:border-[#233F8C] focus:ring-4 focus:ring-[#233F8C]/15"
+                            }`}
                         />
                         <label
                           htmlFor="phone"
-                          className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-500 text-xs font-semibold transition-all duration-200 pointer-events-none peer-focus:top-0 peer-focus:translate-y-0 peer-focus:text-[11px] peer-focus:font-extrabold peer-focus:text-blue-600 peer-focus:bg-white peer-focus:px-1.5 peer-[:not(:placeholder-shown)]:top-0 peer-[:not(:placeholder-shown)]:translate-y-0 peer-[:not(:placeholder-shown)]:text-[11px] peer-[:not(:placeholder-shown)]:font-extrabold peer-[:not(:placeholder-shown)]:text-blue-700 peer-[:not(:placeholder-shown)]:bg-white peer-[:not(:placeholder-shown)]:px-1.5 flex items-center gap-1"
+                          className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-500 text-xs font-semibold transition-all duration-200 pointer-events-none peer-focus:top-0 peer-focus:translate-y-0 peer-focus:text-[11px] peer-focus:font-extrabold peer-focus:text-[#233F8C] peer-focus:bg-white peer-focus:px-1.5 peer-[:not(:placeholder-shown)]:top-0 peer-[:not(:placeholder-shown)]:translate-y-0 peer-[:not(:placeholder-shown)]:text-[11px] peer-[:not(:placeholder-shown)]:font-extrabold peer-[:not(:placeholder-shown)]:text-[#233F8C] peer-[:not(:placeholder-shown)]:bg-white peer-[:not(:placeholder-shown)]:px-1.5 flex items-center gap-1"
                         >
                           <Phone className="w-3.5 h-3.5" />
                           <span>Phone</span>
@@ -598,13 +587,12 @@ export default function ContactForm() {
                         aria-haspopup="listbox"
                         aria-expanded={isDdlOpen}
                         onClick={() => setIsDdlOpen((prev) => !prev)}
-                        className={`w-full min-h-[52px] px-4 py-3.5 rounded-2xl border transition-all outline-none bg-white text-left flex items-center justify-between gap-2 cursor-pointer ${
-                          errors.service
-                            ? "border-red-500 focus:ring-4 focus:ring-red-500/15"
-                            : isDdlOpen
-                            ? "border-blue-600 ring-4 ring-blue-600/15"
-                            : "border-slate-300 hover:border-slate-400 focus:border-blue-600 focus:ring-4 focus:ring-blue-600/15"
-                        }`}
+                        className={`w-full min-h-[52px] px-4 py-3.5 rounded-2xl border transition-all outline-none bg-white text-left flex items-center justify-between gap-2 cursor-pointer ${errors.service
+                          ? "border-red-500 focus:ring-4 focus:ring-red-500/15"
+                          : isDdlOpen
+                            ? "border-[#233F8C] ring-4 ring-[#233F8C]/15"
+                            : "border-slate-300 hover:border-slate-400 focus:border-[#233F8C] focus:ring-4 focus:ring-[#233F8C]/15"
+                          }`}
                       >
                         <div className="flex-1 truncate pr-2">
                           {selectedServices.length === 0 ? (
@@ -622,7 +610,7 @@ export default function ContactForm() {
                               <span className="text-slate-800 text-xs sm:text-sm font-bold truncate">
                                 {selectedServices[0]}
                               </span>
-                              <span className="text-[11px] font-black bg-blue-100 text-blue-700 px-2 py-0.5 rounded-full shrink-0">
+                              <span className="text-[11px] font-black bg-[#233F8C]/10 text-[#233F8C] px-2 py-0.5 rounded-full shrink-0">
                                 +{selectedServices.length - 1} more
                               </span>
                             </div>
@@ -631,14 +619,13 @@ export default function ContactForm() {
 
                         <div className="flex items-center gap-2 shrink-0">
                           {selectedServices.length > 0 && (
-                            <span className="hidden sm:inline-flex text-[11px] font-black bg-blue-50 text-blue-600 border border-blue-200 px-2 py-0.5 rounded-full">
+                            <span className="hidden sm:inline-flex text-[11px] font-black bg-[#233F8C]/10 text-[#233F8C] border border-[#233F8C]/25 px-2 py-0.5 rounded-full">
                               {selectedServices.length} selected
                             </span>
                           )}
                           <ChevronDown
-                            className={`w-4 h-4 text-slate-500 transition-transform duration-200 ${
-                              isDdlOpen ? "rotate-180 text-blue-600" : ""
-                            }`}
+                            className={`w-4 h-4 text-slate-500 transition-transform duration-200 ${isDdlOpen ? "rotate-180 text-[#233F8C]" : ""
+                              }`}
                           />
                         </div>
                       </button>
@@ -646,11 +633,10 @@ export default function ContactForm() {
                       {/* Floating Label */}
                       <label
                         onClick={() => setIsDdlOpen((prev) => !prev)}
-                        className={`absolute left-4 cursor-pointer transition-all duration-200 select-none ${
-                          isDdlOpen || selectedServices.length > 0
-                            ? "top-0 translate-y-0 text-[11px] font-extrabold text-blue-600 bg-white px-1.5 z-10"
-                            : "top-1/2 -translate-y-1/2 text-xs font-semibold text-slate-500 pointer-events-none"
-                        }`}
+                        className={`absolute left-4 cursor-pointer transition-all duration-200 select-none ${isDdlOpen || selectedServices.length > 0
+                          ? "top-0 translate-y-0 text-[11px] font-extrabold text-[#233F8C] bg-white px-1.5 z-10"
+                          : "top-1/2 -translate-y-1/2 text-xs font-semibold text-slate-500 pointer-events-none"
+                          }`}
                       >
                         Service Interested In <span className="text-red-500">*</span>
                       </label>
@@ -687,18 +673,16 @@ export default function ContactForm() {
                                 <div
                                   key={svc}
                                   onClick={() => toggleService(svc)}
-                                  className={`p-2.5 rounded-xl cursor-pointer flex items-center gap-3 transition-colors select-none ${
-                                    isChecked
-                                      ? "bg-blue-50/90 text-blue-950 font-bold border border-blue-200/80"
-                                      : "hover:bg-slate-50 text-slate-700 font-medium border border-transparent"
-                                  } ${isOther ? "mt-1.5 bg-amber-50/50 hover:bg-amber-50 border-amber-200/60" : ""}`}
+                                  className={`p-2.5 rounded-xl cursor-pointer flex items-center gap-3 transition-colors select-none ${isChecked
+                                    ? "bg-[#233F8C]/10 text-slate-900 font-bold border border-[#233F8C]/25"
+                                    : "hover:bg-slate-50 text-slate-700 font-medium border border-transparent"
+                                    } ${isOther ? "mt-1.5 bg-amber-50/50 hover:bg-amber-50 border-amber-200/60" : ""}`}
                                 >
                                   <div
-                                    className={`w-4 h-4 rounded border flex items-center justify-center shrink-0 transition-all ${
-                                      isChecked
-                                        ? "bg-blue-600 border-blue-600 text-white"
-                                        : "border-slate-300 bg-white"
-                                    }`}
+                                    className={`w-4 h-4 rounded border flex items-center justify-center shrink-0 transition-all ${isChecked
+                                      ? "bg-[#233F8C] border-[#233F8C] text-white"
+                                      : "border-slate-300 bg-white"
+                                      }`}
                                   >
                                     {isChecked && <Check className="w-3 h-3 stroke-[3]" />}
                                   </div>
@@ -725,7 +709,7 @@ export default function ContactForm() {
                             <button
                               type="button"
                               onClick={() => setIsDdlOpen(false)}
-                              className="px-5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 active:scale-95 text-white text-xs font-bold cursor-pointer transition-all shadow-sm flex items-center gap-1.5"
+                              className="px-5 py-2 rounded-xl bg-[#233F8C] hover:bg-[#1a3070] active:scale-95 text-white text-xs font-bold cursor-pointer transition-all shadow-sm flex items-center gap-1.5"
                             >
                               <Check className="w-3.5 h-3.5 stroke-[3]" />
                               <span>Done</span>
@@ -754,15 +738,14 @@ export default function ContactForm() {
                           min={minDate}
                           value={formData.preferredDate}
                           onChange={(e) => handleChange("preferredDate", e.target.value)}
-                          className={`w-full px-4 py-3.5 rounded-2xl border transition-all text-sm font-bold text-slate-800 outline-none bg-white cursor-pointer ${
-                            errors.preferredDate
-                              ? "border-red-500 focus:border-red-500 focus:ring-4 focus:ring-red-500/15"
-                              : "border-slate-300 focus:border-blue-600 focus:ring-4 focus:ring-blue-600/15"
-                          }`}
+                          className={`w-full px-4 py-3.5 rounded-2xl border transition-all text-sm font-bold text-slate-800 outline-none bg-white cursor-pointer ${errors.preferredDate
+                            ? "border-red-500 focus:border-red-500 focus:ring-4 focus:ring-red-500/15"
+                            : "border-slate-300 focus:border-[#233F8C] focus:ring-4 focus:ring-[#233F8C]/15"
+                            }`}
                         />
                         <label
                           htmlFor="preferredDate"
-                          className="absolute left-4 top-0 translate-y-0 text-[11px] font-extrabold text-blue-600 bg-white px-1.5 flex items-center gap-1"
+                          className="absolute left-4 top-0 translate-y-0 text-[11px] font-extrabold text-[#233F8C] bg-white px-1.5 flex items-center gap-1"
                         >
                           <Calendar className="w-3.5 h-3.5" />
                           <span>Calendar Date <span className="text-red-500">*</span></span>
@@ -784,11 +767,11 @@ export default function ContactForm() {
                           id="preferredTime"
                           value={formData.preferredTime}
                           onChange={(e) => handleChange("preferredTime", e.target.value)}
-                          className="w-full px-4 py-3.5 rounded-2xl border border-slate-300 focus:border-blue-600 focus:ring-4 focus:ring-blue-600/15 bg-white text-sm font-bold text-slate-800 outline-none transition-all cursor-pointer"
+                          className="w-full px-4 py-3.5 rounded-2xl border border-slate-300 focus:border-[#233F8C] focus:ring-4 focus:ring-[#233F8C]/15 bg-white text-sm font-bold text-slate-800 outline-none transition-all cursor-pointer"
                         />
                         <label
                           htmlFor="preferredTime"
-                          className="absolute left-4 top-0 translate-y-0 text-[11px] font-extrabold text-blue-600 bg-white px-1.5 flex items-center gap-1"
+                          className="absolute left-4 top-0 translate-y-0 text-[11px] font-extrabold text-[#233F8C] bg-white px-1.5 flex items-center gap-1"
                         >
                           <Clock className="w-3.5 h-3.5" />
                           <span>Prefer Time to Reach (EST)</span>
@@ -805,11 +788,11 @@ export default function ContactForm() {
                       placeholder=" "
                       value={formData.message}
                       onChange={(e) => handleChange("message", e.target.value)}
-                      className="peer w-full px-4 py-3 rounded-2xl border border-slate-300 focus:border-blue-600 focus:ring-4 focus:ring-blue-600/15 bg-white text-sm font-bold text-slate-800 outline-none transition-all placeholder-transparent resize-none"
+                      className="peer w-full px-4 py-3 rounded-2xl border border-slate-300 focus:border-[#233F8C] focus:ring-4 focus:ring-[#233F8C]/15 bg-white text-sm font-bold text-slate-800 outline-none transition-all placeholder-transparent resize-none"
                     />
                     <label
                       htmlFor="message"
-                      className="absolute left-4 top-5 text-slate-500 text-xs font-semibold transition-all duration-200 pointer-events-none peer-focus:top-0 peer-focus:translate-y-0 peer-focus:text-[11px] peer-focus:font-extrabold peer-focus:text-blue-600 peer-focus:bg-white peer-focus:px-1.5 peer-[:not(:placeholder-shown)]:top-0 peer-[:not(:placeholder-shown)]:translate-y-0 peer-[:not(:placeholder-shown)]:text-[11px] peer-[:not(:placeholder-shown)]:font-extrabold peer-[:not(:placeholder-shown)]:text-blue-700 peer-[:not(:placeholder-shown)]:bg-white peer-[:not(:placeholder-shown)]:px-1.5"
+                      className="absolute left-4 top-5 text-slate-500 text-xs font-semibold transition-all duration-200 pointer-events-none peer-focus:top-0 peer-focus:translate-y-0 peer-focus:text-[11px] peer-focus:font-extrabold peer-focus:text-[#233F8C] peer-focus:bg-white peer-focus:px-1.5 peer-[:not(:placeholder-shown)]:top-0 peer-[:not(:placeholder-shown)]:translate-y-0 peer-[:not(:placeholder-shown)]:text-[11px] peer-[:not(:placeholder-shown)]:font-extrabold peer-[:not(:placeholder-shown)]:text-[#233F8C] peer-[:not(:placeholder-shown)]:bg-white peer-[:not(:placeholder-shown)]:px-1.5"
                     >
                       Additional Message / Details (Optional)
                     </label>
@@ -820,7 +803,7 @@ export default function ContactForm() {
                     <button
                       type="submit"
                       disabled={isSubmitting}
-                      className="w-full py-4 px-6 rounded-2xl bg-blue-600 hover:bg-blue-700 disabled:bg-blue-400 text-white font-black text-sm uppercase tracking-wider shadow-lg shadow-blue-600/25 hover:shadow-blue-600/40 transition-all flex items-center justify-center gap-2 group cursor-pointer"
+                      className="w-full py-4 px-6 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] disabled:opacity-60 text-white font-black text-sm uppercase tracking-wider shadow-lg shadow-[#233F8C]/25 hover:shadow-[#233F8C]/40 transition-all flex items-center justify-center gap-2 group cursor-pointer"
                     >
                       {isSubmitting ? (
                         <>

@@ -68,15 +68,15 @@ export default async function BlogsPage() {
               <img
                 src={bgImage}
                 alt={hero.title}
-                className="w-full h-full object-cover object-center opacity-30 transform animate-kenburns"
+                className="w-full h-full object-cover object-center transform animate-kenburns"
               />
-              <div className="absolute inset-0 bg-gradient-to-r from-slate-950/85 via-slate-950/65 to-slate-950/45" />
+              <div className="absolute inset-0 bg-slate-950/30" />
             </div>
           )}
 
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-4">
             {hero.badge && (
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/20 backdrop-blur-md text-blue-300 border border-blue-500/30 text-xs font-extrabold uppercase tracking-wider shadow-lg">
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#233F8C] text-white border border-white/25 text-xs font-extrabold uppercase tracking-wider shadow-lg">
                 <BookOpen className="w-3.5 h-3.5" />
                 <span>{hero.badge}</span>
               </div>
@@ -94,7 +94,7 @@ export default async function BlogsPage() {
               <div className="pt-2">
                 <Link
                   href={hero.primaryButtonLink || "/blogs"}
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs uppercase tracking-wider shadow-md transition-all"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-xs uppercase tracking-wider shadow-md transition-all"
                 >
                   <span>{hero.primaryButtonText}</span>
                 </Link>
@@ -124,7 +124,7 @@ export default async function BlogsPage() {
                 return (
                   <article
                     key={blog.id}
-                    className="bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-blue-400 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group"
+                    className="bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-[#233F8C]/50 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group"
                   >
                     <div>
                       {/* 16:9 Cover Image with Floating Category Pill */}
@@ -138,7 +138,7 @@ export default async function BlogsPage() {
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />
-                        <span className="absolute top-4 left-4 bg-blue-600/95 backdrop-blur-xs text-white text-[10px] font-black uppercase tracking-wider px-3.5 py-1.5 rounded-full shadow-md">
+                        <span className="absolute top-4 left-4 bg-[#233F8C]/95 backdrop-blur-xs text-white text-[10px] font-black uppercase tracking-wider px-3.5 py-1.5 rounded-full shadow-md">
                           {blog.category}
                         </span>
                       </Link>
@@ -163,7 +163,7 @@ export default async function BlogsPage() {
                         </div>
 
                         {/* Title */}
-                        <h2 className="text-base sm:text-lg font-black text-slate-900 group-hover:text-blue-600 transition-colors uppercase tracking-tight line-clamp-2 leading-snug">
+                        <h2 className="text-base sm:text-lg font-black text-slate-900 group-hover:text-[#233F8C] transition-colors uppercase tracking-tight line-clamp-2 leading-snug">
                           <Link href={`/blogs/${blog.slug}`}>{blog.title}</Link>
                         </h2>
 
@@ -178,7 +178,7 @@ export default async function BlogsPage() {
                     <div className="p-6 pt-4 border-t border-slate-100 flex items-center justify-between">
                       {/* Author with Avatar circle */}
                       <div className="flex items-center gap-2.5 min-w-0 pr-2">
-                        <div className="w-7 h-7 rounded-full bg-blue-50 border border-blue-200 text-blue-700 flex items-center justify-center font-black text-[11px] shrink-0">
+                        <div className="w-7 h-7 rounded-full bg-[#233F8C]/10 border border-[#233F8C]/25 text-[#233F8C] flex items-center justify-center font-black text-[11px] shrink-0">
                           {authorInitials}
                         </div>
                         <span className="text-xs font-bold text-slate-700 truncate">
@@ -189,7 +189,7 @@ export default async function BlogsPage() {
                       {/* Read Article Link */}
                       <Link
                         href={`/blogs/${blog.slug}`}
-                        className="inline-flex items-center gap-1.5 text-xs font-black text-blue-600 group-hover:text-blue-700 transition-colors uppercase tracking-wider shrink-0"
+                        className="inline-flex items-center gap-1.5 text-xs font-black text-[#233F8C] group-hover:text-[#1a3070] transition-colors uppercase tracking-wider shrink-0"
                       >
                         <span>Read Article</span>
                         <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
@@ -208,7 +208,7 @@ export default async function BlogsPage() {
         <section className="mt-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="rounded-3xl p-8 sm:p-12 bg-gradient-to-r from-blue-900 via-indigo-900 to-slate-900 text-white shadow-xl flex flex-col md:flex-row items-center justify-between gap-6 border border-blue-800/40">
             <div className="space-y-2 text-center md:text-left">
-              <span className="text-xs font-black uppercase tracking-wider text-sky-400 bg-blue-950/80 px-3 py-1 rounded-full border border-sky-400/20">
+              <span className="inline-block text-xs font-black uppercase tracking-wider text-white bg-[#233F8C] px-3 py-1 rounded-full border border-white/25">
                 Ontario Autism Program (OAP) Guide
               </span>
               <h3 className="text-2xl sm:text-3xl font-black tracking-tight">
@@ -220,7 +220,7 @@ export default async function BlogsPage() {
             </div>
             <Link
               href="/contact"
-              className="px-8 py-3.5 rounded-2xl bg-blue-500 hover:bg-blue-400 text-white font-black text-xs uppercase tracking-wider shadow-lg transition-all shrink-0 cursor-pointer"
+              className="px-8 py-3.5 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-black text-xs uppercase tracking-wider shadow-lg transition-all shrink-0 cursor-pointer"
             >
               Get OAP Funding Guidance
             </Link>
