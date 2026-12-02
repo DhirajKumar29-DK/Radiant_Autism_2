@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import prisma from "@/lib/prisma";
 import { isPageRouteActive, getPageSections } from "@/lib/page-visibility";
 import ContactForm from "@/components/ContactForm";
-import { MapPin, Clock } from "lucide-react";
+import { MapPin, Clock, ArrowUpRight } from "lucide-react";
 
 export const revalidate = 60;
 
@@ -64,11 +64,11 @@ export default async function ContactPage() {
                 <span>{hero.badge}</span>
               </div>
             )}
-            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight text-white">
+            <h1 className="max-w-2xl mx-auto text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight text-white">
               {hero.title}
             </h1>
             {hero.subtitle && (
-              <p className="text-slate-200 text-base sm:text-lg max-w-2xl mx-auto font-medium leading-relaxed">
+              <p className="text-slate-200 text-sm sm:text-base max-w-xl mx-auto font-medium leading-relaxed">
                 {hero.subtitle}
               </p>
             )}
@@ -83,33 +83,54 @@ export default async function ContactPage() {
         </Suspense>
       )}
 
-      {/* 3. Interactive Location & Hours Card */}
+      {/* 3. Compact Location & Hours Card */}
       {sections.hoursCard !== false && (
-        <section className="py-12 bg-white border-t border-slate-200">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 shadow-xl grid grid-cols-1 md:grid-cols-2 gap-8">
-              <div className="space-y-3">
-                <div className="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold">
-                  <MapPin className="w-5 h-5" />
+        <section className="py-10 bg-white border-t border-slate-200">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="bg-slate-900 text-white rounded-2xl p-6 sm:p-8 shadow-lg border border-slate-800 grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-slate-800">
+              <div className="space-y-3 pb-6 md:pb-0 md:pr-8">
+                <div className="flex items-center gap-3">
+                  <div className="w-9 h-9 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+                    <MapPin className="w-4 h-4" />
+                  </div>
+                  <h3 className="font-extrabold text-base sm:text-lg text-white">Visit Center</h3>
                 </div>
-                <h3 className="font-extrabold text-lg">Visit Center</h3>
-                <p className="text-xs text-slate-300 leading-relaxed">
-                  Radiant Autism Center<br />
-                  Courtice, Ontario<br />
-                  Accessible facility with parking.
-                </p>
+                <div className="space-y-1 text-sm text-slate-300 leading-relaxed">
+                  <p className="font-semibold text-white">Radiant Autism Center — Courtice, Ontario</p>
+                  <p className="text-slate-400">Accessible clinical facility with free on-site parking.</p>
+                </div>
+                <a
+                  href="https://www.google.com/maps/dir/?api=1&destination=Courtice,+Ontario"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-xs font-bold text-amber-400 hover:text-amber-300 transition-colors pt-0.5"
+                >
+                  <span>Get Directions</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" />
+                </a>
               </div>
 
-              <div className="space-y-3">
-                <div className="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold">
-                  <Clock className="w-5 h-5" />
+              <div className="space-y-3 pt-6 md:pt-0 md:pl-8">
+                <div className="flex items-center gap-3">
+                  <div className="w-9 h-9 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0">
+                    <Clock className="w-4 h-4" />
+                  </div>
+                  <h3 className="font-extrabold text-base sm:text-lg text-white">Operating Hours</h3>
                 </div>
-                <h3 className="font-extrabold text-lg">Operating Hours</h3>
-                <p className="text-xs text-slate-300 leading-relaxed">
-                  Monday - Friday: 8:00 AM - 6:00 PM<br />
-                  Saturday: 9:00 AM - 4:00 PM<br />
-                  Sunday: Closed (Emergency on call)
-                </p>
+                <div className="space-y-1.5 text-sm">
+                  <div className="flex items-center justify-between gap-4 text-slate-300">
+                    <span>Mon – Fri</span>
+                    <span className="font-semibold text-white">8:00 AM – 6:00 PM</span>
+                  </div>
+                  <div className="flex items-center justify-between gap-4 text-slate-300">
+                    <span>Saturday</span>
+                    <span className="font-semibold text-white">9:00 AM – 4:00 PM</span>
+                  </div>
+                  <div className="flex items-center justify-between gap-4 text-slate-400">
+                    <span>Sunday</span>
+                    <span>Closed (On-call urgent)</span>
+                  </div>
+                </div>
               </div>
             </div>
           </div>

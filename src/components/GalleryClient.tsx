@@ -206,11 +206,11 @@ export default function GalleryClient({
                 <span>{heroData.badge}</span>
               </div>
             )}
-            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight text-white">
+            <h1 className="max-w-2xl mx-auto text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight text-white">
               {heroData.title}
             </h1>
             {heroData.subtitle && (
-              <p className="text-slate-200 text-base sm:text-lg max-w-2xl mx-auto font-medium leading-relaxed">
+              <p className="text-slate-200 text-sm sm:text-base max-w-xl mx-auto font-medium leading-relaxed">
                 {heroData.subtitle}
               </p>
             )}

@@ -108,7 +108,7 @@ export default function CareApproachSection() {
             const Icon = pillar.icon;
             return (
               <ScrollReveal key={idx} delay={(idx % 4) * 120} direction="up">
-                <div className="bg-[#FFF1E6] rounded-3xl p-6 border-2 border-[#F3DFCF] shadow-sm hover:shadow-xl hover:border-[#233F8C]/50 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between h-full group cursor-pointer relative overflow-hidden">
+                <div className="bg-[#FFF8F2] rounded-3xl p-6 border-2 border-[#F6E8DC] shadow-sm hover:shadow-xl hover:border-[#233F8C]/50 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between h-full group cursor-pointer relative overflow-hidden">
                   <div className="absolute top-0 right-0 w-20 h-20 bg-transparent rounded-full blur-xl pointer-events-none group-hover:bg-[#233F8C]/10 transition-colors" />
 
                   <div className="space-y-4 relative z-10">
@@ -131,7 +131,7 @@ export default function CareApproachSection() {
                   </div>
 
                   {/* Bottom Indicator */}
-                  <div className="pt-4 mt-4 border-t border-[#EBD6C5] flex items-center gap-1.5 text-[11px] font-black text-[#233F8C] group-hover:text-[#1a3070]">
+                  <div className="pt-4 mt-4 border-t border-[#F2E2D4] flex items-center gap-1.5 text-[11px] font-black text-[#233F8C] group-hover:text-[#1a3070]">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#233F8C]" />
                     <span>Radiant Care Standard</span>
                   </div>

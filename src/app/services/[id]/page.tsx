@@ -126,13 +126,13 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
               </ScrollReveal>
 
               <ScrollReveal direction="up" delay={100}>
-                <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-[1.08]">
+                <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-[1.12]">
                   {service.title}
                 </h1>
               </ScrollReveal>
 
               <ScrollReveal direction="up" delay={150}>
-                <p className="text-base sm:text-lg lg:text-xl text-slate-700 font-medium leading-[1.65]">
+                <p className="text-sm sm:text-base lg:text-lg text-slate-700 font-medium leading-[1.65]">
                   {service.tagline}
                 </p>
               </ScrollReveal>
@@ -283,7 +283,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
             {/* Right: Who Needs This Checklist Box */}
             <div className="lg:col-span-5">
               <ScrollReveal direction="up" delay={150}>
-                <div className="bg-gradient-to-b from-[#faf6ee] to-[#fffbf2] rounded-3xl p-7 sm:p-8 border-2 border-amber-300/70 shadow-lg shadow-amber-900/5 space-y-6 sticky top-28">
+                <div className="bg-gradient-to-b from-[#faf6ee] to-[#fffbf2] rounded-3xl p-7 sm:p-8 border-2 border-amber-300/70 shadow-lg shadow-amber-900/5 space-y-6 sticky top-32">
                   <div className="space-y-2">
                     <span className="px-3.5 py-1 rounded-full text-xs font-extrabold bg-amber-200 text-amber-950 uppercase tracking-wider shadow-2xs">
                       Parent Checklist

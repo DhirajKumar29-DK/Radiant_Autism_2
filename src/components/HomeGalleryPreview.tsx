@@ -81,10 +81,7 @@ export default function HomeGalleryPreview() {
   }, [selectedIndex, handlePrev, handleNext]);
 
   return (
-    <section className="py-20 md:py-28 bg-slate-900 text-white relative overflow-hidden border-t border-slate-800">
-      {/* Background Ambient Glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />
-
+    <section className="py-20 md:py-28 bg-[#05447F] text-white relative overflow-hidden border-t border-[#043666]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
         {/* Section Header */}
@@ -99,7 +96,7 @@ export default function HomeGalleryPreview() {
               Explore Our Modern Therapy Center
             </h2>
 
-            <p className="text-slate-300 text-base sm:text-lg leading-[1.65] font-medium">
+            <p className="text-slate-100/90 text-base sm:text-lg leading-[1.65] font-medium">
               Take a visual glimpse into our sensory gyms, 1:1 learning rooms, group activity areas, and cheerful child development environment.
             </p>
           </div>
@@ -112,7 +109,7 @@ export default function HomeGalleryPreview() {
             <ScrollReveal direction="up" delay={100} className="h-full">
               <div
                 onClick={() => setSelectedIndex(0)}
-                className="bg-slate-800 rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl hover:border-[#233F8C] hover:shadow-[#233F8C]/20 hover:-translate-y-1.5 transition-all duration-500 group cursor-pointer h-full min-h-[300px] relative"
+                className="bg-[#043666] rounded-3xl overflow-hidden border border-white/15 shadow-2xl hover:border-white/50 hover:shadow-black/25 hover:-translate-y-1.5 transition-all duration-500 group cursor-pointer h-full min-h-[300px] relative"
               >
                 <img
                   src={galleryPhotos[0].image}
@@ -138,7 +135,7 @@ export default function HomeGalleryPreview() {
                 <ScrollReveal key={photo.id} delay={(idx + 1) * 100} direction="up" className="h-full">
                   <div
                     onClick={() => setSelectedIndex(realIdx)}
-                    className="bg-slate-800 rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl hover:border-[#233F8C] hover:shadow-[#233F8C]/20 hover:-translate-y-1.5 transition-all duration-500 group cursor-pointer aspect-4/3 relative"
+                    className="bg-[#043666] rounded-3xl overflow-hidden border border-white/15 shadow-2xl hover:border-white/50 hover:shadow-black/25 hover:-translate-y-1.5 transition-all duration-500 group cursor-pointer aspect-4/3 relative"
                   >
                     <img
                       src={photo.image}

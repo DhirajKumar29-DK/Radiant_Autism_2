@@ -122,7 +122,7 @@ export default function LegalPolicyLayout({
       </section>
 
       {/* 2. Quick Switch Navigation Tabs */}
-      <div className="bg-white border-b border-slate-200 sticky top-20 z-30 shadow-2xs">
+      <div className="bg-white border-b border-slate-200 sticky top-[132px] sm:top-[109px] z-30 shadow-2xs">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-center gap-2 sm:gap-3">
           {POLICY_TABS.map((tab) => {
             const Icon = tab.icon;
@@ -174,7 +174,7 @@ export default function LegalPolicyLayout({
             <section
               key={section.id}
               id={section.id}
-              className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-4 scroll-mt-36"
+              className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-4 scroll-mt-44"
             >
               <div className="flex items-center gap-3 border-b border-slate-100 pb-3.5">
                 <span className="w-8 h-8 rounded-xl bg-[#233F8C]/10 text-[#233F8C] border border-[#233F8C]/25 flex items-center justify-center text-xs font-black shrink-0">

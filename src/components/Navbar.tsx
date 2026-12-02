@@ -87,9 +87,9 @@ export default function Navbar() {
   }, []);
 
   return (
-    <>
-      {/* Top Contact Bar (Phone, Email & Social Links) */}
-      <div className="bg-[#233F8C] text-white text-[11px] sm:text-xs font-semibold border-b border-[#1a3070]">
+    <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-sm">
+      {/* Top Contact Bar (Solid #233F8C Blue) */}
+      <div className="bg-[#233F8C] text-white text-[11px] sm:text-xs font-semibold border-b border-[#1a3070]/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1 flex flex-wrap items-center justify-center sm:justify-between gap-x-6 gap-y-1">
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
             <a
@@ -100,14 +100,14 @@ export default function Navbar() {
               <span>437-410-8237</span>
             </a>
 
-            <span className="hidden md:inline text-white/25">|</span>
+            <span className="hidden md:inline text-white/30">|</span>
 
             <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-0.5">
               <span className="inline-flex items-center gap-1.5 text-white/95 hover:text-white transition-colors">
                 <Mail className="w-3 h-3 shrink-0" />
                 <DirectEmailLink email="akz.can@gmail.com" className="hover:underline" />
               </span>
-              <span className="text-white/40 hidden sm:inline">•</span>
+              <span className="text-white/45 hidden sm:inline">•</span>
               <DirectEmailLink
                 email="shhameed11@gmail.com"
                 className="text-white/95 hover:text-white hover:underline transition-colors"
@@ -125,7 +125,7 @@ export default function Navbar() {
                 rel="noopener noreferrer"
                 aria-label={social.label}
                 title={social.label}
-                className="w-5 h-5 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors"
+                className="w-5 h-5 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center transition-colors"
               >
                 {social.icon}
               </a>
@@ -134,7 +134,6 @@ export default function Navbar() {
         </div>
       </div>
 
-      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-sm relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
@@ -155,7 +154,7 @@ export default function Navbar() {
                   key={`${link.path}-${idx}`}
                   href={link.path}
                   prefetch={true}
-                  className={`px-3 lg:px-4 py-2 text-sm lg:text-base font-black transition-colors duration-200 focus:outline-none focus-visible:outline-none ${isActive
+                  className={`inline-block px-3 lg:px-4 py-2 text-sm lg:text-base font-black transition-all duration-200 ease-out origin-center hover:scale-[1.08] focus:outline-none focus-visible:outline-none ${isActive
                     ? "text-[#233F8C]"
                     : "text-slate-700 hover:text-[#233F8C]"
                     }`}
@@ -203,7 +202,7 @@ export default function Navbar() {
                 href={link.path}
                 prefetch={true}
                 onClick={() => setIsOpen(false)}
-                className={`flex items-center justify-between px-4 py-3 text-base font-semibold transition-colors focus:outline-none focus-visible:outline-none ${isActive
+                className={`flex items-center justify-between px-4 py-3 text-base font-semibold transition-all duration-200 ease-out origin-left hover:scale-[1.03] focus:outline-none focus-visible:outline-none ${isActive
                   ? "text-[#233F8C] font-bold"
                   : "text-slate-700 hover:text-[#233F8C]"
                   }`}
@@ -225,7 +224,6 @@ export default function Navbar() {
           </div>
         </div>
       )}
-      </header>
-    </>
+    </header>
   );
 }

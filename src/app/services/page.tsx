@@ -70,11 +70,11 @@ export default async function ServicesPage() {
                 <span>{hero.badge}</span>
               </div>
             )}
-            <h1 className="text-3xl sm:text-5xl lg:text-6xl xl:text-[68px] font-black tracking-tight leading-[1.08] text-white">
+            <h1 className="max-w-2xl mx-auto text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-[1.12] text-white">
               {hero.title}
             </h1>
             {hero.subtitle && (
-              <p className="text-slate-200 text-base sm:text-lg lg:text-xl max-w-2xl mx-auto font-medium leading-[1.65]">
+              <p className="text-slate-200 text-sm sm:text-base lg:text-lg max-w-xl mx-auto font-medium leading-[1.65]">
                 {hero.subtitle}
               </p>
             )}

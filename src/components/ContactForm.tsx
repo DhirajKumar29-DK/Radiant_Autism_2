@@ -19,9 +19,7 @@ import {
   ChevronDown,
   Check,
   X,
-  Navigation,
   ExternalLink,
-  Copy,
 } from "lucide-react";
 import DirectEmailLink from "@/components/common/DirectEmailLink";
 
@@ -101,15 +99,6 @@ export default function ContactForm() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [ticketId, setTicketId] = useState("");
-  const [copiedAddress, setCopiedAddress] = useState(false);
-
-  const handleCopyAddress = () => {
-    if (typeof navigator !== "undefined" && navigator.clipboard) {
-      navigator.clipboard.writeText("Radiant Autism Center, Courtice, Ontario");
-      setCopiedAddress(true);
-      setTimeout(() => setCopiedAddress(false), 2200);
-    }
-  };
 
   useEffect(() => {
     if (preselectedService) {
@@ -333,77 +322,49 @@ export default function ContactForm() {
                 </div>
               </div>
 
-              {/* High-Resolution Interactive Clinical Map */}
-              <div className="rounded-2xl overflow-hidden border-2 border-slate-200/90 shadow-lg relative bg-slate-950 group">
-                {/* Floating Top Left Clinic Status Badge */}
-                <div className="absolute top-3 left-3 z-10 flex items-center gap-2 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-full shadow-md border border-slate-200/80">
-                  <span className="relative flex h-2.5 w-2.5">
-                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                    <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
-                  </span>
-                  <span className="text-xs font-extrabold text-slate-900 tracking-tight">Radiant Autism Center</span>
-                </div>
-
-                {/* Floating Top Right Directions Button */}
-                <a
-                  href="https://www.google.com/maps/dir/?api=1&destination=Courtice,+Ontario"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="absolute top-3 right-3 z-10 bg-white/95 backdrop-blur-md hover:bg-white text-[#233F8C] font-extrabold text-xs px-3 py-1.5 rounded-full shadow-md border border-slate-200/80 flex items-center gap-1.5 transition-all hover:scale-105"
-                  title="Get Directions on Google Maps"
-                >
-                  <Navigation className="w-3.5 h-3.5 text-[#233F8C]" />
-                  <span>Directions</span>
-                </a>
-
-                {/* Detailed Courtice, Ontario Google Map */}
-                <iframe
-                  title="Radiant Autism Center Location Map"
-                  src="https://maps.google.com/maps?q=Courtice,+Ontario&t=&z=13&ie=UTF8&iwloc=&output=embed"
-                  className="w-full h-[250px] sm:h-[270px] border-0 filter contrast-[1.05]"
-                  allowFullScreen
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                />
-
-                {/* Card Footer Bar */}
-                <div className="p-3.5 bg-slate-900 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 text-xs border-t border-slate-800">
-                  <div className="flex items-center gap-2">
-                    <MapPin className="w-4 h-4 text-amber-400 shrink-0" />
-                    <div>
-                      <p className="font-bold text-slate-100 text-xs">Courtice, Ontario</p>
-                      <p className="text-[11px] text-slate-400">Free Dedicated Parking</p>
-                    </div>
-                  </div>
-                  <div className="flex items-center gap-2 shrink-0">
-                    <button
-                      type="button"
-                      onClick={handleCopyAddress}
-                      className="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-[11px] transition-colors flex items-center gap-1.5 border border-slate-700 cursor-pointer"
-                    >
-                      {copiedAddress ? (
-                        <>
-                          <Check className="w-3.5 h-3.5 text-emerald-400" />
-                          <span className="text-emerald-300 font-bold">Copied!</span>
-                        </>
-                      ) : (
-                        <>
-                          <Copy className="w-3.5 h-3.5 text-slate-300" />
-                          <span>Copy Address</span>
-                        </>
-                      )}
-                    </button>
+              {/* Clean Interactive Google Map (Matching Reference Style) */}
+              <div className="relative rounded-xl overflow-hidden border border-slate-200 shadow-sm bg-white">
+                {/* Floating Top-Left Info & Open in Maps Card */}
+                <div className="absolute top-2.5 left-2.5 z-10 w-[236px] sm:w-[250px] max-w-[calc(100%-20px)] bg-white rounded-xl shadow-[0_2px_10px_rgba(0,0,0,0.16)] border border-slate-200/80 p-3">
+                  <h4 className="text-[14px] font-bold text-slate-900 leading-tight truncate">
+                    Radiant Autism Center
+                  </h4>
+                  <p className="text-[11px] text-slate-500 mt-0.5 truncate">
+                    Courtice, Ontario • Free Parking
+                  </p>
+                  <div className="mt-2.5 flex items-center gap-2">
                     <a
                       href="https://www.google.com/maps/search/?api=1&query=Courtice,+Ontario"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="px-3 py-1.5 rounded-lg bg-[#233F8C] hover:bg-[#1a3070] text-white font-bold text-[11px] transition-all flex items-center gap-1.5 shadow-sm"
+                      className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#1a73e8] hover:bg-[#1557b0] text-white text-xs font-semibold shadow-xs transition-colors"
                     >
-                      <span>Open Maps</span>
-                      <ExternalLink className="w-3.5 h-3.5" />
+                      <ExternalLink className="w-3.5 h-3.5 shrink-0" />
+                      <span>Open in Maps</span>
+                    </a>
+                    <a
+                      href="https://www.google.com/maps/dir/?api=1&destination=Courtice,+Ontario"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title="Get Directions"
+                      aria-label="Get Directions on Google Maps"
+                      className="w-8 h-8 rounded-full bg-white hover:bg-slate-50 border border-slate-200 shadow-xs flex items-center justify-center text-[#1a73e8] transition-colors shrink-0"
+                    >
+                      <svg viewBox="0 0 24 24" className="w-4 h-4 fill-current" aria-hidden="true">
+                        <path d="M21.71 11.29l-9-9a1 1 0 0 0-1.42 0l-9 9a1 1 0 0 0 0 1.42l9 9a1 1 0 0 0 1.42 0l9-9a1 1 0 0 0 0-1.42zM14 14.5V12h-4v3H8v-4a1 1 0 0 1 1-1h5V7.5l3.5 3.5-3.5 3.5z" />
+                      </svg>
                     </a>
                   </div>
                 </div>
+
+                <iframe
+                  title="Radiant Autism Center Location Map"
+                  src="https://maps.google.com/maps?q=Courtice,+Ontario&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                  className="w-full h-[300px] sm:h-[320px] border-0 block"
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                />
               </div>
             </div>
           </div>

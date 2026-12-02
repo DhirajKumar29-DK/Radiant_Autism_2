@@ -88,7 +88,7 @@ export default function Testimonials() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start relative">
           {/* Left Column: Sticky Header & Rating Summary Box */}
-          <div className="lg:col-span-5 lg:sticky lg:top-28 space-y-6 self-start">
+          <div className="lg:col-span-5 lg:sticky lg:top-32 space-y-6 self-start">
             <ScrollReveal direction="right">
               <div className="space-y-6">
                 {/* Badge */}
@@ -129,7 +129,7 @@ export default function Testimonials() {
           <div className="lg:col-span-7 relative pb-12">
             {reviews.map((rev, idx) => {
               // Calculate sticky top offset for clean deck stacking effect
-              const topOffset = 100 + idx * 24;
+              const topOffset = 124 + idx * 24;
               return (
                 <div
                   key={rev.id}

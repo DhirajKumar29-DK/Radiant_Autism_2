@@ -221,8 +221,8 @@ export default async function SingleBlogPage({ params }: BlogPageProps) {
             </div>
           </article>
 
-          {/* 3. RIGHT COLUMN: Sticky Sidebar (33.33% width, lg:top-24, self-start) */}
-          <aside className="lg:col-span-4 lg:sticky lg:top-24 self-start space-y-4">
+          {/* 3. RIGHT COLUMN: Sticky Sidebar (33.33% width, lg:top-32, self-start) */}
+          <aside className="lg:col-span-4 lg:sticky lg:top-32 self-start space-y-4">
             {/* Widget 1: Recent Posts (Fixed to Exactly 3 latest published, rounded-2xl, p-4 md:p-5) */}
             <div className="bg-slate-50/80 rounded-2xl p-4 md:p-5 border border-slate-200/90 shadow-sm space-y-4">
               <div className="flex items-center justify-between pb-3 border-b border-slate-200/70">

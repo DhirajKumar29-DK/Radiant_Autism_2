@@ -130,19 +130,19 @@ export default function Hero({ initialSlides }: { initialSlides?: any[] }) {
       {/* Main Content Area: Shifted Further Left for Desktop */}
       <div className="relative z-20 w-full h-full px-4 sm:px-8 lg:px-12 xl:px-16 flex flex-col justify-between py-6 sm:py-8 lg:py-10">
         {/* Left Aligned Main Text & Action Buttons */}
-        <div className="max-w-3xl space-y-5 my-auto text-left lg:ml-4 xl:ml-8">
+        <div className="w-full max-w-[460px] lg:max-w-[605px] space-y-5 my-auto text-left lg:ml-4 xl:ml-8">
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-amber-300 text-xs font-black tracking-wide">
             <span>{slides[currentSlide].badge}</span>
           </div>
 
           {/* Large Bold Title */}
-          <h1 className="text-3xl sm:text-5xl lg:text-6xl xl:text-[68px] font-black text-white tracking-tight leading-[1.08]">
+          <h1 className="text-2xl sm:text-4xl lg:text-5xl xl:text-[52px] font-black text-white tracking-tight leading-[1.12]">
             {slides[currentSlide].title}
           </h1>
 
           {/* Subtitle */}
-          <p className="text-slate-200 text-base sm:text-lg lg:text-xl font-medium leading-[1.65] max-w-2xl">
+          <p className="text-slate-200 text-sm sm:text-base lg:text-lg font-medium leading-[1.65]">
             {slides[currentSlide].subtitle}
           </p>
 
