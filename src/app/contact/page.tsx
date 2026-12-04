@@ -45,7 +45,7 @@ export default async function ContactPage() {
     <div className="space-y-0 pb-16">
       {/* 1. Premium Photo Hero Banner (Rendered only if configured in Admin) */}
       {sections.hero !== false && hero && (
-        <section className="relative py-20 md:py-28 bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white overflow-hidden select-none">
+        <section className="relative min-h-[320px] sm:min-h-[360px] md:min-h-[400px] py-12 flex items-center bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white overflow-hidden select-none">
           {/* Background Image with Dark Gradient Overlay (Shown only if configured by Admin) */}
           {bgImage && (
             <div className="absolute inset-0 z-0">
@@ -58,12 +58,7 @@ export default async function ContactPage() {
             </div>
           )}
 
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-4">
-            {hero.badge && (
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#233F8C] text-white border border-white/25 text-xs font-extrabold uppercase tracking-wider shadow-lg">
-                <span>{hero.badge}</span>
-              </div>
-            )}
+          <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-4">
             <h1 className="max-w-2xl mx-auto text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight text-white">
               {hero.title}
             </h1>
