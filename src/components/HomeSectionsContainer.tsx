@@ -54,7 +54,7 @@ export default function HomeSectionsContainer({
       {sections.hero && <Hero initialSlides={initialSlides} />}
       {sections.about && <AboutSection initialData={initialAbout} />}
       {sections.careApproach && <CareApproachSection />}
-      {sections.services && <ServicesGrid limit={4} />}
+      {sections.services && <ServicesGrid isHome />}
       {sections.process && <OurApproachProcess />}
       {sections.gallery && <HomeGalleryPreview />}
       {sections.testimonials !== false && <Testimonials />}

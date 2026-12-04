@@ -339,7 +339,7 @@ export default function AdminTeamPage() {
             <h1 className="text-2xl font-black text-slate-900 tracking-tight">
               Clinical Leadership & Team
             </h1>
-            <span className="px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-700 font-extrabold text-xs">
+            <span className="px-2.5 py-0.5 rounded-full bg-[#233F8C]/15 text-[#233F8C] font-extrabold text-xs">
               {team.length} Clinicians
             </span>
           </div>
@@ -363,7 +363,7 @@ export default function AdminTeamPage() {
           <button
             type="button"
             onClick={openAddModal}
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-600 hover:bg-blue-500 text-white text-xs font-extrabold rounded-2xl shadow-lg shadow-blue-600/30 transition-all uppercase tracking-wider cursor-pointer"
+            className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#233F8C] hover:bg-[#1a3070] text-white text-xs font-extrabold rounded-2xl shadow-lg shadow-[#233F8C]/30 transition-all uppercase tracking-wider cursor-pointer"
           >
             <Plus className="w-4 h-4 stroke-[3]" />
             <span>Add Clinical Staff</span>
@@ -375,14 +375,14 @@ export default function AdminTeamPage() {
       <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs flex flex-col min-h-0 flex-1 overflow-hidden">
         {isLoading ? (
           <div className="py-20 flex flex-col items-center justify-center space-y-3">
-            <Loader2 className="w-8 h-8 text-blue-600 animate-spin" />
+            <Loader2 className="w-8 h-8 text-[#233F8C] animate-spin" />
             <p className="text-slate-500 text-xs font-bold uppercase tracking-wider">
               Loading Clinical Team...
             </p>
           </div>
         ) : team.length === 0 ? (
           <div className="bg-white p-16 rounded-2xl text-center space-y-4">
-            <div className="w-14 h-14 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center mx-auto">
+            <div className="w-14 h-14 rounded-2xl bg-[#233F8C]/10 text-[#233F8C] flex items-center justify-center mx-auto">
               <Users className="w-7 h-7" />
             </div>
             <h3 className="text-slate-900 font-bold text-base">No Clinical Staff Listed</h3>
@@ -392,7 +392,7 @@ export default function AdminTeamPage() {
             <button
               type="button"
               onClick={openAddModal}
-              className="px-4 py-2 bg-blue-600 text-white rounded-xl text-xs font-bold cursor-pointer"
+              className="px-4 py-2 bg-[#233F8C] text-white rounded-xl text-xs font-bold cursor-pointer"
             >
               Add First Staff Member
             </button>
@@ -411,7 +411,7 @@ export default function AdminTeamPage() {
                           paginatedTeam.every((m) => selectedIds.includes(m.id))
                         }
                         onChange={toggleSelectAll}
-                        className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
+                        className="w-4 h-4 rounded border-slate-300 text-[#233F8C] focus:ring-[#233F8C] cursor-pointer"
                       />
                     </th>
                     <th className="py-4 px-3 w-12 text-center bg-slate-50">#</th>
@@ -431,7 +431,7 @@ export default function AdminTeamPage() {
                       <tr
                         key={member.id}
                         className={`hover:bg-slate-50/50 transition-colors ${
-                          isSelected ? "bg-blue-50/30" : ""
+                          isSelected ? "bg-[#233F8C]/5" : ""
                         }`}
                       >
                         <td className="py-4 pl-6 pr-2">
@@ -439,7 +439,7 @@ export default function AdminTeamPage() {
                             type="checkbox"
                             checked={isSelected}
                             onChange={() => toggleSelectOne(member.id)}
-                            className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
+                            className="w-4 h-4 rounded border-slate-300 text-[#233F8C] focus:ring-[#233F8C] cursor-pointer"
                           />
                         </td>
 
@@ -483,7 +483,7 @@ export default function AdminTeamPage() {
                               type="button"
                               onClick={() => setViewingMember(member)}
                               title="View Details"
-                              className="p-2.5 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200/80 transition-all inline-flex items-center gap-1.5 font-bold cursor-pointer"
+                              className="p-2.5 rounded-xl bg-[#233F8C]/10 hover:bg-[#233F8C]/15 text-[#233F8C] border border-[#233F8C]/25 transition-all inline-flex items-center gap-1.5 font-bold cursor-pointer"
                             >
                               <Eye className="w-4 h-4" />
                               <span className="text-[11px]">View</span>
@@ -568,7 +568,7 @@ export default function AdminTeamPage() {
                     value={formData.name}
                     onChange={(e) => setFormData((prev) => ({ ...prev, name: e.target.value }))}
                     placeholder="e.g. Dr. Sarah Jenkins, BCBA-D"
-                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all text-sm"
+                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] transition-all text-sm"
                   />
                 </div>
 
@@ -582,7 +582,7 @@ export default function AdminTeamPage() {
                     value={formData.role}
                     onChange={(e) => setFormData((prev) => ({ ...prev, role: e.target.value }))}
                     placeholder="e.g. Registered Behaviour Analyst (RBA)"
-                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all text-sm"
+                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] transition-all text-sm"
                   />
                 </div>
               </div>
@@ -598,7 +598,7 @@ export default function AdminTeamPage() {
                     value={formData.badge}
                     onChange={(e) => setFormData((prev) => ({ ...prev, badge: e.target.value }))}
                     placeholder="e.g. Clinical Director, Senior RBA"
-                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all text-sm"
+                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] transition-all text-sm"
                   />
                 </div>
 
@@ -611,7 +611,7 @@ export default function AdminTeamPage() {
                     value={formData.instagram}
                     onChange={(e) => setFormData((prev) => ({ ...prev, instagram: e.target.value }))}
                     placeholder="e.g. @sarah_aba or https://instagram.com/..."
-                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all text-sm"
+                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] transition-all text-sm"
                   />
                 </div>
               </div>
@@ -635,7 +635,7 @@ export default function AdminTeamPage() {
                   onChange={(e) =>
                     setFormData((prev) => ({ ...prev, order: parseInt(e.target.value) || 0 }))
                   }
-                  className="w-32 p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 text-sm"
+                  className="w-32 p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] text-sm"
                 />
               </div>
 
@@ -649,7 +649,7 @@ export default function AdminTeamPage() {
                   value={formData.bio}
                   onChange={(e) => setFormData((prev) => ({ ...prev, bio: e.target.value }))}
                   placeholder="Describe clinician's credentials, years of experience, specialized therapy domains, and passion for pediatric developmental care..."
-                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-normal text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all text-sm leading-relaxed"
+                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-normal text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] transition-all text-sm leading-relaxed"
                 />
               </div>
 
@@ -663,7 +663,7 @@ export default function AdminTeamPage() {
                   onChange={(e) =>
                     setFormData((prev) => ({ ...prev, status: e.target.value as StatusType }))
                   }
-                  className="w-full p-2.5 bg-white border border-slate-300 rounded-xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 cursor-pointer"
+                  className="w-full p-2.5 bg-white border border-slate-300 rounded-xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] cursor-pointer"
                 >
                   <option value="ACTIVE">Active</option>
                   <option value="INACTIVE">Inactive</option>
@@ -685,8 +685,9 @@ export default function AdminTeamPage() {
                 <div className="flex items-center gap-3">
                   <button
                     type="button"
+                    disabled={isSubmitting}
                     onClick={() => setModalMode(null)}
-                    className="px-5 py-2.5 rounded-2xl border border-slate-200 text-slate-600 text-xs font-bold hover:bg-slate-50 transition-colors"
+                    className="px-5 py-2.5 rounded-2xl border border-slate-200 text-slate-600 text-xs font-bold hover:bg-slate-50 transition-all active:scale-95 disabled:opacity-50 cursor-pointer"
                   >
                     Cancel
                   </button>
@@ -694,7 +695,7 @@ export default function AdminTeamPage() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="inline-flex items-center gap-2 px-6 py-2.5 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-black uppercase tracking-wider shadow-lg shadow-blue-600/25 transition-all disabled:opacity-50 cursor-pointer"
+                    className="inline-flex items-center gap-2 px-6 py-2.5 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white text-xs font-black uppercase tracking-wider shadow-lg shadow-[#233F8C]/25 transition-all active:scale-95 disabled:opacity-70 disabled:cursor-wait cursor-pointer"
                   >
                     {isSubmitting ? (
                       <>
@@ -730,7 +731,7 @@ export default function AdminTeamPage() {
 
             {/* Header: Photo, Name, Role, Badge & Order */}
             <div className="flex flex-col sm:flex-row items-center sm:items-start gap-5">
-              <div className="w-24 h-24 rounded-2xl overflow-hidden bg-slate-100 border-2 border-blue-500/20 relative shrink-0 shadow-md">
+              <div className="w-24 h-24 rounded-2xl overflow-hidden bg-slate-100 border-2 border-[#233F8C]/20 relative shrink-0 shadow-md">
                 <Image
                   src={viewingMember.image || "/founder_portrait.jpg"}
                   alt={viewingMember.name}
@@ -742,7 +743,7 @@ export default function AdminTeamPage() {
               <div className="text-center sm:text-left space-y-1.5 flex-1">
                 <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2">
                   {viewingMember.badge && (
-                    <span className="inline-block px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-[11px] font-extrabold uppercase tracking-wider border border-blue-200">
+                    <span className="inline-block px-3 py-1 rounded-full bg-[#233F8C]/10 text-[#233F8C] text-[11px] font-extrabold uppercase tracking-wider border border-[#233F8C]/25">
                       {viewingMember.badge}
                     </span>
                   )}
@@ -755,7 +756,7 @@ export default function AdminTeamPage() {
                 <h3 className="text-2xl font-black text-slate-900 leading-tight">
                   {viewingMember.name}
                 </h3>
-                <p className="text-xs font-bold text-blue-600 uppercase tracking-wider">
+                <p className="text-xs font-bold text-[#233F8C] uppercase tracking-wider">
                   {viewingMember.role}
                 </p>
               </div>
@@ -831,6 +832,7 @@ export default function AdminTeamPage() {
             ? `Are you sure you want to delete the selected ${deleteTargetIds.length} items? Please confirm to proceed.`
             : "Are you sure you want to delete this? Please confirm to proceed."
         }
+        isDeleting={isDeleting}
         confirmText="Delete"
         cancelText="Cancel"
         variant="danger"

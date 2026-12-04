@@ -300,7 +300,7 @@ function AdminInquiriesContent() {
   const getStatusBadge = (status: string) => {
     switch (status) {
       case "NEW":
-        return "border border-blue-400 bg-blue-50 text-blue-600";
+        return "border border-[#233F8C]/50 bg-[#233F8C]/10 text-[#233F8C]";
       case "CONTACTED":
         return "border border-amber-400 bg-amber-50 text-amber-700";
       case "CONFIRMED":
@@ -371,7 +371,7 @@ function AdminInquiriesContent() {
             type="button"
             onClick={() => fetchInquiries(true)}
             disabled={isRefreshing}
-            className="inline-flex items-center gap-1.5 px-4 py-2 bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold rounded-xl shadow-xs shadow-blue-600/20 transition-all disabled:opacity-60 cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-4 py-2 bg-[#233F8C] hover:bg-[#1a3070] text-white text-xs font-bold rounded-xl shadow-xs shadow-[#233F8C]/20 transition-all disabled:opacity-60 cursor-pointer"
           >
             <RotateCw className={`w-3.5 h-3.5 ${isRefreshing ? "animate-spin" : ""}`} />
             <span>Refresh</span>
@@ -400,7 +400,7 @@ function AdminInquiriesContent() {
               }}
               className={`px-4 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition-all border cursor-pointer ${
                 isActive
-                  ? "bg-blue-600 text-white border-blue-600 shadow-sm"
+                  ? "bg-[#233F8C] text-white border-[#233F8C] shadow-sm"
                   : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50 hover:border-slate-300"
               }`}
             >
@@ -419,7 +419,7 @@ function AdminInquiriesContent() {
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             placeholder="Search by name, email, phone..."
-            className="w-full pl-9 pr-8 py-2.5 bg-white border border-slate-200 rounded-xl text-xs font-medium text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all shadow-xs"
+            className="w-full pl-9 pr-8 py-2.5 bg-white border border-slate-200 rounded-xl text-xs font-medium text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] transition-all shadow-xs"
           />
           {searchTerm && (
             <button
@@ -460,7 +460,7 @@ function AdminInquiriesContent() {
       <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs flex flex-col min-h-0 flex-1 overflow-hidden">
         {isLoading ? (
           <div className="py-20 flex flex-col items-center justify-center space-y-3">
-            <Loader2 className="w-8 h-8 text-blue-600 animate-spin" />
+            <Loader2 className="w-8 h-8 text-[#233F8C] animate-spin" />
             <p className="text-slate-500 text-xs font-bold uppercase tracking-wider">
               Loading Submissions...
             </p>
@@ -492,7 +492,7 @@ function AdminInquiriesContent() {
                           paginatedInquiries.every((i) => selectedIds.includes(i.id))
                         }
                         onChange={toggleSelectAll}
-                        className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
+                        className="w-4 h-4 rounded border-slate-300 text-[#233F8C] focus:ring-[#233F8C] cursor-pointer"
                       />
                     </th>
                     <th className="py-3.5 px-4 w-12 text-center text-slate-400 bg-slate-50">#</th>
@@ -514,7 +514,7 @@ function AdminInquiriesContent() {
                       <tr
                         key={appt.id}
                         className={`hover:bg-slate-50/80 transition-colors ${
-                          isSelected ? "bg-blue-50/40" : ""
+                          isSelected ? "bg-[#233F8C]/5" : ""
                         }`}
                       >
                         <td className="py-4 pl-6 pr-2">
@@ -522,7 +522,7 @@ function AdminInquiriesContent() {
                             type="checkbox"
                             checked={isSelected}
                             onChange={() => toggleSelectOne(appt.id)}
-                            className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
+                            className="w-4 h-4 rounded border-slate-300 text-[#233F8C] focus:ring-[#233F8C] cursor-pointer"
                           />
                         </td>
                         <td className="py-4 px-4 text-center font-bold text-slate-400">
@@ -558,7 +558,7 @@ function AdminInquiriesContent() {
                               type="button"
                               onClick={() => handleOpenDetail(appt)}
                               title="View Details"
-                              className="p-1.5 rounded-lg border border-slate-200 text-slate-500 hover:text-blue-600 hover:border-blue-300 hover:bg-blue-50/50 transition-colors cursor-pointer"
+                              className="p-1.5 rounded-lg border border-slate-200 text-slate-500 hover:text-[#233F8C] hover:border-[#233F8C]/40 hover:bg-[#233F8C]/10 transition-colors cursor-pointer"
                             >
                               <Eye className="w-4 h-4" />
                             </button>
@@ -642,7 +642,7 @@ function AdminInquiriesContent() {
               <div className="flex flex-col sm:flex-row items-start justify-between gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
                 <div className="flex items-center gap-4">
                   {/* Large Circle Avatar */}
-                  <div className="w-14 h-14 rounded-full bg-blue-50 border border-blue-200 flex items-center justify-center text-blue-600 shrink-0">
+                  <div className="w-14 h-14 rounded-full bg-[#233F8C]/10 border border-[#233F8C]/25 flex items-center justify-center text-[#233F8C] shrink-0">
                     <User className="w-7 h-7" />
                   </div>
 
@@ -684,14 +684,15 @@ function AdminInquiriesContent() {
 
                 {/* Quick Status Select on Right */}
                 <div className="shrink-0 self-start sm:self-auto space-y-1">
-                  <span className="block text-[10px] font-bold uppercase tracking-wider text-slate-400">
-                    Status
+                  <span className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                    <span>Status</span>
+                    {isUpdatingStatus && <Loader2 className="w-3 h-3 animate-spin text-[#233F8C]" />}
                   </span>
                   <select
                     value={selectedInquiry.status}
                     onChange={(e) => handleStatusChange(selectedInquiry.id, e.target.value)}
                     disabled={isUpdatingStatus}
-                    className="px-3.5 py-1.5 bg-white border border-slate-300 hover:border-blue-400 rounded-xl text-xs font-bold text-slate-800 cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-colors"
+                    className="px-3.5 py-1.5 bg-white border border-slate-300 hover:border-[#233F8C]/60 rounded-xl text-xs font-bold text-slate-800 cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] transition-colors disabled:opacity-60 disabled:cursor-wait"
                   >
                     <option value="NEW">New</option>
                     <option value="CONFIRMED">Reviewing</option>
@@ -718,7 +719,7 @@ function AdminInquiriesContent() {
 
                   <div className="space-y-0.5">
                     <span className="text-[11px] font-bold text-slate-400">Primary Goal / Service</span>
-                    <p className="font-extrabold text-blue-600 text-sm">
+                    <p className="font-extrabold text-[#233F8C] text-sm">
                       {selectedInquiry.service}
                     </p>
                   </div>
@@ -753,7 +754,7 @@ function AdminInquiriesContent() {
 
                   <div className="space-y-0.5">
                     <span className="text-[11px] font-bold text-slate-400">Ticket Reference</span>
-                    <p className="font-mono font-bold text-blue-600">
+                    <p className="font-mono font-bold text-[#233F8C]">
                       #{selectedInquiry.ticketId}
                     </p>
                   </div>
@@ -781,7 +782,7 @@ function AdminInquiriesContent() {
                       email={selectedInquiry.email}
                       subject={`Re: Consultation Inquiry #${selectedInquiry.ticketId} - Radiant Autism Center`}
                       body={`Hi ${selectedInquiry.fullName},\n\nThank you for reaching out to Radiant Autism Center regarding ${selectedInquiry.service}.\n\n`}
-                      className="inline-flex items-center gap-1.5 px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200 rounded-lg text-xs font-bold transition-colors cursor-pointer"
+                      className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#233F8C]/10 hover:bg-[#233F8C]/15 text-[#233F8C] border border-[#233F8C]/25 rounded-lg text-xs font-bold transition-colors cursor-pointer"
                     >
                       <Mail className="w-3 h-3" />
                       <span>Email</span>
@@ -809,7 +810,7 @@ function AdminInquiriesContent() {
                 <div className="flex items-center justify-between border-b border-slate-100 pb-2">
                   <div>
                     <h4 className="text-xs font-black text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
-                      <Activity className="w-3.5 h-3.5 text-blue-600" />
+                      <Activity className="w-3.5 h-3.5 text-[#233F8C]" />
                       <span>Admin / Staff Internal Note</span>
                     </h4>
                     <p className="text-[10px] text-slate-400 font-medium">
@@ -830,7 +831,7 @@ function AdminInquiriesContent() {
                   value={editNotes}
                   onChange={(e) => setEditNotes(e.target.value)}
                   placeholder="Add private staff notes (e.g. called parent, child age 4, trial session booked)..."
-                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all leading-relaxed"
+                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] transition-all leading-relaxed"
                 />
 
                 <div className="flex justify-end">
@@ -838,7 +839,7 @@ function AdminInquiriesContent() {
                     type="button"
                     onClick={handleSaveNotes}
                     disabled={isSavingNotes}
-                    className="inline-flex items-center gap-1.5 px-4 py-2 bg-blue-600 hover:bg-blue-500 text-white rounded-xl text-xs font-bold transition-all shadow-xs disabled:opacity-50 cursor-pointer"
+                    className="inline-flex items-center gap-1.5 px-4 py-2 bg-[#233F8C] hover:bg-[#1a3070] text-white rounded-xl text-xs font-bold transition-all active:scale-95 shadow-xs disabled:opacity-70 disabled:cursor-wait cursor-pointer"
                   >
                     {isSavingNotes ? (
                       <Loader2 className="w-3.5 h-3.5 animate-spin" />
@@ -862,7 +863,7 @@ export default function AdminInquiriesPage() {
     <Suspense
       fallback={
         <div className="py-20 flex flex-col items-center justify-center space-y-3">
-          <Loader2 className="w-8 h-8 text-blue-600 animate-spin" />
+          <Loader2 className="w-8 h-8 text-[#233F8C] animate-spin" />
           <p className="text-slate-500 text-xs font-bold uppercase tracking-wider">Loading Inquiries...</p>
         </div>
       }

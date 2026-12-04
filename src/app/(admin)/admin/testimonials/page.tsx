@@ -337,7 +337,7 @@ export default function AdminTestimonialsPage() {
             <h1 className="text-2xl font-black text-slate-900 tracking-tight">
               Client Testimonials & Stories
             </h1>
-            <span className="px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-700 font-extrabold text-xs">
+            <span className="px-2.5 py-0.5 rounded-full bg-[#233F8C]/15 text-[#233F8C] font-extrabold text-xs">
               {testimonials.length} Reviews
             </span>
           </div>
@@ -361,7 +361,7 @@ export default function AdminTestimonialsPage() {
           <button
             type="button"
             onClick={openAddModal}
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-600 hover:bg-blue-500 text-white text-xs font-extrabold rounded-2xl shadow-lg shadow-blue-600/30 transition-all uppercase tracking-wider cursor-pointer"
+            className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#233F8C] hover:bg-[#1a3070] text-white text-xs font-extrabold rounded-2xl shadow-lg shadow-[#233F8C]/30 transition-all uppercase tracking-wider cursor-pointer"
           >
             <Plus className="w-4 h-4 stroke-[3]" />
             <span>Add Testimonial</span>
@@ -397,14 +397,14 @@ export default function AdminTestimonialsPage() {
       <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs flex flex-col min-h-0 flex-1 overflow-hidden">
         {isLoading ? (
           <div className="py-20 flex flex-col items-center justify-center space-y-3">
-            <Loader2 className="w-8 h-8 text-blue-600 animate-spin" />
+            <Loader2 className="w-8 h-8 text-[#233F8C] animate-spin" />
             <p className="text-slate-500 text-xs font-bold uppercase tracking-wider">
               Loading Testimonials...
             </p>
           </div>
         ) : filteredItems.length === 0 ? (
           <div className="bg-white p-16 rounded-2xl text-center space-y-4">
-            <div className="w-14 h-14 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center mx-auto">
+            <div className="w-14 h-14 rounded-2xl bg-[#233F8C]/10 text-[#233F8C] flex items-center justify-center mx-auto">
               <MessageSquareQuote className="w-7 h-7" />
             </div>
             <h3 className="text-slate-900 font-bold text-base">No Testimonials Found</h3>
@@ -416,7 +416,7 @@ export default function AdminTestimonialsPage() {
             <button
               type="button"
               onClick={openAddModal}
-              className="px-4 py-2 bg-blue-600 text-white rounded-xl text-xs font-bold cursor-pointer"
+              className="px-4 py-2 bg-[#233F8C] text-white rounded-xl text-xs font-bold cursor-pointer"
             >
               Add First Testimonial
             </button>
@@ -435,7 +435,7 @@ export default function AdminTestimonialsPage() {
                           paginatedItems.every((t) => selectedIds.includes(t.id))
                         }
                         onChange={toggleSelectAll}
-                        className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
+                        className="w-4 h-4 rounded border-slate-300 text-[#233F8C] focus:ring-[#233F8C] cursor-pointer"
                       />
                     </th>
                     <th className="py-4 px-3 w-12 text-center bg-slate-50">#</th>
@@ -454,7 +454,7 @@ export default function AdminTestimonialsPage() {
                       <tr
                         key={item.id}
                         className={`hover:bg-slate-50/50 transition-colors ${
-                          isSelected ? "bg-blue-50/30" : ""
+                          isSelected ? "bg-[#233F8C]/5" : ""
                         }`}
                       >
                         <td className="py-4 pl-6 pr-2">
@@ -462,7 +462,7 @@ export default function AdminTestimonialsPage() {
                             type="checkbox"
                             checked={isSelected}
                             onChange={() => toggleSelectOne(item.id)}
-                            className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
+                            className="w-4 h-4 rounded border-slate-300 text-[#233F8C] focus:ring-[#233F8C] cursor-pointer"
                           />
                         </td>
 
@@ -481,7 +481,7 @@ export default function AdminTestimonialsPage() {
                                   className="object-cover"
                                 />
                               ) : (
-                                <div className="w-full h-full flex items-center justify-center font-black text-blue-600 text-xs">
+                                <div className="w-full h-full flex items-center justify-center font-black text-[#233F8C] text-xs">
                                   {item.name.charAt(0)}
                                 </div>
                               )}
@@ -497,7 +497,7 @@ export default function AdminTestimonialsPage() {
 
                         <td className="py-4 px-6">
                           {item.service ? (
-                            <span className="inline-block px-2.5 py-1 rounded-lg bg-blue-50 text-blue-700 text-[11px] font-extrabold border border-blue-100">
+                            <span className="inline-block px-2.5 py-1 rounded-lg bg-[#233F8C]/10 text-[#233F8C] text-[11px] font-extrabold border border-[#233F8C]/20">
                               {item.service}
                             </span>
                           ) : (
@@ -593,7 +593,7 @@ export default function AdminTestimonialsPage() {
                           className="object-cover"
                         />
                       ) : (
-                        <div className="w-full h-full flex items-center justify-center font-black text-blue-600 text-sm">
+                        <div className="w-full h-full flex items-center justify-center font-black text-[#233F8C] text-sm">
                           {formData.name?.charAt(0) || "C"}
                         </div>
                       )}
@@ -606,7 +606,7 @@ export default function AdminTestimonialsPage() {
                         {formData.role || "Family Member"}
                       </p>
                       {formData.service && (
-                        <span className="inline-block mt-1 px-2 py-0.5 rounded-md bg-blue-100 text-blue-700 text-[10px] font-extrabold">
+                        <span className="inline-block mt-1 px-2 py-0.5 rounded-md bg-[#233F8C]/15 text-[#233F8C] text-[10px] font-extrabold">
                           {formData.service}
                         </span>
                       )}
@@ -645,7 +645,7 @@ export default function AdminTestimonialsPage() {
                     value={formData.name}
                     onChange={(e) => setFormData((prev) => ({ ...prev, name: e.target.value }))}
                     placeholder="e.g. Maria Gonzalez"
-                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 text-sm"
+                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] text-sm"
                   />
                 </div>
 
@@ -658,7 +658,7 @@ export default function AdminTestimonialsPage() {
                     value={formData.role}
                     onChange={(e) => setFormData((prev) => ({ ...prev, role: e.target.value }))}
                     placeholder="e.g. Parents of 5-year-old child"
-                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 text-sm"
+                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] text-sm"
                   />
                 </div>
               </div>
@@ -674,7 +674,7 @@ export default function AdminTestimonialsPage() {
                     value={formData.service}
                     onChange={(e) => setFormData((prev) => ({ ...prev, service: e.target.value }))}
                     placeholder="e.g. Speech & ABA Therapy"
-                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 text-sm"
+                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] text-sm"
                   />
                 </div>
 
@@ -730,7 +730,7 @@ export default function AdminTestimonialsPage() {
                         displayOrder: parseInt(e.target.value) || 0,
                       }))
                     }
-                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                   />
                 </div>
 
@@ -743,7 +743,7 @@ export default function AdminTestimonialsPage() {
                     onChange={(e) =>
                       setFormData((prev) => ({ ...prev, status: e.target.value as StatusType }))
                     }
-                    className="w-full p-3 bg-white border border-slate-300 rounded-2xl font-semibold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 cursor-pointer"
+                    className="w-full p-3 bg-white border border-slate-300 rounded-2xl font-semibold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] cursor-pointer"
                   >
                     <option value="ACTIVE">ACTIVE</option>
                     <option value="INACTIVE">INACTIVE</option>
@@ -763,7 +763,7 @@ export default function AdminTestimonialsPage() {
                   value={formData.text}
                   onChange={(e) => setFormData((prev) => ({ ...prev, text: e.target.value }))}
                   placeholder="Share the family's journey, milestones achieved at Radiant Autism Center, and personal experiences with our clinical team..."
-                  className="w-full p-4 bg-slate-50 border border-slate-200 rounded-2xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 leading-relaxed"
+                  className="w-full p-4 bg-slate-50 border border-slate-200 rounded-2xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] leading-relaxed"
                 />
               </div>
 
@@ -781,8 +781,9 @@ export default function AdminTestimonialsPage() {
                 <div className="flex items-center gap-3">
                   <button
                     type="button"
+                    disabled={isSaving}
                     onClick={() => setIsModalOpen(false)}
-                    className="px-5 py-2.5 rounded-2xl border border-slate-200 text-slate-600 text-xs font-bold hover:bg-slate-50 transition-colors"
+                    className="px-5 py-2.5 rounded-2xl border border-slate-200 text-slate-600 text-xs font-bold hover:bg-slate-50 transition-all active:scale-95 disabled:opacity-50 cursor-pointer"
                   >
                     Cancel
                   </button>
@@ -790,7 +791,7 @@ export default function AdminTestimonialsPage() {
                   <button
                     type="submit"
                     disabled={isSaving}
-                    className="inline-flex items-center gap-2 px-6 py-2.5 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-black uppercase tracking-wider shadow-lg shadow-blue-600/25 transition-all disabled:opacity-50 cursor-pointer"
+                    className="inline-flex items-center gap-2 px-6 py-2.5 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white text-xs font-black uppercase tracking-wider shadow-lg shadow-[#233F8C]/25 transition-all active:scale-95 disabled:opacity-70 disabled:cursor-wait cursor-pointer"
                   >
                     {isSaving ? (
                       <>
@@ -822,6 +823,7 @@ export default function AdminTestimonialsPage() {
             ? `Are you sure you want to delete the selected ${deleteTargetIds.length} items? Please confirm to proceed.`
             : "Are you sure you want to delete this? Please confirm to proceed."
         }
+        isDeleting={isDeleting}
         confirmText="Delete"
         cancelText="Cancel"
         variant="danger"

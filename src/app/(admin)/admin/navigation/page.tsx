@@ -234,7 +234,7 @@ export default function AdminNavigationPage() {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200/90 pb-5">
         <div>
           <div className="flex items-center gap-2">
-            <span className="p-2 rounded-xl bg-blue-50 text-blue-600 border border-blue-100">
+            <span className="p-2 rounded-xl bg-[#233F8C]/10 text-[#233F8C] border border-[#233F8C]/20">
               <Compass className="w-5 h-5" />
             </span>
             <h1 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
@@ -256,7 +256,7 @@ export default function AdminNavigationPage() {
 
       {isLoading ? (
         <div className="py-20 flex flex-col items-center justify-center space-y-3">
-          <Loader2 className="w-8 h-8 text-blue-600 animate-spin" />
+          <Loader2 className="w-8 h-8 text-[#233F8C] animate-spin" />
           <p className="text-slate-500 text-xs font-bold uppercase tracking-wider">
             Loading Navigation Settings...
           </p>
@@ -271,7 +271,7 @@ export default function AdminNavigationPage() {
                 <div className="border-b border-slate-100 pb-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                   <div>
                     <div className="flex items-center gap-2">
-                      <Compass className="w-5 h-5 text-blue-600" />
+                      <Compass className="w-5 h-5 text-[#233F8C]" />
                       <h2 className="font-extrabold text-sm text-slate-900">
                         Public Header Navigation Links (Navbar Menu)
                       </h2>
@@ -307,7 +307,7 @@ export default function AdminNavigationPage() {
                             value={item.label}
                             onChange={(e) => handleLabelChange(item.id, e.target.value)}
                             onBlur={() => saveChanges(navItems, pageSections, true)}
-                            className="p-1.5 px-3 bg-slate-50 border border-slate-200 rounded-xl text-xs font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 max-w-xs"
+                            className="p-1.5 px-3 bg-slate-50 border border-slate-200 rounded-xl text-xs font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] max-w-xs"
                           />
                           <span className="text-[10px] font-mono text-slate-400 font-bold">
                             {item.href}
@@ -348,7 +348,7 @@ export default function AdminNavigationPage() {
                 <div className="border-b border-slate-100 pb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                   <div>
                     <div className="flex items-center gap-2">
-                      <Sliders className="w-5 h-5 text-teal-600" />
+                      <Sliders className="w-5 h-5 text-[#233F8C]" />
                       <h2 className="font-extrabold text-sm text-slate-900">
                         Page Content & Sections Visibility Controls
                       </h2>
@@ -378,11 +378,11 @@ export default function AdminNavigationPage() {
                         onClick={() => setActiveTab(pKey)}
                         className={`px-4 py-2.5 rounded-2xl text-xs font-black transition-all flex items-center gap-2 shrink-0 cursor-pointer ${
                           isActive
-                            ? "bg-slate-900 text-white shadow-md shadow-slate-900/20 scale-[1.02]"
+                            ? "bg-[#233F8C] text-white shadow-md shadow-[#233F8C]/25 scale-[1.02]"
                             : "bg-slate-50 hover:bg-slate-100 text-slate-600 border border-slate-200/80"
                         }`}
                       >
-                        <Icon className={`w-3.5 h-3.5 ${isActive ? "text-sky-400" : "text-slate-400"}`} />
+                        <Icon className={`w-3.5 h-3.5 ${isActive ? "text-[#039AC0]" : "text-slate-400"}`} />
                         <span>{cfg.name}</span>
                         <span
                           className={`text-[10px] px-1.5 py-0.2 rounded-md font-bold ${
@@ -399,12 +399,12 @@ export default function AdminNavigationPage() {
                 </div>
 
                 {/* Tab Header Description */}
-                <div className="p-3.5 rounded-2xl bg-blue-50/60 border border-blue-200/70 flex items-center justify-between text-xs">
+                <div className="p-3.5 rounded-2xl bg-[#233F8C]/5 border border-[#233F8C]/20 flex items-center justify-between text-xs">
                   <div>
-                    <span className="font-black text-blue-950 block">{currentTabConfig.name}</span>
-                    <span className="text-[11px] text-blue-700 font-medium">{currentTabConfig.desc}</span>
+                    <span className="font-black text-[#233F8C] block">{currentTabConfig.name}</span>
+                    <span className="text-[11px] text-[#233F8C] font-medium">{currentTabConfig.desc}</span>
                   </div>
-                  <span className="text-[11px] font-bold bg-white text-blue-800 border border-blue-200 px-2.5 py-1 rounded-xl shrink-0 shadow-2xs">
+                  <span className="text-[11px] font-bold bg-white text-[#233F8C] border border-[#233F8C]/25 px-2.5 py-1 rounded-xl shrink-0 shadow-2xs">
                     {activeSectionsCount} of {currentTabConfig.sections.length} Active
                   </span>
                 </div>
@@ -458,8 +458,8 @@ export default function AdminNavigationPage() {
                   className={`inline-flex items-center gap-2 px-8 py-3.5 rounded-2xl text-xs font-extrabold uppercase tracking-wider shadow-lg transition-all cursor-pointer ${
                     saveSuccess
                       ? "bg-emerald-600 text-white shadow-emerald-600/30"
-                      : "bg-blue-600 hover:bg-blue-500 text-white shadow-blue-600/30 active:scale-95"
-                  } disabled:opacity-50`}
+                      : "bg-[#233F8C] hover:bg-[#1a3070] text-white shadow-[#233F8C]/30 active:scale-95"
+                  } disabled:opacity-70 disabled:cursor-wait`}
                 >
                   {isSaving ? (
                     <>
@@ -485,7 +485,7 @@ export default function AdminNavigationPage() {
             <div className="lg:col-span-5 bg-white p-6 rounded-3xl border border-slate-200/90 shadow-xs space-y-4 sticky top-6">
               <div className="flex items-center justify-between border-b border-slate-100 pb-3">
                 <div className="flex items-center gap-1.5 text-slate-700 font-extrabold text-xs">
-                  <Eye className="w-4 h-4 text-blue-600" />
+                  <Eye className="w-4 h-4 text-[#233F8C]" />
                   <span>Public Navigation Preview</span>
                 </div>
                 <span className="text-[10px] font-mono text-slate-400 uppercase">Live Preview</span>
@@ -495,13 +495,13 @@ export default function AdminNavigationPage() {
               <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-xs space-y-3">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2">
-                    <div className="w-7 h-7 rounded-xl bg-blue-600 flex items-center justify-center text-white">
+                    <div className="w-7 h-7 rounded-xl bg-[#233F8C] flex items-center justify-center text-white">
                       <HeartHandshake className="w-4 h-4" />
                     </div>
                     <span className="font-black text-slate-900 text-xs">RADIANT</span>
                   </div>
 
-                  <span className="px-2 py-0.5 rounded-lg bg-blue-600 text-white text-[9px] font-extrabold">
+                  <span className="px-2 py-0.5 rounded-lg bg-[#233F8C] text-white text-[9px] font-extrabold">
                     Book Call
                   </span>
                 </div>
@@ -525,7 +525,7 @@ export default function AdminNavigationPage() {
                   <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">
                     {currentTabConfig.name} Section Stack
                   </span>
-                  <span className="text-[10px] font-mono text-blue-600 font-bold bg-blue-50 px-2 py-0.5 rounded-md">
+                  <span className="text-[10px] font-mono text-[#233F8C] font-bold bg-[#233F8C]/10 px-2 py-0.5 rounded-md">
                     {currentTabConfig.badge}
                   </span>
                 </div>
@@ -538,13 +538,13 @@ export default function AdminNavigationPage() {
                         key={s.key}
                         className={`p-2.5 rounded-xl border flex items-center justify-between transition-all ${
                           isVisible
-                            ? "bg-blue-50/70 border-blue-200 text-blue-900"
+                            ? "bg-[#233F8C]/10 border-[#233F8C]/25 text-[#233F8C]"
                             : "bg-slate-50 border-slate-200 text-slate-400 line-through opacity-75"
                         }`}
                       >
                         <span>{idx + 1}. {s.label}</span>
                         <span className={`text-[10px] font-mono px-2 py-0.5 rounded-md ${
-                          isVisible ? "bg-blue-100 text-blue-800" : "bg-slate-200 text-slate-600"
+                          isVisible ? "bg-[#233F8C]/15 text-[#233F8C]" : "bg-slate-200 text-slate-600"
                         }`}>
                           {isVisible ? "Active" : "Hidden"}
                         </span>

@@ -414,7 +414,7 @@ export default function AdminAboutPillarsPage() {
           <button
             type="button"
             onClick={openAddModal}
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-600 hover:bg-blue-500 text-white text-xs font-extrabold rounded-2xl shadow-lg shadow-blue-600/30 transition-all uppercase tracking-wider cursor-pointer"
+            className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#233F8C] hover:bg-[#1a3070] text-white text-xs font-extrabold rounded-2xl shadow-lg shadow-[#233F8C]/30 transition-all uppercase tracking-wider cursor-pointer"
           >
             <Plus className="w-4 h-4 stroke-[3]" />
             <span>Add Pillar</span>
@@ -426,14 +426,14 @@ export default function AdminAboutPillarsPage() {
       <div className="bg-white rounded-3xl border border-slate-200/80 shadow-xs overflow-hidden">
         {isLoading ? (
           <div className="py-20 flex flex-col items-center justify-center space-y-3">
-            <Loader2 className="w-8 h-8 text-blue-600 animate-spin" />
+            <Loader2 className="w-8 h-8 text-[#233F8C] animate-spin" />
             <p className="text-slate-500 text-xs font-bold uppercase tracking-wider">
               Loading Clinical Pillars...
             </p>
           </div>
         ) : pillars.length === 0 ? (
           <div className="bg-white p-16 rounded-3xl text-center space-y-4">
-            <div className="w-14 h-14 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center mx-auto">
+            <div className="w-14 h-14 rounded-2xl bg-[#233F8C]/10 text-[#233F8C] flex items-center justify-center mx-auto">
               <Award className="w-7 h-7" />
             </div>
             <h3 className="text-slate-900 font-bold text-base">No Clinical Pillars Added</h3>
@@ -443,7 +443,7 @@ export default function AdminAboutPillarsPage() {
             <button
               type="button"
               onClick={openAddModal}
-              className="px-4 py-2 bg-blue-600 text-white rounded-xl text-xs font-bold"
+              className="px-4 py-2 bg-[#233F8C] text-white rounded-xl text-xs font-bold"
             >
               Add First Pillar
             </button>
@@ -461,7 +461,7 @@ export default function AdminAboutPillarsPage() {
                         pillars.every((p) => selectedIds.includes(p.id))
                       }
                       onChange={toggleSelectAll}
-                      className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
+                      className="w-4 h-4 rounded border-slate-300 text-[#233F8C] focus:ring-[#233F8C] cursor-pointer"
                     />
                   </th>
                   <th className="py-4 px-4 w-14 text-center bg-slate-50">#</th>
@@ -479,7 +479,7 @@ export default function AdminAboutPillarsPage() {
                     <tr
                       key={`${item.id}-${idx}`}
                       className={`hover:bg-slate-50/50 transition-colors ${
-                        isSelected ? "bg-blue-50/30" : ""
+                        isSelected ? "bg-[#233F8C]/5" : ""
                       }`}
                     >
                       <td className="py-4 pl-6 pr-2">
@@ -487,12 +487,12 @@ export default function AdminAboutPillarsPage() {
                           type="checkbox"
                           checked={isSelected}
                           onChange={() => toggleSelectOne(item.id)}
-                          className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
+                          className="w-4 h-4 rounded border-slate-300 text-[#233F8C] focus:ring-[#233F8C] cursor-pointer"
                         />
                       </td>
 
                       <td className="py-4 px-4 text-center font-black">
-                        <span className="w-9 h-9 rounded-xl bg-blue-50 text-blue-700 font-extrabold flex items-center justify-center border border-blue-200/60 mx-auto">
+                        <span className="w-9 h-9 rounded-xl bg-[#233F8C]/10 text-[#233F8C] font-extrabold flex items-center justify-center border border-[#233F8C]/20 mx-auto">
                           {item.id}
                         </span>
                       </td>
@@ -577,7 +577,7 @@ export default function AdminAboutPillarsPage() {
                     value={formData.id}
                     onChange={(e) => setFormData((prev) => ({ ...prev, id: e.target.value }))}
                     placeholder="e.g. 01, 02"
-                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-bold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-bold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                   />
                 </div>
 
@@ -591,7 +591,7 @@ export default function AdminAboutPillarsPage() {
                     value={formData.badge}
                     onChange={(e) => setFormData((prev) => ({ ...prev, badge: e.target.value }))}
                     placeholder="e.g. Empowerment, RBA Led"
-                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                   />
                 </div>
               </div>
@@ -606,7 +606,7 @@ export default function AdminAboutPillarsPage() {
                   value={formData.title}
                   onChange={(e) => setFormData((prev) => ({ ...prev, title: e.target.value }))}
                   placeholder="e.g. Person-Centered ABA"
-                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-bold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-bold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                 />
               </div>
 
@@ -620,7 +620,7 @@ export default function AdminAboutPillarsPage() {
                   value={formData.desc}
                   onChange={(e) => setFormData((prev) => ({ ...prev, desc: e.target.value }))}
                   placeholder="Explain how this clinical pillar benefits the children and families..."
-                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 leading-relaxed"
+                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] leading-relaxed"
                 />
               </div>
 
@@ -642,12 +642,12 @@ export default function AdminAboutPillarsPage() {
                       }
                     }}
                     placeholder="e.g. Dignity-first approach"
-                    className="flex-1 p-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold focus:outline-none focus:border-blue-500"
+                    className="flex-1 p-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold focus:outline-none focus:border-[#233F8C]"
                   />
                   <button
                     type="button"
                     onClick={handleAddSubPoint}
-                    className="px-4 py-2.5 bg-blue-600 hover:bg-blue-500 text-white rounded-xl text-xs font-bold transition-all"
+                    className="px-4 py-2.5 bg-[#233F8C] hover:bg-[#1a3070] text-white rounded-xl text-xs font-bold transition-all"
                   >
                     Add
                   </button>
@@ -659,7 +659,7 @@ export default function AdminAboutPillarsPage() {
                       key={pIdx}
                       className={`p-2.5 rounded-xl border transition-all ${
                         editingPointIndex === pIdx
-                          ? "bg-blue-50/80 border-blue-300 ring-2 ring-blue-500/20"
+                          ? "bg-[#233F8C]/10 border-[#233F8C]/40 ring-2 ring-[#233F8C]/20"
                           : "bg-slate-50 border border-slate-200 hover:border-slate-300"
                       }`}
                     >
@@ -678,13 +678,13 @@ export default function AdminAboutPillarsPage() {
                               }
                             }}
                             autoFocus
-                            className="flex-1 px-3 py-1.5 bg-white border border-blue-400 rounded-lg text-xs font-semibold text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+                            className="flex-1 px-3 py-1.5 bg-white border border-[#233F8C]/50 rounded-lg text-xs font-semibold text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20"
                           />
                           <button
                             type="button"
                             onClick={() => handleSaveEditSubPoint(pIdx)}
                             title="Save changes"
-                            className="p-1.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-white font-bold transition-colors cursor-pointer"
+                            className="p-1.5 rounded-lg bg-[#233F8C] hover:bg-[#1a3070] text-white font-bold transition-colors cursor-pointer"
                           >
                             <Check className="w-3.5 h-3.5 stroke-[3]" />
                           </button>
@@ -700,7 +700,7 @@ export default function AdminAboutPillarsPage() {
                       ) : (
                         <div className="flex items-center justify-between gap-3">
                           <div className="flex items-center gap-2 text-xs font-semibold text-slate-700 flex-1">
-                            <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0" />
+                            <CheckCircle2 className="w-4 h-4 text-[#233F8C] shrink-0" />
                             <span>{pt}</span>
                           </div>
                           <div className="flex items-center gap-1 shrink-0">
@@ -708,7 +708,7 @@ export default function AdminAboutPillarsPage() {
                               type="button"
                               onClick={() => handleStartEditSubPoint(pIdx, pt)}
                               title="Edit Point"
-                              className="text-slate-400 hover:text-blue-600 hover:bg-blue-50 p-1.5 rounded-lg transition-colors cursor-pointer"
+                              className="text-slate-400 hover:text-[#233F8C] hover:bg-[#233F8C]/10 p-1.5 rounded-lg transition-colors cursor-pointer"
                             >
                               <Edit3 className="w-3.5 h-3.5" />
                             </button>
@@ -738,7 +738,7 @@ export default function AdminAboutPillarsPage() {
                   onChange={(e) =>
                     setFormData((prev) => ({ ...prev, status: e.target.value as StatusType }))
                   }
-                  className="w-full p-2.5 bg-white border border-slate-300 rounded-xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 cursor-pointer"
+                  className="w-full p-2.5 bg-white border border-slate-300 rounded-xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] cursor-pointer"
                 >
                   <option value="ACTIVE">Active</option>
                   <option value="INACTIVE">Inactive</option>
@@ -769,7 +769,7 @@ export default function AdminAboutPillarsPage() {
                   <button
                     type="submit"
                     disabled={isSaving}
-                    className="inline-flex items-center gap-2 px-6 py-2.5 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-black uppercase tracking-wider shadow-lg shadow-blue-600/25 transition-all disabled:opacity-50 cursor-pointer"
+                    className="inline-flex items-center gap-2 px-6 py-2.5 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white text-xs font-black uppercase tracking-wider shadow-lg shadow-[#233F8C]/25 transition-all active:scale-95 disabled:opacity-70 disabled:cursor-wait cursor-pointer"
                   >
                     {isSaving ? (
                       <>
@@ -801,6 +801,7 @@ export default function AdminAboutPillarsPage() {
             ? `Are you sure you want to delete the selected ${deleteTargetIds.length} items? Please confirm to proceed.`
             : "Are you sure you want to delete this? Please confirm to proceed."
         }
+        isDeleting={isDeleting}
         confirmText="Delete"
         cancelText="Cancel"
         variant="danger"

@@ -62,7 +62,7 @@ export default function AdminDashboardPage() {
   const getStatusBadge = (status: string) => {
     switch (status) {
       case "NEW":
-        return "bg-blue-100 text-blue-800 border-blue-200";
+        return "bg-[#233F8C]/10 text-[#233F8C] border-[#233F8C]/25";
       case "CONTACTED":
         return "bg-amber-100 text-amber-800 border-amber-200";
       case "CONFIRMED":
@@ -77,7 +77,7 @@ export default function AdminDashboardPage() {
   if (isLoading) {
     return (
       <div className="py-20 flex flex-col items-center justify-center space-y-3">
-        <Loader2 className="w-8 h-8 text-blue-600 animate-spin" />
+        <Loader2 className="w-8 h-8 text-[#233F8C] animate-spin" />
         <p className="text-slate-500 text-xs font-bold uppercase tracking-wider">Loading Dashboard...</p>
       </div>
     );
@@ -86,16 +86,16 @@ export default function AdminDashboardPage() {
   return (
     <div className="space-y-8 max-w-7xl mx-auto">
       {/* Top Banner / Welcome */}
-      <div className="bg-gradient-to-r from-slate-900 via-blue-950 to-indigo-950 text-white rounded-3xl p-6 sm:p-8 shadow-xl border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+      <div className="bg-gradient-to-r from-[#233F8C] via-[#1f3880] to-[#172b66] text-white rounded-3xl p-6 sm:p-8 shadow-xl border border-[#1a3070] flex flex-col sm:flex-row sm:items-center justify-between gap-6">
         <div className="space-y-1.5">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/20 text-blue-300 text-[11px] font-extrabold uppercase tracking-wider border border-blue-400/20">
-            <TrendingUp className="w-3.5 h-3.5" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-white text-[11px] font-extrabold uppercase tracking-wider border border-white/25">
+            <TrendingUp className="w-3.5 h-3.5 text-[#039AC0]" />
             <span>Clinical Operations Live</span>
           </div>
           <h2 className="text-2xl sm:text-3xl font-black tracking-tight">
             Welcome to Radiant Care Control
           </h2>
-          <p className="text-slate-300 text-xs sm:text-sm font-medium max-w-xl">
+          <p className="text-slate-200 text-xs sm:text-sm font-medium max-w-xl">
             Monitor client consultations, appointments, and manage clinical programs, team, and content in real time.
           </p>
         </div>
@@ -103,7 +103,7 @@ export default function AdminDashboardPage() {
         <div className="flex items-center gap-3">
           <Link
             href="/admin/inquiries"
-            className="px-5 py-3 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white font-extrabold text-xs uppercase tracking-wider shadow-lg shadow-blue-600/30 transition-all flex items-center gap-2"
+            className="px-5 py-3 rounded-2xl bg-white hover:bg-slate-100 text-[#233F8C] font-extrabold text-xs uppercase tracking-wider shadow-lg transition-all flex items-center gap-2"
           >
             <Calendar className="w-4 h-4" />
             <span>Inquiries Desk</span>
@@ -119,7 +119,7 @@ export default function AdminDashboardPage() {
             <span className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
               Total Inquiries
             </span>
-            <div className="w-10 h-10 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center font-bold">
+            <div className="w-10 h-10 rounded-2xl bg-[#233F8C]/10 text-[#233F8C] flex items-center justify-center font-bold">
               <Calendar className="w-5 h-5" />
             </div>
           </div>
@@ -151,7 +151,7 @@ export default function AdminDashboardPage() {
             <span className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
               Active Programs
             </span>
-            <div className="w-10 h-10 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center font-bold">
+            <div className="w-10 h-10 rounded-2xl bg-[#039AC0]/10 text-[#039AC0] flex items-center justify-center font-bold">
               <Brain className="w-5 h-5" />
             </div>
           </div>
@@ -186,7 +186,7 @@ export default function AdminDashboardPage() {
               <h3 className="text-lg font-black text-slate-900 tracking-tight">
                 Recent Consultation Requests
               </h3>
-              <span className="px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700 font-extrabold text-[10px] border border-blue-200 tracking-wide uppercase">
+              <span className="px-2.5 py-0.5 rounded-full bg-[#233F8C]/10 text-[#233F8C] font-extrabold text-[10px] border border-[#233F8C]/25 tracking-wide uppercase">
                 Latest 5
               </span>
             </div>
@@ -196,7 +196,7 @@ export default function AdminDashboardPage() {
           </div>
           <Link
             href="/admin/inquiries"
-            className="text-xs font-extrabold text-blue-600 hover:text-blue-700 flex items-center gap-1.5 transition-colors uppercase tracking-wider"
+            className="text-xs font-extrabold text-[#233F8C] hover:text-[#1a3070] flex items-center gap-1.5 transition-colors uppercase tracking-wider"
           >
             <span>View All Inquiries ({stats.totalAppointments})</span>
             <ArrowRight className="w-4 h-4" />
@@ -230,7 +230,7 @@ export default function AdminDashboardPage() {
               <tbody className="divide-y divide-slate-100 text-slate-700 font-medium">
                 {recentAppointments.map((appt) => (
                   <tr key={appt.id} className="hover:bg-slate-50/60 transition-colors">
-                    <td className="py-4 px-6 font-mono font-bold text-blue-700">
+                    <td className="py-4 px-6 font-mono font-bold text-[#233F8C]">
                       #{appt.ticketId}
                     </td>
                     <td className="py-4 px-6 font-bold text-slate-900">
@@ -276,7 +276,7 @@ export default function AdminDashboardPage() {
             </span>
             <Link
               href="/admin/inquiries"
-              className="text-xs font-bold text-blue-600 hover:text-blue-800 flex items-center gap-1 transition-colors"
+              className="text-xs font-bold text-[#233F8C] hover:text-[#1a3070] flex items-center gap-1 transition-colors"
             >
               <span>Manage all inquiries in Inquiries Desk</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -289,13 +289,13 @@ export default function AdminDashboardPage() {
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
         <Link
           href="/admin/services"
-          className="p-5 rounded-3xl bg-white border border-slate-200 hover:border-blue-500 hover:shadow-md transition-all group flex items-start gap-4"
+          className="p-5 rounded-3xl bg-white border border-slate-200 hover:border-[#233F8C] hover:shadow-md transition-all group flex items-start gap-4"
         >
-          <div className="w-12 h-12 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+          <div className="w-12 h-12 rounded-2xl bg-[#233F8C]/10 text-[#233F8C] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
             <Brain className="w-6 h-6" />
           </div>
           <div className="space-y-1">
-            <h4 className="font-extrabold text-sm text-slate-900 group-hover:text-blue-600 transition-colors">
+            <h4 className="font-extrabold text-sm text-slate-900 group-hover:text-[#233F8C] transition-colors">
               Manage Services
             </h4>
             <p className="text-xs text-slate-500 font-medium">
@@ -306,7 +306,7 @@ export default function AdminDashboardPage() {
 
         <Link
           href="/admin/hero"
-          className="p-5 rounded-3xl bg-white border border-slate-200 hover:border-blue-500 hover:shadow-md transition-all group flex items-start gap-4"
+          className="p-5 rounded-3xl bg-white border border-slate-200 hover:border-[#233F8C] hover:shadow-md transition-all group flex items-start gap-4"
         >
           <div className="w-12 h-12 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
             <Star className="w-6 h-6" />
@@ -323,7 +323,7 @@ export default function AdminDashboardPage() {
 
         <Link
           href="/admin/navigation"
-          className="p-5 rounded-3xl bg-white border border-slate-200 hover:border-blue-500 hover:shadow-md transition-all group flex items-start gap-4"
+          className="p-5 rounded-3xl bg-white border border-slate-200 hover:border-[#233F8C] hover:shadow-md transition-all group flex items-start gap-4"
         >
           <div className="w-12 h-12 rounded-2xl bg-purple-50 text-purple-600 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
             <Users className="w-6 h-6" />

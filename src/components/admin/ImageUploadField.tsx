@@ -157,7 +157,7 @@ export default function ImageUploadField({
               value={safeValue}
               onChange={(e) => onChange(e.target.value)}
               placeholder={placeholder}
-              className="w-full p-3 bg-slate-50 hover:bg-white focus:bg-white border border-slate-200 rounded-2xl font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all text-xs"
+              className="w-full p-3 bg-slate-50 hover:bg-white focus:bg-white border border-slate-200 rounded-2xl font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] transition-all text-xs"
             />
             {safeValue && (
               <button
@@ -181,8 +181,8 @@ export default function ImageUploadField({
             onClick={() => fileInputRef.current?.click()}
             className={`border-2 border-dashed rounded-2xl p-4 transition-all flex flex-col items-center justify-center text-center cursor-pointer ${
               isDragging
-                ? "border-blue-500 bg-blue-50/50"
-                : "border-slate-200 bg-slate-50/80 hover:bg-white hover:border-blue-300"
+                ? "border-[#233F8C] bg-[#233F8C]/5"
+                : "border-slate-200 bg-slate-50/80 hover:bg-white hover:border-[#233F8C]/40"
             }`}
           >
             <input
@@ -196,18 +196,18 @@ export default function ImageUploadField({
 
             {isUploading ? (
               <div className="flex flex-col items-center gap-1.5 py-2">
-                <Loader2 className="w-6 h-6 text-blue-600 animate-spin" />
+                <Loader2 className="w-6 h-6 text-[#233F8C] animate-spin" />
                 <span className="text-xs font-bold text-slate-700">
                   Uploading image from computer...
                 </span>
               </div>
             ) : (
               <div className="flex items-center gap-3 py-1">
-                <div className="w-10 h-10 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                <div className="w-10 h-10 rounded-2xl bg-[#233F8C]/10 text-[#233F8C] flex items-center justify-center shrink-0">
                   <UploadCloud className="w-5 h-5" />
                 </div>
                 <div className="text-left">
-                  <p className="text-xs font-black text-blue-600 hover:text-blue-700">
+                  <p className="text-xs font-black text-[#233F8C] hover:text-[#1a3070]">
                     Click to choose image file from computer
                   </p>
                   <p className="text-[10px] text-slate-400 font-medium">
@@ -234,7 +234,7 @@ export default function ImageUploadField({
             {/* Clickable thumbnail to open preview popup */}
             <div
               onClick={() => setShowPreviewModal(true)}
-              className="w-10 h-10 rounded-xl overflow-hidden bg-slate-100 border border-slate-200 relative shrink-0 cursor-pointer hover:ring-2 hover:ring-blue-500 transition-all group"
+              className="w-10 h-10 rounded-xl overflow-hidden bg-slate-100 border border-slate-200 relative shrink-0 cursor-pointer hover:ring-2 hover:ring-[#233F8C] transition-all group"
               title="Click to view large preview"
             >
               <img
@@ -249,7 +249,7 @@ export default function ImageUploadField({
             <div className="min-w-0 cursor-pointer" onClick={() => setShowPreviewModal(true)}>
               <div className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                <span className="text-[11px] font-extrabold text-slate-800 hover:text-blue-600 transition-colors">
+                <span className="text-[11px] font-extrabold text-slate-800 hover:text-[#233F8C] transition-colors">
                   Image Ready (Click to preview)
                 </span>
               </div>

@@ -372,7 +372,7 @@ export default function AdminAboutOverviewPage() {
           <button
             type="button"
             onClick={openEditModal}
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-extrabold uppercase tracking-wider shadow-lg shadow-blue-600/25 transition-all cursor-pointer"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white text-xs font-extrabold uppercase tracking-wider shadow-lg shadow-[#233F8C]/25 transition-all cursor-pointer"
           >
             <Plus className="w-4 h-4 stroke-[3]" />
             <span>Edit About Entry</span>
@@ -384,7 +384,7 @@ export default function AdminAboutOverviewPage() {
       <div className="bg-white rounded-3xl border border-slate-200/80 shadow-xs overflow-hidden">
         {isLoading ? (
           <div className="py-20 flex flex-col items-center justify-center space-y-3">
-            <Loader2 className="w-8 h-8 text-blue-600 animate-spin" />
+            <Loader2 className="w-8 h-8 text-[#233F8C] animate-spin" />
             <p className="text-slate-500 text-xs font-bold uppercase tracking-wider">
               Loading Overview Content...
             </p>
@@ -399,7 +399,7 @@ export default function AdminAboutOverviewPage() {
                       type="checkbox"
                       checked={selectedIds.length > 0}
                       onChange={toggleSelectAll}
-                      className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
+                      className="w-4 h-4 rounded border-slate-300 text-[#233F8C] focus:ring-[#233F8C] cursor-pointer"
                     />
                   </th>
                   <th className="py-4 px-4 w-12 text-center">#</th>
@@ -418,14 +418,14 @@ export default function AdminAboutOverviewPage() {
                       type="checkbox"
                       checked={selectedIds.includes(about.id || "about-1")}
                       onChange={() => toggleSelectOne(about.id || "about-1")}
-                      className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
+                      className="w-4 h-4 rounded border-slate-300 text-[#233F8C] focus:ring-[#233F8C] cursor-pointer"
                     />
                   </td>
 
                   <td className="py-4 px-4 font-bold text-slate-400 text-center">1</td>
 
                   <td className="py-4 px-6 font-bold text-slate-900 max-w-xs">
-                    <span className="inline-block px-2.5 py-1 rounded-lg bg-blue-50 text-blue-700 text-[11px] font-extrabold border border-blue-100">
+                    <span className="inline-block px-2.5 py-1 rounded-lg bg-[#233F8C]/10 text-[#233F8C] text-[11px] font-extrabold border border-[#233F8C]/20">
                       {about.badgeText || "About Center"}
                     </span>
                   </td>
@@ -520,7 +520,7 @@ export default function AdminAboutOverviewPage() {
                   value={formData.badgeText}
                   onChange={(e) => setFormData((prev) => ({ ...prev, badgeText: e.target.value }))}
                   placeholder="e.g. ABOUT RADIANT AUTISM CENTER"
-                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all text-sm"
+                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] transition-all text-sm"
                 />
               </div>
 
@@ -534,7 +534,7 @@ export default function AdminAboutOverviewPage() {
                   value={formData.title}
                   onChange={(e) => setFormData((prev) => ({ ...prev, title: e.target.value }))}
                   placeholder="e.g. Compassionate, Modern & Person-Centered Care For Every Child"
-                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-black text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all text-sm"
+                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-black text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] transition-all text-sm"
                 />
               </div>
 
@@ -549,7 +549,7 @@ export default function AdminAboutOverviewPage() {
                   value={formData.description}
                   onChange={(e) => setFormData((prev) => ({ ...prev, description: e.target.value }))}
                   placeholder="Type your introductory mission statements. Press Enter twice for separate paragraphs..."
-                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all text-sm leading-relaxed"
+                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] transition-all text-sm leading-relaxed"
                 />
               </div>
 
@@ -572,7 +572,7 @@ export default function AdminAboutOverviewPage() {
                   value={formData.imageBadge}
                   onChange={(e) => setFormData((prev) => ({ ...prev, imageBadge: e.target.value }))}
                   placeholder="e.g. OAP Covered Services"
-                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all text-sm"
+                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] transition-all text-sm"
                 />
                 <span className="text-[11px] text-slate-400 font-medium">
                   Ye badge showcase photo ke top-left floating tag me dikhta hai (Home & About dono page pe).
@@ -619,7 +619,7 @@ export default function AdminAboutOverviewPage() {
                       key={idx}
                       className={`p-2.5 rounded-xl border transition-all ${
                         editingHighlightIndex === idx
-                          ? "bg-blue-50/80 border-blue-300 ring-2 ring-blue-500/20"
+                          ? "bg-[#233F8C]/10 border-[#233F8C]/40 ring-2 ring-[#233F8C]/20"
                           : "bg-slate-50 border border-slate-200/80 hover:border-slate-300"
                       }`}
                     >
@@ -638,13 +638,13 @@ export default function AdminAboutOverviewPage() {
                               }
                             }}
                             autoFocus
-                            className="flex-1 px-3 py-1.5 bg-white border border-blue-400 rounded-lg text-xs font-semibold text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+                            className="flex-1 px-3 py-1.5 bg-white border border-[#233F8C]/50 rounded-lg text-xs font-semibold text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20"
                           />
                           <button
                             type="button"
                             onClick={() => handleSaveEditHighlight(idx)}
                             title="Save changes"
-                            className="p-1.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-white font-bold transition-colors cursor-pointer"
+                            className="p-1.5 rounded-lg bg-[#233F8C] hover:bg-[#1a3070] text-white font-bold transition-colors cursor-pointer"
                           >
                             <Check className="w-3.5 h-3.5 stroke-[3]" />
                           </button>
@@ -660,7 +660,7 @@ export default function AdminAboutOverviewPage() {
                       ) : (
                         <div className="flex items-center justify-between gap-3">
                           <div className="flex items-center gap-2 text-xs font-semibold text-slate-800 flex-1">
-                            <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0" />
+                            <CheckCircle2 className="w-4 h-4 text-[#233F8C] shrink-0" />
                             <span>{item}</span>
                           </div>
                           <div className="flex items-center gap-1 shrink-0">
@@ -668,7 +668,7 @@ export default function AdminAboutOverviewPage() {
                               type="button"
                               onClick={() => handleStartEditHighlight(idx, item)}
                               title="Edit Highlight"
-                              className="text-slate-400 hover:text-blue-600 hover:bg-blue-50 p-1.5 rounded-lg transition-colors cursor-pointer"
+                              className="text-slate-400 hover:text-[#233F8C] hover:bg-[#233F8C]/10 p-1.5 rounded-lg transition-colors cursor-pointer"
                             >
                               <Edit3 className="w-3.5 h-3.5" />
                             </button>
@@ -698,7 +698,7 @@ export default function AdminAboutOverviewPage() {
                   onChange={(e) =>
                     setFormData((prev) => ({ ...prev, status: e.target.value as StatusType }))
                   }
-                  className="w-full p-2.5 bg-white border border-slate-300 rounded-xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 cursor-pointer"
+                  className="w-full p-2.5 bg-white border border-slate-300 rounded-xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] cursor-pointer"
                 >
                   <option value="ACTIVE">Active</option>
                   <option value="INACTIVE">Inactive</option>
@@ -729,10 +729,10 @@ export default function AdminAboutOverviewPage() {
                   <button
                     type="submit"
                     disabled={isSaving}
-                    className={`inline-flex items-center gap-2 px-6 py-2.5 rounded-2xl text-xs font-extrabold uppercase tracking-wider transition-all disabled:opacity-50 cursor-pointer ${
+                    className={`inline-flex items-center gap-2 px-6 py-2.5 rounded-2xl text-xs font-extrabold uppercase tracking-wider transition-all active:scale-95 disabled:opacity-70 disabled:cursor-wait cursor-pointer ${
                       saveSuccess
                         ? "bg-emerald-600 text-white"
-                        : "bg-blue-600 hover:bg-blue-500 text-white shadow-lg shadow-blue-600/30"
+                        : "bg-[#233F8C] hover:bg-[#1a3070] text-white shadow-lg shadow-[#233F8C]/30"
                     }`}
                   >
                     {isSaving ? (

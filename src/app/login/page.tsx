@@ -86,7 +86,7 @@ function LoginPageContent() {
     return (
       <div className="min-h-screen bg-slate-950 flex items-center justify-center">
         <div className="text-center space-y-3">
-          <Loader2 className="w-8 h-8 text-blue-500 animate-spin mx-auto" />
+          <Loader2 className="w-8 h-8 text-[#039AC0] animate-spin mx-auto" />
           <p className="text-slate-400 text-xs font-semibold">Verifying session...</p>
         </div>
       </div>
@@ -97,20 +97,20 @@ function LoginPageContent() {
     <div className="min-h-screen bg-slate-950 flex flex-col justify-center py-12 sm:px-6 lg:px-8 relative overflow-hidden select-none">
       {/* Background Ambient Glows & Dot Grid */}
       <div className="absolute inset-0 pointer-events-none z-0">
-        <div className="absolute -top-32 -left-32 w-[550px] h-[550px] bg-sky-500/10 rounded-full blur-3xl" />
-        <div className="absolute -bottom-32 -right-32 w-[550px] h-[550px] bg-blue-600/10 rounded-full blur-3xl" />
+        <div className="absolute -top-32 -left-32 w-[550px] h-[550px] bg-[#039AC0]/15 rounded-full blur-3xl" />
+        <div className="absolute -bottom-32 -right-32 w-[550px] h-[550px] bg-[#233F8C]/25 rounded-full blur-3xl" />
         <div className="absolute inset-0 bg-[radial-gradient(#334155_1px,transparent_1px)] [background-size:28px_28px] opacity-20" />
       </div>
 
       <div className="sm:mx-auto sm:w-full sm:max-w-md relative z-10 text-center space-y-4">
         {/* Brand Logo */}
-        <div className="inline-flex items-center justify-center w-16 h-16 rounded-3xl bg-gradient-to-tr from-sky-500 via-blue-600 to-indigo-600 text-white shadow-xl shadow-blue-600/30 ring-4 ring-white/10 mx-auto">
+        <div className="inline-flex items-center justify-center w-16 h-16 rounded-3xl bg-gradient-to-tr from-[#039AC0] to-[#233F8C] text-white shadow-xl shadow-[#233F8C]/35 ring-4 ring-white/10 mx-auto">
           <HeartHandshake className="w-8 h-8" />
         </div>
 
         <div>
           <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
-            RADIANT <span className="text-sky-400 font-light">AUTISM CENTER</span>
+            RADIANT <span className="text-[#039AC0] font-light">AUTISM CENTER</span>
           </h2>
           <p className="text-xs uppercase tracking-widest text-slate-400 font-black mt-1">
             Clinical Portal & Management System
@@ -151,7 +151,7 @@ function LoginPageContent() {
                   placeholder="admin@radiantautism.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="w-full pl-10 pr-4 py-3 rounded-2xl bg-slate-800/80 border border-slate-700 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/15 text-white text-sm font-semibold outline-none transition-all placeholder:text-slate-500"
+                  className="w-full pl-10 pr-4 py-3 rounded-2xl bg-slate-800/80 border border-slate-700 focus:border-[#039AC0] focus:ring-4 focus:ring-[#039AC0]/20 text-white text-sm font-semibold outline-none transition-all placeholder:text-slate-500"
                 />
               </div>
             </div>
@@ -172,7 +172,7 @@ function LoginPageContent() {
                   placeholder="••••••••••••"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  className="w-full pl-10 pr-11 py-3 rounded-2xl bg-slate-800/80 border border-slate-700 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/15 text-white text-sm font-semibold outline-none transition-all placeholder:text-slate-500"
+                  className="w-full pl-10 pr-11 py-3 rounded-2xl bg-slate-800/80 border border-slate-700 focus:border-[#039AC0] focus:ring-4 focus:ring-[#039AC0]/20 text-white text-sm font-semibold outline-none transition-all placeholder:text-slate-500"
                 />
                 <button
                   type="button"
@@ -192,7 +192,7 @@ function LoginPageContent() {
                   id="rememberMe"
                   checked={rememberMe}
                   onChange={(e) => setRememberMe(e.target.checked)}
-                  className="w-4 h-4 rounded-md border-slate-700 bg-slate-800 text-blue-600 focus:ring-blue-500 focus:ring-offset-slate-900 cursor-pointer accent-blue-600"
+                  className="w-4 h-4 rounded-md border-slate-700 bg-slate-800 text-[#233F8C] focus:ring-[#039AC0] focus:ring-offset-slate-900 cursor-pointer accent-[#233F8C]"
                 />
                 <span className="text-xs font-semibold text-slate-300 hover:text-white transition-colors">
                   Remember me
@@ -205,7 +205,7 @@ function LoginPageContent() {
               <button
                 type="submit"
                 disabled={isLoading}
-                className="w-full py-3.5 px-4 rounded-2xl bg-blue-600 hover:bg-blue-500 disabled:bg-blue-600/50 text-white font-extrabold text-xs uppercase tracking-wider shadow-lg shadow-blue-600/25 transition-all flex items-center justify-center gap-2 cursor-pointer"
+                className="w-full py-3.5 px-4 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] disabled:bg-[#233F8C]/60 disabled:cursor-wait text-white font-extrabold text-xs uppercase tracking-wider shadow-lg shadow-[#233F8C]/30 transition-all active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
               >
                 {isLoading ? (
                   <>
@@ -237,7 +237,7 @@ export default function LoginPage() {
       fallback={
         <div className="min-h-screen bg-slate-950 flex items-center justify-center">
           <div className="text-center space-y-3">
-            <Loader2 className="w-8 h-8 text-blue-500 animate-spin mx-auto" />
+            <Loader2 className="w-8 h-8 text-[#039AC0] animate-spin mx-auto" />
             <p className="text-slate-400 text-xs font-semibold">Loading login portal...</p>
           </div>
         </div>

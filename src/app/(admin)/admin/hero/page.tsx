@@ -13,6 +13,7 @@ import {
   Loader2,
   CheckCircle,
   ExternalLink,
+  Save,
 } from "lucide-react";
 import AdminPagination from "@/components/common/AdminPagination";
 import ConfirmModal from "@/components/common/ConfirmModal";
@@ -49,6 +50,8 @@ export default function HeroAdminPage() {
   const [activeTab, setActiveTab] = useState<string>("home");
   const [heroes, setHeroes] = useState<HeroSlide[]>([]);
   const [isLoading, setIsLoading] = useState(true);
+  const [isSaving, setIsSaving] = useState(false);
+  const [isDeleting, setIsDeleting] = useState(false);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [selectedHero, setSelectedHero] = useState<HeroSlide | null>(null);
 
@@ -171,8 +174,9 @@ export default function HeroAdminPage() {
   };
 
   const executeDelete = async () => {
-    if (!deleteTarget) return;
+    if (!deleteTarget || isDeleting) return;
 
+    setIsDeleting(true);
     try {
       if (Array.isArray(deleteTarget)) {
         const res = await fetch("/api/admin/hero/bulk-delete", {
@@ -196,6 +200,8 @@ export default function HeroAdminPage() {
     } catch (err) {
       console.error("Error deleting hero:", err);
     } finally {
+      setIsDeleting(false);
+      setIsConfirmOpen(false);
       setDeleteTarget(null);
     }
   };
@@ -203,6 +209,9 @@ export default function HeroAdminPage() {
   // Save handler
   const handleSave = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (isSaving) return;
+
+    setIsSaving(true);
     try {
       const payload = {
         ...formData,
@@ -229,7 +238,7 @@ export default function HeroAdminPage() {
         if (formData.pageKey !== activeTab) {
           setActiveTab(formData.pageKey);
         } else {
-          fetchHeroes(activeTab);
+          await fetchHeroes(activeTab);
         }
       } else {
         const errData = await res.json();
@@ -238,6 +247,8 @@ export default function HeroAdminPage() {
     } catch (err) {
       console.error("Error saving hero slide:", err);
       alert("Failed to save hero slide");
+    } finally {
+      setIsSaving(false);
     }
   };
 
@@ -283,7 +294,7 @@ export default function HeroAdminPage() {
         <div>
           <div className="flex items-center gap-2">
             <h1 className="text-2xl font-black text-slate-900 tracking-tight">Hero Section</h1>
-            <span className="px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-800 text-[11px] font-black uppercase">
+            <span className="px-2.5 py-0.5 rounded-full bg-[#233F8C]/15 text-[#233F8C] text-[11px] font-black uppercase">
               {activePageConfig.label}
             </span>
           </div>
@@ -297,7 +308,7 @@ export default function HeroAdminPage() {
             href={activePageConfig.path}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-1.5 px-4 py-2.5 bg-white border border-slate-200 hover:border-blue-400 text-slate-700 hover:text-blue-600 rounded-xl font-bold text-xs shadow-xs transition-colors"
+            className="flex items-center gap-1.5 px-4 py-2.5 bg-white border border-slate-200 hover:border-[#233F8C]/60 text-slate-700 hover:text-[#233F8C] rounded-xl font-bold text-xs shadow-xs transition-colors"
           >
             <span>Live {activePageConfig.label}</span>
             <ExternalLink className="w-3.5 h-3.5" />
@@ -316,7 +327,7 @@ export default function HeroAdminPage() {
           {/* Radiant Blue Style + ADD HERO SLIDE Button */}
           <button
             onClick={openAddModal}
-            className="flex items-center gap-2 px-5 py-2.5 bg-blue-600 hover:bg-blue-500 text-white rounded-full font-black text-xs uppercase tracking-wider shadow-md shadow-blue-600/25 transition-all cursor-pointer"
+            className="flex items-center gap-2 px-5 py-2.5 bg-[#233F8C] hover:bg-[#1a3070] text-white rounded-full font-black text-xs uppercase tracking-wider shadow-md shadow-[#233F8C]/25 transition-all cursor-pointer"
           >
             <Plus className="w-4 h-4" />
             <span>ADD {activePageConfig.label.toUpperCase()} HERO</span>
@@ -335,7 +346,7 @@ export default function HeroAdminPage() {
               onClick={() => setActiveTab(pg.key)}
               className={`px-4 py-2 rounded-xl text-xs font-extrabold transition-all flex items-center gap-2 ${
                 isActive
-                  ? "bg-blue-600 text-white shadow-md shadow-blue-600/30"
+                  ? "bg-[#233F8C] text-white shadow-md shadow-[#233F8C]/30"
                   : "bg-white text-slate-600 hover:bg-slate-50 border border-slate-200/80"
               }`}
             >
@@ -357,7 +368,7 @@ export default function HeroAdminPage() {
                 <th className="py-4 pl-6 pr-2 w-10 bg-slate-50">
                   <input
                     type="checkbox"
-                    className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
+                    className="w-4 h-4 rounded border-slate-300 text-[#233F8C] focus:ring-[#233F8C] cursor-pointer"
                     checked={heroes.length > 0 && selectedIds.length === heroes.length}
                     onChange={toggleSelectAll}
                   />
@@ -375,7 +386,7 @@ export default function HeroAdminPage() {
               {isLoading ? (
                 <tr>
                   <td colSpan={8} className="py-16 text-center text-slate-400 font-medium">
-                    <Loader2 className="w-6 h-6 text-blue-600 animate-spin mx-auto mb-2" />
+                    <Loader2 className="w-6 h-6 text-[#233F8C] animate-spin mx-auto mb-2" />
                     <span>Loading Hero Slides...</span>
                   </td>
                 </tr>
@@ -393,14 +404,14 @@ export default function HeroAdminPage() {
                   return (
                     <tr
                       key={hero.id}
-                      className={`hover:bg-blue-50/30 transition-colors ${
-                        isSelected ? "bg-blue-50/60" : ""
+                      className={`hover:bg-[#233F8C]/5 transition-colors ${
+                        isSelected ? "bg-[#233F8C]/5" : ""
                       }`}
                     >
                       <td className="py-4 pl-6 pr-2">
                         <input
                           type="checkbox"
-                          className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
+                          className="w-4 h-4 rounded border-slate-300 text-[#233F8C] focus:ring-[#233F8C] cursor-pointer"
                           checked={isSelected}
                           onChange={() => toggleSelectOne(hero.id)}
                         />
@@ -427,7 +438,7 @@ export default function HeroAdminPage() {
                               {hero.title}
                             </div>
                             {hero.badge && (
-                              <div className="text-[10px] font-bold text-blue-600 uppercase tracking-wider">
+                              <div className="text-[10px] font-bold text-[#233F8C] uppercase tracking-wider">
                                 {hero.badge}
                               </div>
                             )}
@@ -452,7 +463,7 @@ export default function HeroAdminPage() {
                         <div className="flex items-center justify-end gap-2">
                           <button
                             onClick={() => openEditModal(hero)}
-                            className="p-1.5 text-blue-600 hover:text-blue-700 hover:bg-blue-50 border border-blue-200 rounded-lg transition-colors cursor-pointer"
+                            className="p-1.5 text-[#233F8C] hover:text-[#1a3070] hover:bg-[#233F8C]/10 border border-[#233F8C]/25 rounded-lg transition-colors cursor-pointer"
                             title="Edit Hero"
                           >
                             <Edit3 className="w-4 h-4" />
@@ -500,7 +511,7 @@ export default function HeroAdminPage() {
             {/* Fixed Modal Header */}
             <div className="px-6 sm:px-8 py-4 sm:py-5 border-b border-slate-200 flex justify-between items-center bg-white shrink-0 sticky top-0 z-20">
               <div>
-                <span className="text-[10px] font-black uppercase tracking-wider text-blue-600">
+                <span className="text-[10px] font-black uppercase tracking-wider text-[#233F8C]">
                   {PAGES_CONFIG.find((p) => p.key === formData.pageKey)?.label || "Website"} Hero Slide
                 </span>
                 <h2 className="text-xl font-black text-slate-900 tracking-tight mt-0.5">
@@ -531,7 +542,7 @@ export default function HeroAdminPage() {
                       <span className="font-extrabold text-slate-800">
                         {PAGES_CONFIG.find((p) => p.key === formData.pageKey)?.label || activePageConfig.label}
                       </span>
-                      <span className="font-mono text-[11px] font-bold text-blue-600 bg-blue-50 px-2.5 py-1 rounded-lg border border-blue-200">
+                      <span className="font-mono text-[11px] font-bold text-[#233F8C] bg-[#233F8C]/10 px-2.5 py-1 rounded-lg border border-[#233F8C]/25">
                         {PAGES_CONFIG.find((p) => p.key === formData.pageKey)?.path || activePageConfig.path}
                       </span>
                     </div>
@@ -546,7 +557,7 @@ export default function HeroAdminPage() {
                       placeholder="e.g. OAP COVERED & RBA SUPERVISED"
                       value={formData.badge}
                       onChange={(e) => setFormData({ ...formData, badge: e.target.value })}
-                      className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                      className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                     />
                   </div>
 
@@ -560,7 +571,7 @@ export default function HeroAdminPage() {
                       placeholder="e.g. ABA Therapy (Applied Behavior Analysis)"
                       value={formData.title}
                       onChange={(e) => setFormData({ ...formData, title: e.target.value })}
-                      className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-extrabold text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                      className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-extrabold text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                     />
                   </div>
 
@@ -573,7 +584,7 @@ export default function HeroAdminPage() {
                       placeholder="e.g. Personalized, evidence-based, and compassionate interventions."
                       value={formData.subtitle}
                       onChange={(e) => setFormData({ ...formData, subtitle: e.target.value })}
-                      className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                      className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                     />
                   </div>
 
@@ -586,7 +597,7 @@ export default function HeroAdminPage() {
                       value={formData.description}
                       onChange={(e) => setFormData({ ...formData, description: e.target.value })}
                       placeholder="e.g. Evidence-based Applied Behavior Analysis for autism & developmental goals."
-                      className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-normal text-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 leading-relaxed"
+                      className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-normal text-slate-800 text-xs focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] leading-relaxed"
                     />
                   </div>
 
@@ -676,7 +687,7 @@ export default function HeroAdminPage() {
                             status: e.target.value as "ACTIVE" | "INACTIVE" | "DRAFT",
                           })
                         }
-                        className="w-full p-2.5 bg-white border border-slate-300 rounded-xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 cursor-pointer"
+                        className="w-full p-2.5 bg-white border border-slate-300 rounded-xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] cursor-pointer"
                       >
                         <option value="ACTIVE">Active</option>
                         <option value="INACTIVE">Inactive</option>
@@ -710,17 +721,29 @@ export default function HeroAdminPage() {
             <div className="px-8 py-4 border-t border-slate-200 flex justify-end gap-3 bg-slate-50 shrink-0">
               <button
                 type="button"
+                disabled={isSaving}
                 onClick={() => setIsModalOpen(false)}
-                className="px-6 py-2.5 border border-slate-200 text-slate-700 rounded-xl font-bold text-xs hover:bg-slate-100 transition-colors cursor-pointer"
+                className="px-6 py-2.5 border border-slate-200 text-slate-700 rounded-xl font-bold text-xs hover:bg-slate-100 transition-all active:scale-95 disabled:opacity-50 cursor-pointer"
               >
                 Cancel
               </button>
               <button
                 type="submit"
                 form="heroForm"
-                className="px-7 py-2.5 bg-blue-600 hover:bg-blue-500 text-white rounded-xl font-black text-xs uppercase tracking-wider shadow-lg shadow-blue-600/30 transition-all cursor-pointer"
+                disabled={isSaving}
+                className="inline-flex items-center gap-2 px-7 py-2.5 bg-[#233F8C] hover:bg-[#1a3070] text-white rounded-xl font-black text-xs uppercase tracking-wider shadow-lg shadow-[#233F8C]/30 transition-all active:scale-95 disabled:opacity-70 disabled:cursor-wait cursor-pointer"
               >
-                Save Hero
+                {isSaving ? (
+                  <>
+                    <Loader2 className="w-4 h-4 animate-spin" />
+                    <span>Saving...</span>
+                  </>
+                ) : (
+                  <>
+                    <Save className="w-4 h-4" />
+                    <span>{selectedHero ? "Save Changes" : "Save Hero"}</span>
+                  </>
+                )}
               </button>
             </div>
           </div>
@@ -735,6 +758,7 @@ export default function HeroAdminPage() {
         title="Confirm Deletion"
         message="Are you sure you want to delete this hero slide? Please confirm to proceed."
         itemCount={Array.isArray(deleteTarget) ? deleteTarget.length : 1}
+        isDeleting={isDeleting}
       />
     </div>
   );

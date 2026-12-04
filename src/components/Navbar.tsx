@@ -15,30 +15,36 @@ const TOP_SOCIAL_LINKS = [
   {
     label: "Facebook",
     href: "https://facebook.com/radiantautism",
+    bgClass: "bg-[#1877F2] ring-1 ring-white/30",
     icon: (
-      <svg className="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+      <svg className="w-3 h-3 text-white" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z" />
       </svg>
     ),
   },
   {
     label: "Instagram",
     href: "https://instagram.com/radiantautism",
+    bgClass: "bg-[linear-gradient(45deg,#ff9a3c_0%,#fd3a69_50%,#a832db_100%)] ring-1 ring-white/25",
     icon: (
-      <svg className="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
-        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+      <svg className="w-3 h-3 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <rect width="18" height="18" x="3" y="3" rx="5" ry="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none" />
       </svg>
     ),
   },
   {
     label: "YouTube",
     href: "https://youtube.com/@radiantautism",
+    bgClass: "bg-[#FF0000] ring-1 ring-white/25",
     icon: (
-      <svg className="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
-        <path d="m10 15 5-3-5-3v6Z" />
+      <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          fill="#ffffff"
+          d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46A2.75 2.75 0 0 0 2.42 7.2 28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81z"
+        />
+        <polygon fill="#FF0000" points="10,15.2 15.5,12 10,8.8" />
       </svg>
     ),
   },
@@ -116,7 +122,7 @@ export default function Navbar() {
           </div>
 
           {/* Social Icons: Facebook, Instagram, YouTube */}
-          <div className="flex items-center gap-1.5">
+          <div className="flex items-center gap-2">
             {TOP_SOCIAL_LINKS.map((social) => (
               <a
                 key={social.label}
@@ -125,7 +131,7 @@ export default function Navbar() {
                 rel="noopener noreferrer"
                 aria-label={social.label}
                 title={social.label}
-                className="w-5 h-5 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center transition-colors"
+                className={`w-[22px] h-[22px] rounded-full flex items-center justify-center shadow-xs transition-transform duration-200 hover:scale-110 ${social.bgClass}`}
               >
                 {social.icon}
               </a>
@@ -135,13 +141,13 @@ export default function Navbar() {
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between h-[68px]">
           {/* Logo */}
           <Link href="/" className="flex items-center shrink-0 group focus:outline-none">
             <img
               src="/radiant-logo.png"
               alt="Radiant Autism Center — Learn, Grow, Thrive"
-              className="h-14 sm:h-[68px] w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+              className="h-11 sm:h-[56px] w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
             />
           </Link>
 

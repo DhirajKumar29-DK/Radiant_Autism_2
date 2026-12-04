@@ -83,14 +83,14 @@ function AdminSidebarNav({
                 }
                 className={`w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-xs font-bold transition-all cursor-pointer ${
                   isActive
-                    ? "bg-slate-900 text-white border-l-2 border-blue-500"
+                    ? "bg-slate-900 text-white border-l-2 border-[#039AC0]"
                     : "text-slate-400 hover:text-white hover:bg-slate-900/60"
                 }`}
               >
                 <div className="flex items-center gap-3">
                   <Icon
                     className={`w-4 h-4 shrink-0 ${
-                      isActive ? "text-blue-400" : "text-slate-400"
+                      isActive ? "text-[#039AC0]" : "text-slate-400"
                     }`}
                   />
                   <span>{item.name}</span>
@@ -124,13 +124,13 @@ function AdminSidebarNav({
                         onClick={() => setSidebarOpen(false)}
                         className={`flex items-center gap-2 px-3 py-1.5 rounded-lg text-[11px] font-bold transition-colors ${
                           activeSub
-                            ? "text-blue-300 font-extrabold bg-blue-600/20 border-l-2 border-blue-500 pl-2.5"
+                            ? "text-white font-extrabold bg-[#233F8C]/40 border-l-2 border-[#039AC0] pl-2.5"
                             : "text-slate-400 hover:text-white hover:bg-slate-900/40"
                         }`}
                       >
                         <span
                           className={`w-1.5 h-1.5 rounded-full shrink-0 ${
-                            activeSub ? "bg-blue-400" : "bg-slate-600"
+                            activeSub ? "bg-[#039AC0]" : "bg-slate-600"
                           }`}
                         />
                         <span className="truncate">{child.name}</span>
@@ -151,7 +151,7 @@ function AdminSidebarNav({
             onClick={() => setSidebarOpen(false)}
             className={`flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-bold transition-all ${
               isActive
-                ? "bg-blue-600 text-white shadow-md shadow-blue-600/25"
+                ? "bg-[#233F8C] text-white shadow-md shadow-[#233F8C]/35"
                 : "text-slate-400 hover:text-white hover:bg-slate-900"
             }`}
           >
@@ -253,7 +253,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
   if (isCheckingAuth) {
     return (
       <div className="min-h-screen flex flex-col items-center justify-center bg-slate-950 text-white select-none">
-        <Loader2 className="h-8 w-8 animate-spin text-blue-500 mb-4" />
+        <Loader2 className="h-8 w-8 animate-spin text-[#039AC0] mb-4" />
         <span className="font-semibold text-slate-400 text-sm">Verifying clinical administrator access...</span>
       </div>
     );
@@ -278,12 +278,12 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
         {/* Sidebar Brand Header */}
         <div className="h-20 flex items-center justify-between px-6 border-b border-slate-800/80 bg-slate-950/50">
           <Link href="/admin" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-2xl bg-gradient-to-tr from-sky-500 to-blue-600 flex items-center justify-center text-white shadow-md shadow-blue-600/30">
+            <div className="w-10 h-10 rounded-2xl bg-gradient-to-tr from-[#039AC0] to-[#233F8C] flex items-center justify-center text-white shadow-md shadow-[#233F8C]/35">
               <ShieldCheck className="w-6 h-6" />
             </div>
             <div>
               <span className="text-sm font-black tracking-tight text-white block leading-tight">
-                RADIANT <span className="text-sky-400 font-light">AUTISM CENTER</span>
+                RADIANT <span className="text-[#039AC0] font-light">AUTISM CENTER</span>
               </span>
               <span className="text-[10px] font-extrabold uppercase tracking-widest text-slate-400 block mt-0.5">
                 Admin Control
@@ -322,7 +322,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
             className="flex items-center justify-between px-3.5 py-2 rounded-xl text-xs font-bold text-slate-400 hover:text-white hover:bg-slate-900 transition-colors w-full"
           >
             <span className="flex items-center gap-2">
-              <ExternalLink className="w-4 h-4 text-sky-400" />
+              <ExternalLink className="w-4 h-4 text-[#039AC0]" />
               <span>View Live Website</span>
             </span>
             <span className="text-[10px] px-1.5 py-0.5 rounded bg-slate-800 text-slate-400 font-mono">↗</span>
@@ -360,14 +360,14 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
           <div className="flex items-center gap-3">
             {/* User Profile Badge */}
             <div className="flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-xs font-bold text-slate-800">
-              <div className="w-6 h-6 rounded-full bg-blue-600 text-white flex items-center justify-center font-black text-[10px]">
+              <div className="w-6 h-6 rounded-full bg-[#233F8C] text-white flex items-center justify-center font-black text-[10px]">
                 <User className="w-3.5 h-3.5" />
               </div>
               <div className="hidden sm:block text-left">
                 <span className="font-extrabold text-slate-900 block leading-tight">
                   {adminUser?.name || "Admin"}
                 </span>
-                <span className="text-[9px] text-blue-600 uppercase font-black block leading-none">
+                <span className="text-[9px] text-[#233F8C] uppercase font-black block leading-none">
                   {adminUser?.role || "Staff"}
                 </span>
               </div>

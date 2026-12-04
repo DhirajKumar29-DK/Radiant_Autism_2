@@ -88,7 +88,7 @@ const emptyForm = {
   slug: "",
   tagline: "",
   badge: "",
-  badgeBg: "bg-blue-600",
+  badgeBg: "bg-[#233F8C]",
   iconName: "Brain",
   image: "",
   shortDescription: "",
@@ -299,7 +299,7 @@ export default function AdminServicesPage() {
       slug: svc.slug,
       tagline: svc.tagline || staticFallback?.tagline || "",
       badge: svc.badge || staticFallback?.badge || "",
-      badgeBg: svc.badgeBg || staticFallback?.badgeBg || "bg-blue-600",
+      badgeBg: svc.badgeBg || staticFallback?.badgeBg || "bg-[#233F8C]",
       iconName: svc.iconName || staticFallback?.iconName || "Brain",
       image: svc.image || staticFallback?.image || "",
       shortDescription: svc.shortDescription || staticFallback?.shortDescription || "",
@@ -684,7 +684,7 @@ export default function AdminServicesPage() {
             <h1 className="text-2xl font-black text-slate-900 tracking-tight">
               Clinical Programs & Therapy Services
             </h1>
-            <span className="px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-700 font-extrabold text-xs">
+            <span className="px-2.5 py-0.5 rounded-full bg-[#233F8C]/15 text-[#233F8C] font-extrabold text-xs">
               {services.length} Programs
             </span>
           </div>
@@ -708,7 +708,7 @@ export default function AdminServicesPage() {
           <button
             type="button"
             onClick={openAddModal}
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-600 hover:bg-blue-500 text-white text-xs font-extrabold rounded-2xl shadow-lg shadow-blue-600/30 transition-all uppercase tracking-wider cursor-pointer"
+            className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#233F8C] hover:bg-[#1a3070] text-white text-xs font-extrabold rounded-2xl shadow-lg shadow-[#233F8C]/30 transition-all uppercase tracking-wider cursor-pointer"
           >
             <Plus className="w-4 h-4 stroke-[3]" />
             <span>Add Clinical Program</span>
@@ -720,14 +720,14 @@ export default function AdminServicesPage() {
       <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs flex flex-col min-h-0 flex-1 overflow-hidden">
         {isLoading ? (
           <div className="py-20 flex flex-col items-center justify-center space-y-3">
-            <Loader2 className="w-8 h-8 text-blue-600 animate-spin" />
+            <Loader2 className="w-8 h-8 text-[#233F8C] animate-spin" />
             <p className="text-slate-500 text-xs font-bold uppercase tracking-wider">
               Loading Programs...
             </p>
           </div>
         ) : filteredServices.length === 0 ? (
           <div className="bg-white p-16 rounded-2xl text-center space-y-4">
-            <div className="w-14 h-14 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center mx-auto">
+            <div className="w-14 h-14 rounded-2xl bg-[#233F8C]/10 text-[#233F8C] flex items-center justify-center mx-auto">
               <Brain className="w-7 h-7" />
             </div>
             <h3 className="text-slate-900 font-bold text-base">No Clinical Programs Found</h3>
@@ -737,7 +737,7 @@ export default function AdminServicesPage() {
             <button
               type="button"
               onClick={openAddModal}
-              className="px-4 py-2 bg-blue-600 text-white rounded-xl text-xs font-bold cursor-pointer"
+              className="px-4 py-2 bg-[#233F8C] text-white rounded-xl text-xs font-bold cursor-pointer"
             >
               Add First Program
             </button>
@@ -756,7 +756,7 @@ export default function AdminServicesPage() {
                           paginatedServices.every((s) => selectedIds.includes(s.id))
                         }
                         onChange={toggleSelectAll}
-                        className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
+                        className="w-4 h-4 rounded border-slate-300 text-[#233F8C] focus:ring-[#233F8C] cursor-pointer"
                       />
                     </th>
                     <th className="py-4 px-3 w-12 text-center bg-slate-50">#</th>
@@ -776,7 +776,7 @@ export default function AdminServicesPage() {
                       <tr
                         key={svc.id}
                         className={`hover:bg-slate-50/50 transition-colors ${
-                          isSelected ? "bg-blue-50/30" : ""
+                          isSelected ? "bg-[#233F8C]/5" : ""
                         }`}
                       >
                         <td className="py-4 pl-6 pr-2">
@@ -784,7 +784,7 @@ export default function AdminServicesPage() {
                             type="checkbox"
                             checked={isSelected}
                             onChange={() => toggleSelectOne(svc.id)}
-                            className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
+                            className="w-4 h-4 rounded border-slate-300 text-[#233F8C] focus:ring-[#233F8C] cursor-pointer"
                           />
                         </td>
 
@@ -872,7 +872,7 @@ export default function AdminServicesPage() {
             <div className="px-6 py-4 border-b border-slate-100 flex items-center justify-between bg-slate-50/75">
               <div>
                 <h3 className="text-lg font-black text-slate-900 tracking-tight flex items-center gap-2">
-                  <Brain className="w-5 h-5 text-blue-600" />
+                  <Brain className="w-5 h-5 text-[#233F8C]" />
                   <span>
                     {modalMode === "ADD"
                       ? "Create New Clinical Program"
@@ -886,7 +886,7 @@ export default function AdminServicesPage() {
                   <Link
                     href={`/services/${formData.slug}`}
                     target="_blank"
-                    className="inline-flex items-center gap-1 text-[11px] font-mono text-blue-600 hover:underline mt-1 font-semibold"
+                    className="inline-flex items-center gap-1 text-[11px] font-mono text-[#233F8C] hover:underline mt-1 font-semibold"
                   >
                     <span>View Live Page: /services/{formData.slug}</span>
                     <ExternalLink className="w-3 h-3" />
@@ -909,7 +909,7 @@ export default function AdminServicesPage() {
                 onClick={() => setActiveTab("general")}
                 className={`shrink-0 py-2 px-3.5 rounded-xl transition-all cursor-pointer flex items-center gap-1.5 text-xs font-extrabold ${
                   activeTab === "general"
-                    ? "bg-blue-600 text-white shadow-md shadow-blue-600/25"
+                    ? "bg-[#233F8C] text-white shadow-md shadow-[#233F8C]/25"
                     : "bg-white text-slate-600 hover:text-slate-900 hover:bg-slate-100 border border-slate-200/80"
                 }`}
               >
@@ -922,7 +922,7 @@ export default function AdminServicesPage() {
                 onClick={() => setActiveTab("overview")}
                 className={`shrink-0 py-2 px-3.5 rounded-xl transition-all cursor-pointer flex items-center gap-1.5 text-xs font-extrabold ${
                   activeTab === "overview"
-                    ? "bg-blue-600 text-white shadow-md shadow-blue-600/25"
+                    ? "bg-[#233F8C] text-white shadow-md shadow-[#233F8C]/25"
                     : "bg-white text-slate-600 hover:text-slate-900 hover:bg-slate-100 border border-slate-200/80"
                 }`}
               >
@@ -935,7 +935,7 @@ export default function AdminServicesPage() {
                 onClick={() => setActiveTab("checklist")}
                 className={`shrink-0 py-2 px-3.5 rounded-xl transition-all cursor-pointer flex items-center gap-1.5 text-xs font-extrabold ${
                   activeTab === "checklist"
-                    ? "bg-blue-600 text-white shadow-md shadow-blue-600/25"
+                    ? "bg-[#233F8C] text-white shadow-md shadow-[#233F8C]/25"
                     : "bg-white text-slate-600 hover:text-slate-900 hover:bg-slate-100 border border-slate-200/80"
                 }`}
               >
@@ -948,7 +948,7 @@ export default function AdminServicesPage() {
                 onClick={() => setActiveTab("process")}
                 className={`shrink-0 py-2 px-3.5 rounded-xl transition-all cursor-pointer flex items-center gap-1.5 text-xs font-extrabold ${
                   activeTab === "process"
-                    ? "bg-blue-600 text-white shadow-md shadow-blue-600/25"
+                    ? "bg-[#233F8C] text-white shadow-md shadow-[#233F8C]/25"
                     : "bg-white text-slate-600 hover:text-slate-900 hover:bg-slate-100 border border-slate-200/80"
                 }`}
               >
@@ -980,7 +980,7 @@ export default function AdminServicesPage() {
                           }));
                         }}
                         placeholder="e.g. Speech and Language Service (SLP)"
-                        className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-bold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                        className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-bold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                       />
                     </div>
 
@@ -996,7 +996,7 @@ export default function AdminServicesPage() {
                           setFormData((prev) => ({ ...prev, slug: e.target.value }))
                         }
                         placeholder="e.g. speech-therapy"
-                        className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-mono text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                        className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-mono text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                       />
                     </div>
                   </div>
@@ -1013,7 +1013,7 @@ export default function AdminServicesPage() {
                           setFormData((prev) => ({ ...prev, badge: e.target.value }))
                         }
                         placeholder="e.g. Communication Care, OAP Covered"
-                        className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                        className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                       />
                     </div>
 
@@ -1028,7 +1028,7 @@ export default function AdminServicesPage() {
                           setFormData((prev) => ({ ...prev, tagline: e.target.value }))
                         }
                         placeholder="e.g. Evidence-based Applied Behavior Analysis for autism & developmental goals."
-                        className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                        className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                       />
                     </div>
                   </div>
@@ -1049,7 +1049,7 @@ export default function AdminServicesPage() {
                             setFormData((prev) => ({ ...prev, ageGroup: e.target.value }))
                           }
                           placeholder="e.g. 2 to 20 Years"
-                          className="w-full p-2.5 bg-white border border-slate-200 rounded-xl font-medium text-xs text-slate-800 focus:outline-none focus:border-blue-500"
+                          className="w-full p-2.5 bg-white border border-slate-200 rounded-xl font-medium text-xs text-slate-800 focus:outline-none focus:border-[#233F8C]"
                         />
                       </div>
 
@@ -1062,7 +1062,7 @@ export default function AdminServicesPage() {
                             setFormData((prev) => ({ ...prev, sessionFormat: e.target.value }))
                           }
                           placeholder="e.g. 1:1 Clinical Sessions"
-                          className="w-full p-2.5 bg-white border border-slate-200 rounded-xl font-medium text-xs text-slate-800 focus:outline-none focus:border-blue-500"
+                          className="w-full p-2.5 bg-white border border-slate-200 rounded-xl font-medium text-xs text-slate-800 focus:outline-none focus:border-[#233F8C]"
                         />
                       </div>
 
@@ -1075,7 +1075,7 @@ export default function AdminServicesPage() {
                             setFormData((prev) => ({ ...prev, clinicalLead: e.target.value }))
                           }
                           placeholder="e.g. Jesenia Duran, RBA (Registered Behaviour Analyst)"
-                          className="w-full p-2.5 bg-white border border-slate-200 rounded-xl font-medium text-xs text-slate-800 focus:outline-none focus:border-blue-500"
+                          className="w-full p-2.5 bg-white border border-slate-200 rounded-xl font-medium text-xs text-slate-800 focus:outline-none focus:border-[#233F8C]"
                         />
                       </div>
 
@@ -1088,7 +1088,7 @@ export default function AdminServicesPage() {
                             setFormData((prev) => ({ ...prev, duration: e.target.value }))
                           }
                           placeholder="e.g. Customized per Individualized Care Plan"
-                          className="w-full p-2.5 bg-white border border-slate-200 rounded-xl font-medium text-xs text-slate-800 focus:outline-none focus:border-blue-500"
+                          className="w-full p-2.5 bg-white border border-slate-200 rounded-xl font-medium text-xs text-slate-800 focus:outline-none focus:border-[#233F8C]"
                         />
                       </div>
                     </div>
@@ -1108,8 +1108,8 @@ export default function AdminServicesPage() {
               {activeTab === "overview" && (
                 <div className="space-y-6 animate-in fade-in duration-150">
                   {/* Section Badge & Main Heading */}
-                  <div className="bg-blue-50/60 border border-blue-100 rounded-2xl p-4 sm:p-5 space-y-4">
-                    <span className="font-black text-xs uppercase tracking-wider text-blue-900 block">
+                  <div className="bg-[#233F8C]/5 border border-[#233F8C]/20 rounded-2xl p-4 sm:p-5 space-y-4">
+                    <span className="font-black text-xs uppercase tracking-wider text-[#233F8C] block">
                       Overview Section: Header & Badge Pill
                     </span>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -1124,7 +1124,7 @@ export default function AdminServicesPage() {
                             setFormData((prev) => ({ ...prev, overviewBadge: e.target.value }))
                           }
                           placeholder="e.g. CLINICAL OVERVIEW"
-                          className="w-full p-3 bg-white border border-slate-200 rounded-xl font-bold text-slate-800 text-sm focus:outline-none focus:border-blue-500"
+                          className="w-full p-3 bg-white border border-slate-200 rounded-xl font-bold text-slate-800 text-sm focus:outline-none focus:border-[#233F8C]"
                         />
                       </div>
 
@@ -1139,7 +1139,7 @@ export default function AdminServicesPage() {
                             setFormData((prev) => ({ ...prev, overviewHeading: e.target.value }))
                           }
                           placeholder="e.g. Understanding Our Approach to This Therapy"
-                          className="w-full p-3 bg-white border border-slate-200 rounded-xl font-bold text-slate-800 text-sm focus:outline-none focus:border-blue-500"
+                          className="w-full p-3 bg-white border border-slate-200 rounded-xl font-bold text-slate-800 text-sm focus:outline-none focus:border-[#233F8C]"
                         />
                       </div>
                     </div>
@@ -1156,7 +1156,7 @@ export default function AdminServicesPage() {
                         setFormData((prev) => ({ ...prev, shortDescription: e.target.value }))
                       }
                       placeholder="2-sentence engaging preview summary for directory cards..."
-                      className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-medium text-slate-800 text-sm focus:outline-none focus:border-blue-500"
+                      className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-medium text-slate-800 text-sm focus:outline-none focus:border-[#233F8C]"
                     />
                   </div>
 
@@ -1176,7 +1176,7 @@ export default function AdminServicesPage() {
                         setFormData((prev) => ({ ...prev, overviewText: e.target.value }))
                       }
                       placeholder="Write the clinical methodology, therapy principles, scientific approach, and parent expectations here. Separate each paragraph with a blank line..."
-                      className="w-full p-4 bg-slate-50 border border-slate-200 rounded-2xl font-normal text-slate-800 text-sm leading-relaxed focus:outline-none focus:border-blue-500"
+                      className="w-full p-4 bg-slate-50 border border-slate-200 rounded-2xl font-normal text-slate-800 text-sm leading-relaxed focus:outline-none focus:border-[#233F8C]"
                     />
                   </div>
 
@@ -1195,7 +1195,7 @@ export default function AdminServicesPage() {
                       <button
                         type="button"
                         onClick={addFeature}
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-blue-600 hover:bg-blue-500 text-white rounded-xl text-xs font-bold transition-all cursor-pointer shadow-xs"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#233F8C] hover:bg-[#1a3070] text-white rounded-xl text-xs font-bold transition-all cursor-pointer shadow-xs"
                       >
                         <Plus className="w-3.5 h-3.5" />
                         <span>Add Highlight</span>
@@ -1213,7 +1213,7 @@ export default function AdminServicesPage() {
                           setFormData((prev) => ({ ...prev, overviewHighlightsTitle: e.target.value }))
                         }
                         placeholder="e.g. CORE PROGRAM HIGHLIGHTS"
-                        className="w-full p-2.5 bg-white border border-slate-200 rounded-xl font-bold text-xs text-slate-800 focus:outline-none focus:border-blue-500"
+                        className="w-full p-2.5 bg-white border border-slate-200 rounded-xl font-bold text-xs text-slate-800 focus:outline-none focus:border-[#233F8C]"
                       />
                     </div>
 
@@ -1224,7 +1224,7 @@ export default function AdminServicesPage() {
                           <button
                             type="button"
                             onClick={addFeature}
-                            className="text-xs text-blue-600 font-bold mt-1 inline-flex items-center gap-1 cursor-pointer hover:underline"
+                            className="text-xs text-[#233F8C] font-bold mt-1 inline-flex items-center gap-1 cursor-pointer hover:underline"
                           >
                             <Plus className="w-3 h-3" /> Add first highlight
                           </button>
@@ -1232,13 +1232,13 @@ export default function AdminServicesPage() {
                       ) : (
                         formData.features.map((feat, idx) => (
                           <div key={idx} className="flex items-center gap-2">
-                            <CheckCircle2 className="w-5 h-5 text-blue-600 shrink-0" />
+                            <CheckCircle2 className="w-5 h-5 text-[#233F8C] shrink-0" />
                             <input
                               type="text"
                               value={feat}
                               onChange={(e) => updateFeature(idx, e.target.value)}
                               placeholder={`Highlight #${idx + 1} (e.g. Registered Behaviour Analyst)`}
-                              className="flex-1 p-2.5 bg-white border border-slate-200 rounded-xl font-bold text-xs text-slate-800 focus:outline-none focus:border-blue-500"
+                              className="flex-1 p-2.5 bg-white border border-slate-200 rounded-xl font-bold text-xs text-slate-800 focus:outline-none focus:border-[#233F8C]"
                             />
                             <button
                               type="button"
@@ -1282,7 +1282,7 @@ export default function AdminServicesPage() {
                         setFormData((prev) => ({ ...prev, checklistSubtitle: e.target.value }))
                       }
                       placeholder="e.g. This therapy is recommended if your child demonstrates:"
-                      className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-bold text-slate-800 text-sm focus:outline-none focus:border-blue-500"
+                      className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-bold text-slate-800 text-sm focus:outline-none focus:border-[#233F8C]"
                     />
                   </div>
 
@@ -1295,7 +1295,7 @@ export default function AdminServicesPage() {
                       <button
                         type="button"
                         onClick={addChecklistSign}
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-blue-50 text-blue-700 border border-blue-200 rounded-xl text-xs font-bold hover:bg-blue-100 transition-colors cursor-pointer"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#233F8C]/10 text-[#233F8C] border border-[#233F8C]/25 rounded-xl text-xs font-bold hover:bg-[#233F8C]/15 transition-colors cursor-pointer"
                       >
                         <Plus className="w-3.5 h-3.5" />
                         <span>Add Sign</span>
@@ -1330,7 +1330,7 @@ export default function AdminServicesPage() {
                               value={sign}
                               onChange={(e) => updateChecklistSign(idx, e.target.value)}
                               placeholder="e.g. Delays in speech, verbal communication, or expressing wants/needs"
-                              className="flex-1 p-2.5 bg-slate-50 border border-slate-200 rounded-xl font-medium text-xs text-slate-800 focus:outline-none focus:border-blue-500"
+                              className="flex-1 p-2.5 bg-slate-50 border border-slate-200 rounded-xl font-medium text-xs text-slate-800 focus:outline-none focus:border-[#233F8C]"
                             />
                             <button
                               type="button"
@@ -1363,7 +1363,7 @@ export default function AdminServicesPage() {
                     <button
                       type="button"
                       onClick={addProcessStep}
-                      className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-blue-600 text-white rounded-xl text-xs font-extrabold hover:bg-blue-700 transition-all shadow-sm cursor-pointer"
+                      className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-[#233F8C] text-white rounded-xl text-xs font-extrabold hover:bg-[#1a3070] transition-all shadow-sm cursor-pointer"
                     >
                       <Plus className="w-3.5 h-3.5" />
                       <span>Add Process Step</span>
@@ -1380,7 +1380,7 @@ export default function AdminServicesPage() {
                       <button
                         type="button"
                         onClick={addProcessStep}
-                        className="mt-2 inline-flex items-center gap-1.5 px-3.5 py-1.5 bg-blue-600 text-white rounded-xl text-xs font-bold hover:bg-blue-700 cursor-pointer shadow-xs"
+                        className="mt-2 inline-flex items-center gap-1.5 px-3.5 py-1.5 bg-[#233F8C] text-white rounded-xl text-xs font-bold hover:bg-[#1a3070] cursor-pointer shadow-xs"
                       >
                         <Plus className="w-3.5 h-3.5" />
                         <span>Add First Process Step</span>
@@ -1394,8 +1394,8 @@ export default function AdminServicesPage() {
                           className="bg-slate-50 border border-slate-200/90 rounded-2xl p-4 space-y-2.5 relative"
                         >
                           <div className="flex items-center justify-between">
-                            <span className="text-xs font-black text-blue-600 uppercase tracking-wider flex items-center gap-1.5">
-                              <span className="w-6 h-6 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center font-black text-xs">
+                            <span className="text-xs font-black text-[#233F8C] uppercase tracking-wider flex items-center gap-1.5">
+                              <span className="w-6 h-6 rounded-lg bg-[#233F8C]/15 text-[#233F8C] flex items-center justify-center font-black text-xs">
                                 {proc.stepNumber || String(idx + 1).padStart(2, "0")}
                               </span>
                               <span>Process Step #{idx + 1}</span>
@@ -1418,7 +1418,7 @@ export default function AdminServicesPage() {
                                 value={proc.stepNumber}
                                 onChange={(e) => updateProcessStep(idx, "stepNumber", e.target.value)}
                                 placeholder="01"
-                                className="w-full p-2.5 bg-white border border-slate-200 rounded-xl font-bold text-xs text-slate-800 focus:outline-none focus:border-blue-500 text-center"
+                                className="w-full p-2.5 bg-white border border-slate-200 rounded-xl font-bold text-xs text-slate-800 focus:outline-none focus:border-[#233F8C] text-center"
                               />
                             </div>
                             <div className="sm:col-span-3 space-y-1">
@@ -1428,7 +1428,7 @@ export default function AdminServicesPage() {
                                 value={proc.title}
                                 onChange={(e) => updateProcessStep(idx, "title", e.target.value)}
                                 placeholder="e.g. Initial Intake & Assessment"
-                                className="w-full p-2.5 bg-white border border-slate-200 rounded-xl font-bold text-xs text-slate-800 focus:outline-none focus:border-blue-500"
+                                className="w-full p-2.5 bg-white border border-slate-200 rounded-xl font-bold text-xs text-slate-800 focus:outline-none focus:border-[#233F8C]"
                               />
                             </div>
                           </div>
@@ -1442,7 +1442,7 @@ export default function AdminServicesPage() {
                               value={proc.description}
                               onChange={(e) => updateProcessStep(idx, "description", e.target.value)}
                               placeholder="e.g. Evaluating current skill levels, motivation factors, and communication baseline."
-                              className="w-full p-2.5 bg-white border border-slate-200 rounded-xl font-normal text-xs text-slate-800 focus:outline-none focus:border-blue-500 leading-relaxed"
+                              className="w-full p-2.5 bg-white border border-slate-200 rounded-xl font-normal text-xs text-slate-800 focus:outline-none focus:border-[#233F8C] leading-relaxed"
                             />
                           </div>
                         </div>
@@ -1469,7 +1469,7 @@ export default function AdminServicesPage() {
                               order: parseInt(e.target.value) || 0,
                             }))
                           }
-                          className="w-full p-3 bg-white border border-slate-200 rounded-2xl font-semibold text-slate-800 text-sm focus:outline-none focus:border-blue-500"
+                          className="w-full p-3 bg-white border border-slate-200 rounded-2xl font-semibold text-slate-800 text-sm focus:outline-none focus:border-[#233F8C]"
                         />
                       </div>
 
@@ -1485,7 +1485,7 @@ export default function AdminServicesPage() {
                               status: e.target.value as StatusType,
                             }))
                           }
-                          className="w-full p-3 bg-white border border-slate-300 rounded-2xl font-semibold text-slate-800 text-sm focus:outline-none focus:border-blue-500 cursor-pointer"
+                          className="w-full p-3 bg-white border border-slate-300 rounded-2xl font-semibold text-slate-800 text-sm focus:outline-none focus:border-[#233F8C] cursor-pointer"
                         >
                           <option value="ACTIVE">ACTIVE (Live on website)</option>
                           <option value="INACTIVE">INACTIVE (Hidden)</option>
@@ -1533,17 +1533,26 @@ export default function AdminServicesPage() {
                         <button
                           type="submit"
                           disabled={isSubmitting}
-                          className="px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer"
+                          className="px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 text-xs font-bold transition-all active:scale-95 disabled:opacity-70 disabled:cursor-wait flex items-center gap-1.5 cursor-pointer"
                         >
-                          <Save className="w-3.5 h-3.5 text-slate-500" />
-                          <span>Save Now</span>
+                          {isSubmitting ? (
+                            <>
+                              <Loader2 className="w-3.5 h-3.5 animate-spin text-[#233F8C]" />
+                              <span>Saving...</span>
+                            </>
+                          ) : (
+                            <>
+                              <Save className="w-3.5 h-3.5 text-slate-500" />
+                              <span>Save Now</span>
+                            </>
+                          )}
                         </button>
                       )}
 
                       <button
                         type="button"
                         onClick={goToNextTab}
-                        className="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-black uppercase tracking-wider shadow-md shadow-blue-600/25 transition-all flex items-center gap-1.5 cursor-pointer"
+                        className="px-5 py-2.5 rounded-xl bg-[#233F8C] hover:bg-[#1a3070] text-white text-xs font-black uppercase tracking-wider shadow-md shadow-[#233F8C]/25 transition-all active:scale-95 flex items-center gap-1.5 cursor-pointer"
                       >
                         <span>Next Step</span>
                         <ChevronRight className="w-4 h-4" />
@@ -1554,7 +1563,7 @@ export default function AdminServicesPage() {
                     <button
                       type="submit"
                       disabled={isSubmitting}
-                      className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-black uppercase tracking-wider shadow-lg shadow-blue-600/25 transition-all disabled:opacity-50 cursor-pointer"
+                      className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-[#233F8C] hover:bg-[#1a3070] text-white text-xs font-black uppercase tracking-wider shadow-lg shadow-[#233F8C]/25 transition-all active:scale-95 disabled:opacity-70 disabled:cursor-wait cursor-pointer"
                     >
                       {isSubmitting ? (
                         <>
@@ -1589,7 +1598,8 @@ export default function AdminServicesPage() {
             ? `Are you sure you want to delete the selected ${deleteTargetIds.length} programs? Please confirm to proceed.`
             : "Are you sure you want to delete this clinical program? Please confirm to proceed."
         }
-        confirmText={isDeleting ? "Deleting..." : "Delete"}
+        isDeleting={isDeleting}
+        confirmText="Delete"
         variant="danger"
       />
     </div>

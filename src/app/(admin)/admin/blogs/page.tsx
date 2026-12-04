@@ -395,7 +395,7 @@ export default function AdminBlogsPage() {
             <h1 className="text-2xl font-black text-slate-900 tracking-tight">
               Clinical Articles & Blog
             </h1>
-            <span className="px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-700 font-extrabold text-xs">
+            <span className="px-2.5 py-0.5 rounded-full bg-[#233F8C]/15 text-[#233F8C] font-extrabold text-xs">
               {blogs.length} Articles
             </span>
           </div>
@@ -419,7 +419,7 @@ export default function AdminBlogsPage() {
           <button
             type="button"
             onClick={openAddModal}
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-600 hover:bg-blue-500 text-white text-xs font-extrabold rounded-2xl shadow-lg shadow-blue-600/30 transition-all uppercase tracking-wider cursor-pointer"
+            className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#233F8C] hover:bg-[#1a3070] text-white text-xs font-extrabold rounded-2xl shadow-lg shadow-[#233F8C]/30 transition-all uppercase tracking-wider cursor-pointer"
           >
             <Plus className="w-4 h-4 stroke-[3]" />
             <span>Create Article</span>
@@ -441,7 +441,7 @@ export default function AdminBlogsPage() {
               }}
               className={`px-3 py-1.5 rounded-xl text-xs font-black transition-all shrink-0 cursor-pointer ${
                 selectedCategory === cat
-                  ? "bg-blue-600 text-white shadow-xs"
+                  ? "bg-[#233F8C] text-white shadow-xs"
                   : "bg-white text-slate-600 border border-slate-200 hover:bg-slate-50"
               }`}
             >
@@ -470,14 +470,14 @@ export default function AdminBlogsPage() {
       <div className="bg-white rounded-3xl border border-slate-200/80 shadow-xs flex flex-col min-h-0 flex-1 overflow-hidden">
         {isLoading ? (
           <div className="py-20 flex flex-col items-center justify-center space-y-3">
-            <Loader2 className="w-8 h-8 text-blue-600 animate-spin" />
+            <Loader2 className="w-8 h-8 text-[#233F8C] animate-spin" />
             <p className="text-slate-500 text-xs font-bold uppercase tracking-wider">
               Loading Articles...
             </p>
           </div>
         ) : filteredBlogs.length === 0 ? (
           <div className="bg-white p-16 rounded-3xl text-center space-y-4">
-            <div className="w-14 h-14 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center mx-auto">
+            <div className="w-14 h-14 rounded-2xl bg-[#233F8C]/10 text-[#233F8C] flex items-center justify-center mx-auto">
               <BookOpen className="w-7 h-7" />
             </div>
             <h3 className="text-slate-900 font-bold text-base">No Articles Found</h3>
@@ -487,7 +487,7 @@ export default function AdminBlogsPage() {
             <button
               type="button"
               onClick={openAddModal}
-              className="px-4 py-2 bg-blue-600 text-white rounded-xl text-xs font-bold"
+              className="px-4 py-2 bg-[#233F8C] text-white rounded-xl text-xs font-bold"
             >
               Write First Article
             </button>
@@ -508,7 +508,7 @@ export default function AdminBlogsPage() {
                           paginatedBlogs.every((b) => selectedIds.includes(b.id))
                         }
                         onChange={toggleSelectAll}
-                        className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
+                        className="w-4 h-4 rounded border-slate-300 text-[#233F8C] focus:ring-[#233F8C] cursor-pointer"
                       />
                     </th>
                     <th className="py-4 px-3 w-12 text-center">#</th>
@@ -529,7 +529,7 @@ export default function AdminBlogsPage() {
                       <tr
                         key={blog.id}
                         className={`hover:bg-slate-50/50 transition-colors ${
-                          isSelected ? "bg-blue-50/30" : ""
+                          isSelected ? "bg-[#233F8C]/5" : ""
                         }`}
                       >
                         <td className="py-4 pl-6 pr-2">
@@ -537,7 +537,7 @@ export default function AdminBlogsPage() {
                             type="checkbox"
                             checked={isSelected}
                             onChange={() => toggleSelectOne(blog.id)}
-                            className="w-4 h-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
+                            className="w-4 h-4 rounded border-slate-300 text-[#233F8C] focus:ring-[#233F8C] cursor-pointer"
                           />
                         </td>
 
@@ -562,7 +562,7 @@ export default function AdminBlogsPage() {
                         </td>
 
                         <td className="py-4 px-6">
-                          <span className="inline-block px-2.5 py-1 rounded-lg bg-blue-50 text-blue-700 text-[11px] font-extrabold border border-blue-100">
+                          <span className="inline-block px-2.5 py-1 rounded-lg bg-[#233F8C]/10 text-[#233F8C] text-[11px] font-extrabold border border-[#233F8C]/20">
                             {blog.category}
                           </span>
                         </td>
@@ -669,7 +669,7 @@ export default function AdminBlogsPage() {
                       }));
                     }}
                     placeholder="e.g. Understanding Early Signs of Autism in Toddlers"
-                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-bold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-bold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                   />
                 </div>
 
@@ -683,7 +683,7 @@ export default function AdminBlogsPage() {
                     value={formData.slug}
                     onChange={(e) => setFormData((prev) => ({ ...prev, slug: e.target.value }))}
                     placeholder="e.g. early-signs-of-autism"
-                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-mono text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-mono text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                   />
                 </div>
               </div>
@@ -697,7 +697,7 @@ export default function AdminBlogsPage() {
                   <select
                     value={formData.category}
                     onChange={(e) => setFormData((prev) => ({ ...prev, category: e.target.value }))}
-                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 cursor-pointer"
+                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] cursor-pointer"
                   >
                     {CATEGORIES.filter((c) => c !== "ALL").map((c) => (
                       <option key={c} value={c}>
@@ -716,7 +716,7 @@ export default function AdminBlogsPage() {
                     value={formData.author}
                     onChange={(e) => setFormData((prev) => ({ ...prev, author: e.target.value }))}
                     placeholder="e.g. Jesenia Duran, RBA"
-                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                   />
                 </div>
 
@@ -729,7 +729,7 @@ export default function AdminBlogsPage() {
                     onChange={(e) =>
                       setFormData((prev) => ({ ...prev, status: e.target.value as BlogStatusType }))
                     }
-                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 cursor-pointer"
+                    className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-semibold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] cursor-pointer"
                   >
                     <option value="PUBLISHED">PUBLISHED (Live)</option>
                     <option value="DRAFT">DRAFT</option>
@@ -755,7 +755,7 @@ export default function AdminBlogsPage() {
                   value={formData.excerpt}
                   onChange={(e) => setFormData((prev) => ({ ...prev, excerpt: e.target.value }))}
                   placeholder="Brief lead summary / highlight quote of the article (e.g. key takeaway)..."
-                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-normal text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                  className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-normal text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                 />
               </div>
 
@@ -784,7 +784,7 @@ export default function AdminBlogsPage() {
                   className="w-full px-5 py-3.5 flex items-center justify-between hover:bg-slate-100/70 transition-colors cursor-pointer text-left"
                 >
                   <div className="flex items-center gap-2">
-                    <Sparkles className="w-4 h-4 text-blue-600" />
+                    <Sparkles className="w-4 h-4 text-[#233F8C]" />
                     <span className="font-extrabold text-xs text-slate-800 tracking-tight">
                       Advanced SEO & Meta Tags Configuration
                     </span>
@@ -810,7 +810,7 @@ export default function AdminBlogsPage() {
                           setFormData((prev) => ({ ...prev, metaTitle: e.target.value }))
                         }
                         placeholder="Custom title tag for search engines"
-                        className="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                        className="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                       />
                     </div>
 
@@ -826,7 +826,7 @@ export default function AdminBlogsPage() {
                           setFormData((prev) => ({ ...prev, metaDescription: e.target.value }))
                         }
                         placeholder="Snippet describing article in Google search results..."
-                        className="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                        className="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                       />
                     </div>
 
@@ -843,7 +843,7 @@ export default function AdminBlogsPage() {
                             setFormData((prev) => ({ ...prev, metaKeywords: e.target.value }))
                           }
                           placeholder="e.g. aba therapy, autism clinic ontario, oap funding"
-                          className="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                          className="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                         />
                       </div>
 
@@ -858,7 +858,7 @@ export default function AdminBlogsPage() {
                             setFormData((prev) => ({ ...prev, ogImage: e.target.value }))
                           }
                           placeholder="WhatsApp / Facebook Share Image URL"
-                          className="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                          className="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-xl font-medium text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                         />
                       </div>
                     </div>
@@ -880,8 +880,9 @@ export default function AdminBlogsPage() {
                 <div className="flex items-center gap-3">
                   <button
                     type="button"
+                    disabled={isSubmitting}
                     onClick={() => setModalMode(null)}
-                    className="px-5 py-2.5 rounded-2xl border border-slate-200 text-slate-600 text-xs font-bold hover:bg-slate-50 transition-colors"
+                    className="px-5 py-2.5 rounded-2xl border border-slate-200 text-slate-600 text-xs font-bold hover:bg-slate-50 transition-all active:scale-95 disabled:opacity-50 cursor-pointer"
                   >
                     Cancel
                   </button>
@@ -889,7 +890,7 @@ export default function AdminBlogsPage() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="inline-flex items-center gap-2 px-6 py-2.5 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-black uppercase tracking-wider shadow-lg shadow-blue-600/25 transition-all disabled:opacity-50 cursor-pointer"
+                    className="inline-flex items-center gap-2 px-6 py-2.5 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white text-xs font-black uppercase tracking-wider shadow-lg shadow-[#233F8C]/25 transition-all active:scale-95 disabled:opacity-70 disabled:cursor-wait cursor-pointer"
                   >
                     {isSubmitting ? (
                       <>
