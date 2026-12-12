@@ -96,11 +96,11 @@ export default function ClinicalPillars({ initialPillars }: { initialPillars?: P
   };
 
   return (
-    <section className="py-20 md:py-28 bg-slate-50 relative border-t border-slate-200/80 overflow-hidden">
+    <section className="py-10 md:py-14 bg-slate-50 relative border-t border-slate-200/80 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <ScrollReveal direction="up">
-          <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
+          <div className="text-center max-w-3xl mx-auto space-y-4 mb-8 md:mb-10">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#233F8C]/10 text-[#233F8C] border border-[#233F8C]/25 text-xs font-black tracking-wide shadow-xs">
               <span>CLINICAL EXCELLENCE</span>
             </div>

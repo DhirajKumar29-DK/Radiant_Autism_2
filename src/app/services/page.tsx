@@ -48,7 +48,7 @@ export default async function ServicesPage() {
   const bgImage = hero?.backgroundImage?.trim() || null;
 
   return (
-    <div className="space-y-0 pb-16">
+    <div className="space-y-0 pb-8">
       {/* 1. Premium Photo Hero Banner (Rendered only if configured in Admin) */}
       {sections.hero !== false && hero && (
         <section className="relative min-h-[320px] sm:min-h-[360px] md:min-h-[400px] py-12 flex items-center bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white overflow-hidden select-none">
@@ -82,7 +82,7 @@ export default async function ServicesPage() {
 
       {/* 3. Bottom Consultation & Assessment CTA Banner */}
       {sections.ctaBanner !== false && (
-        <section className="mt-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section className="mt-8 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="rounded-3xl p-8 sm:p-12 bg-gradient-to-r from-blue-900 via-indigo-900 to-slate-900 text-white shadow-xl flex flex-col md:flex-row items-center justify-between gap-6 border border-blue-800/40">
             <div className="space-y-2 text-center md:text-left">
               <span className="inline-block text-xs font-black uppercase tracking-wider text-white bg-[#233F8C] px-3 py-1 rounded-full border border-white/25">

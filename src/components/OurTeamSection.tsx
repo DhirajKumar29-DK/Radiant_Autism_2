@@ -117,14 +117,14 @@ export default function OurTeamSection({ initialMembers }: { initialMembers?: Te
   };
 
   return (
-    <section className="py-20 md:py-28 bg-slate-900 text-white relative overflow-hidden border-t border-slate-800 select-none">
+    <section className="py-10 md:py-14 bg-slate-900 text-white relative overflow-hidden border-t border-slate-800 select-none">
       {/* Background Ambient Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <ScrollReveal direction="up">
-          <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
+          <div className="text-center max-w-3xl mx-auto space-y-4 mb-8 md:mb-10">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#233F8C] text-white border border-white/25 text-xs font-black tracking-wide shadow-lg">
               <Award className="w-4 h-4 text-white/90" />
               <span>Clinical Leadership & Staff</span>

@@ -55,11 +55,11 @@ export default function OurApproachProcess() {
   ];
 
   return (
-    <section className="py-20 md:py-28 bg-white text-slate-900 relative border-y border-slate-200/80 overflow-hidden">
+    <section className="py-10 md:py-14 bg-white text-slate-900 relative border-y border-slate-200/80 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <ScrollReveal direction="up">
-          <div className="text-center max-w-2xl mx-auto mb-16 md:mb-20">
+          <div className="text-center max-w-2xl mx-auto mb-8 md:mb-10">
             <h2 className="text-xl sm:text-2xl font-black text-slate-900 tracking-widest uppercase">
               OUR APPROACH
             </h2>

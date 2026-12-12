@@ -257,7 +257,7 @@ export default function ContactForm() {
   };
 
   return (
-    <section className="py-16 md:py-24 bg-white relative overflow-hidden select-none border-t border-slate-200/80" id="inquiry-form">
+    <section className="py-10 md:py-14 bg-white relative overflow-hidden select-none border-t border-slate-200/80" id="inquiry-form">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left Column: Contact Cards & Info */}

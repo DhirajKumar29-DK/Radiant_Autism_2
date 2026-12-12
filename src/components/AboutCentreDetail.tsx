@@ -109,8 +109,8 @@ export default function AboutCentreDetail({ initialData }: { initialData?: Parti
   }, []);
 
   return (
-    <section className="py-20 md:py-28 bg-white relative overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24 relative z-10">
+    <section className="py-10 md:py-14 bg-white relative overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 md:space-y-16 relative z-10">
         {/* Row 1: Image Left + Text Right (Overview & Mission) */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-6">

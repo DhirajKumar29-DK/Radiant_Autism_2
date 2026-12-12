@@ -42,7 +42,7 @@ export default async function ContactPage() {
   const bgImage = hero?.backgroundImage?.trim() || null;
 
   return (
-    <div className="space-y-0 pb-16">
+    <div className="space-y-0 pb-8">
       {/* 1. Premium Photo Hero Banner (Rendered only if configured in Admin) */}
       {sections.hero !== false && hero && (
         <section className="relative min-h-[320px] sm:min-h-[360px] md:min-h-[400px] py-12 flex items-center bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white overflow-hidden select-none">
@@ -80,7 +80,7 @@ export default async function ContactPage() {
 
       {/* 3. Compact Location & Hours Card */}
       {sections.hoursCard !== false && (
-        <section className="py-10 bg-white border-t border-slate-200">
+        <section className="py-8 bg-white border-t border-slate-200">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="bg-slate-900 text-white rounded-2xl p-6 sm:p-8 shadow-lg border border-slate-800 grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-slate-800">
               <div className="space-y-3 pb-6 md:pb-0 md:pr-8">

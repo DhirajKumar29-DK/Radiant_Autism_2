@@ -869,7 +869,7 @@ export default function AdminServicesPage() {
         <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-slate-950/70 backdrop-blur-xs animate-in fade-in duration-200">
           <div className="bg-white rounded-3xl shadow-2xl max-w-4xl w-full max-h-[92vh] overflow-hidden flex flex-col border border-slate-100">
             {/* Modal Top Header */}
-            <div className="px-6 py-4 border-b border-slate-100 flex items-center justify-between bg-slate-50/75">
+            <div className="px-6 py-4 border-b border-slate-100 flex items-center justify-between bg-slate-50/75 shrink-0">
               <div>
                 <h3 className="text-lg font-black text-slate-900 tracking-tight flex items-center gap-2">
                   <Brain className="w-5 h-5 text-[#233F8C]" />
@@ -958,8 +958,9 @@ export default function AdminServicesPage() {
             </div>
 
             {/* Modal Body Form */}
-            <form onSubmit={handleSubmit} autoComplete="off" className="flex-1 overflow-y-auto p-6 space-y-6">
-              {/* TAB 1: BASIC & HERO INFO */}
+            <form onSubmit={handleSubmit} autoComplete="off" className="flex-1 flex flex-col min-h-0 overflow-hidden">
+              <div className="flex-1 overflow-y-auto p-6 space-y-6">
+                {/* TAB 1: BASIC & HERO INFO */}
               {activeTab === "general" && (
                 <div className="space-y-4 animate-in fade-in duration-150">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -1496,14 +1497,16 @@ export default function AdminServicesPage() {
                   </div>
                 </div>
               )}
+              </div>
 
-              {/* Modal Bottom Footer Bar (Back / Next Step Wizard Navigation) */}
-              <div className="pt-4 border-t border-slate-200 flex items-center justify-between sticky bottom-0 bg-white z-10 shrink-0">
+              {/* Modal Bottom Footer Bar (Fixed outside scrollable body - no overlap underneath) */}
+              <div className="px-6 py-4 border-t border-slate-200 flex items-center justify-between bg-slate-50/90 shrink-0">
                 <div className="flex items-center gap-3">
                   <button
                     type="button"
+                    disabled={isSubmitting}
                     onClick={() => setModalMode(null)}
-                    className="px-4 py-2.5 rounded-xl border border-slate-200 text-slate-600 text-xs font-bold hover:bg-slate-50 transition-colors cursor-pointer"
+                    className="px-4 py-2.5 rounded-xl border border-slate-200 bg-white text-slate-600 text-xs font-bold hover:bg-slate-100 transition-all active:scale-95 disabled:opacity-50 cursor-pointer"
                   >
                     Cancel
                   </button>

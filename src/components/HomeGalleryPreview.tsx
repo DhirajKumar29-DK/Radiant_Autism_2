@@ -81,12 +81,12 @@ export default function HomeGalleryPreview() {
   }, [selectedIndex, handlePrev, handleNext]);
 
   return (
-    <section className="py-20 md:py-28 bg-[#05447F] text-white relative overflow-hidden border-t border-[#043666]">
+    <section className="py-10 md:py-14 bg-[#05447F] text-white relative overflow-hidden border-t border-[#043666]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
         {/* Section Header */}
         <ScrollReveal direction="up">
-          <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
+          <div className="text-center max-w-3xl mx-auto space-y-4 mb-8 md:mb-10">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#233F8C] text-white border border-white/25 text-xs font-black tracking-wide shadow-lg">
               <Camera className="w-4 h-4 text-white/90" />
               <span>Facility Showcase</span>

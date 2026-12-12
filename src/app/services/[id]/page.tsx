@@ -214,9 +214,8 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                       <span>{service.badge}</span>
                     </div>
                   )}
-                  <div className="absolute bottom-6 left-6 right-6 text-white space-y-1">
-                    <span className="text-xs font-black uppercase tracking-wider text-blue-300">Radiant Clinical Center</span>
-                    <p className="text-sm font-bold text-slate-100">Certified 1:1 Clinical Excellence & Compassionate Care</p>
+                  <div className="absolute bottom-5 left-6 right-6 text-white">
+                    <span className="text-sm sm:text-base font-black uppercase tracking-wider text-white drop-shadow-xs">Radiant Autism Center</span>
                   </div>
                 </div>
               </ScrollReveal>
@@ -226,7 +225,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
       </section>
 
       {/* 3. Detailed Overview & Who Needs This */}
-      <section className="py-12 md:py-16 bg-white relative overflow-hidden">
+      <section className="py-8 md:py-12 bg-white relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
             {/* Left: Multi-paragraph clinical overview */}
@@ -241,9 +240,9 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
               </ScrollReveal>
 
               <ScrollReveal direction="up" delay={100}>
-                <div className="space-y-5 text-slate-700 text-base leading-relaxed">
+                <div className="space-y-5 text-slate-800 text-base sm:text-[17px] font-medium leading-[1.7]">
                   {service.overviewParagraphs.map((para, idx) => (
-                    <p key={idx} className="first-of-type:text-lg first-of-type:font-semibold first-of-type:text-slate-900 leading-relaxed">
+                    <p key={idx} className="leading-[1.7]">
                       {para}
                     </p>
                   ))}
@@ -258,15 +257,14 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                       {service.overviewHighlightsTitle || "Core Program Highlights"}
                     </h3>
                     <div
-                      className={`grid grid-cols-1 ${
-                        service.features.length === 1
-                          ? "sm:grid-cols-1 max-w-sm"
-                          : service.features.length === 2
+                      className={`grid grid-cols-1 ${service.features.length === 1
+                        ? "sm:grid-cols-1 max-w-sm"
+                        : service.features.length === 2
                           ? "sm:grid-cols-2"
                           : service.features.length >= 4
-                          ? "sm:grid-cols-2 lg:grid-cols-4"
-                          : "sm:grid-cols-3"
-                      } gap-3`}
+                            ? "sm:grid-cols-2 lg:grid-cols-4"
+                            : "sm:grid-cols-3"
+                        } gap-3`}
                     >
                       {service.features.map((feat, fIdx) => (
                         <div key={fIdx} className="bg-[#233F8C]/5 border border-[#233F8C]/20 rounded-2xl p-4 text-center shadow-2xs hover:border-[#233F8C]/50 hover:shadow-xs transition-all">
@@ -322,7 +320,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
       </section>
 
       {/* 4. 4-Step Clinical Process */}
-      <section className="py-12 md:py-16 bg-gradient-to-b from-white via-blue-50/25 to-white border-t border-slate-200/80 relative overflow-hidden">
+      <section className="py-8 md:py-12 bg-gradient-to-b from-white via-blue-50/25 to-white border-t border-slate-200/80 relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <ScrollReveal direction="up">
             <SectionHeading
@@ -333,7 +331,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
             />
           </ScrollReveal>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
             {service.clinicalProcess.map((proc, idx) => (
               <ScrollReveal key={idx} delay={idx * 120} direction="up">
                 <div className="bg-white rounded-3xl p-7 border-2 border-[#233F8C]/20 shadow-xs hover:shadow-xl hover:shadow-[#233F8C]/10 hover:border-[#233F8C] transition-all duration-300 flex flex-col justify-between h-full relative group">
@@ -349,7 +347,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                     <h3 className="text-base font-black text-slate-900 leading-snug group-hover:text-[#233F8C] transition-colors">
                       {proc.title}
                     </h3>
-                    <p className="text-slate-600 text-xs leading-relaxed">
+                    <p className="text-slate-700 text-[13px] font-medium leading-relaxed">
                       {proc.description}
                     </p>
                   </div>
@@ -361,12 +359,12 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
       </section>
 
       {/* 5. Bottom Call-To-Action Banner */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 my-14">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 my-8 md:my-10">
         <ScrollReveal direction="up">
           <div className="bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 rounded-3xl p-8 sm:p-12 text-white relative overflow-hidden shadow-2xl border border-blue-900/40">
             <div className="absolute top-0 right-0 -mr-16 -mt-16 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl pointer-events-none" />
             <div className="absolute bottom-0 left-0 -ml-16 -mb-16 w-80 h-80 bg-teal-500/15 rounded-full blur-3xl pointer-events-none" />
-            
+
             <div className="relative z-10 max-w-3xl space-y-6">
               <span className="px-3.5 py-1 rounded-full text-xs font-extrabold bg-[#233F8C] text-white border border-white/25 uppercase tracking-wider shadow-sm">
                 Start Your Child's Journey
@@ -393,7 +391,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
       </section>
 
       {/* 6. Other Related Services */}
-      <section className="py-12 md:py-16 bg-gradient-to-b from-slate-50/80 to-slate-100/50 border-t border-slate-200/80">
+      <section className="py-8 md:py-12 bg-gradient-to-b from-slate-50/80 to-slate-100/50 border-t border-slate-200/80">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between mb-8">
             <div>

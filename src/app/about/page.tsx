@@ -100,7 +100,7 @@ export default async function AboutPage() {
   const bgImage = hero?.backgroundImage?.trim() || null;
 
   return (
-    <div className="space-y-0 pb-16">
+    <div className="space-y-0 pb-8">
       {/* 1. Premium Photo Hero Banner (Rendered only if configured in Admin) */}
       {sections.hero !== false && hero && (
         <section className="relative min-h-[320px] sm:min-h-[360px] md:min-h-[400px] py-12 flex items-center bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white overflow-hidden select-none">

@@ -77,7 +77,7 @@ export default function CareApproachSection() {
   ];
 
   return (
-    <section className="py-20 md:py-28 bg-white text-slate-900 relative border-y border-slate-200/80 overflow-hidden">
+    <section className="py-10 md:py-14 bg-white text-slate-900 relative border-y border-slate-200/80 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
         {/* Header Section */}
@@ -103,7 +103,7 @@ export default function CareApproachSection() {
         </ScrollReveal>
 
         {/* 8 Feature Glass Cards Grid (4 Columns x 2 Rows with Staggered Scroll Reveal) */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-16 max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-8 md:mt-10 max-w-7xl mx-auto">
           {pillars.map((pillar, idx) => {
             const Icon = pillar.icon;
             return (
@@ -125,7 +125,7 @@ export default function CareApproachSection() {
                     </h4>
 
                     {/* Description */}
-                    <p className="text-slate-600 text-xs font-semibold leading-relaxed">
+                    <p className="text-slate-600 text-[13px] font-semibold leading-relaxed">
                       {pillar.desc}
                     </p>
                   </div>
@@ -143,7 +143,7 @@ export default function CareApproachSection() {
 
         {/* Bottom Action Button */}
         <ScrollReveal direction="up" delay={200}>
-          <div className="text-center mt-16">
+          <div className="text-center mt-10">
             <Link
               href="/contact"
               className="inline-flex items-center gap-2.5 px-9 py-4 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-black text-xs sm:text-sm tracking-wider shadow-lg shadow-[#233F8C]/25 hover:shadow-xl hover:shadow-[#233F8C]/40 transition-all transform hover:-translate-y-0.5 group"

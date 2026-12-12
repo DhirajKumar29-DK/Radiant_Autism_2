@@ -183,7 +183,7 @@ export default function GalleryClient({
   }, [selectedIndex, handlePrev, handleNext]);
 
   return (
-    <div className="space-y-0 pb-16">
+    <div className="space-y-0 pb-8">
       {/* 1. Premium Photo Hero Banner (Rendered only if configured in Admin) */}
       {sections.hero !== false && heroData && (
         <section className="relative min-h-[320px] sm:min-h-[360px] md:min-h-[400px] py-12 flex items-center bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white overflow-hidden select-none">
@@ -213,7 +213,7 @@ export default function GalleryClient({
       )}
 
       {/* Filter Tabs & Clean Image Gallery Grid */}
-      <section className="py-16 bg-white relative overflow-hidden">
+      <section className="py-10 md:py-12 bg-white relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           {/* Section Heading */}
           <ScrollReveal direction="up">
@@ -228,7 +228,7 @@ export default function GalleryClient({
           {/* 2. Category Filter Buttons */}
           {sections.categoryFilter !== false && (
             <ScrollReveal direction="up" delay={100}>
-              <div className="flex flex-wrap justify-center gap-2.5 mb-12">
+              <div className="flex flex-wrap justify-center gap-2.5 mb-8">
                 {categories.map((cat) => (
                   <button
                     key={cat}
@@ -279,7 +279,7 @@ export default function GalleryClient({
           {/* 4. CTA at Bottom of Gallery */}
           {sections.ctaBanner !== false && (
             <ScrollReveal direction="up" delay={200}>
-              <div className="mt-16 text-center bg-slate-900 rounded-3xl p-8 sm:p-12 text-white shadow-2xl max-w-4xl mx-auto space-y-4 border border-slate-800 relative overflow-hidden">
+              <div className="mt-10 text-center bg-slate-900 rounded-3xl p-8 sm:p-10 text-white shadow-2xl max-w-4xl mx-auto space-y-4 border border-slate-800 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-64 h-64 bg-blue-600/10 rounded-full blur-3xl pointer-events-none" />
                 <h3 className="text-2xl sm:text-3xl font-black leading-snug">
                   Would You Like To Visit Our Center In Person?

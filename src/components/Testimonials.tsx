@@ -84,7 +84,7 @@ export default function Testimonials() {
   }, []);
 
   return (
-    <section className="py-16 md:py-28 bg-slate-50 relative overflow-clip">
+    <section className="py-10 md:py-14 bg-slate-50 relative overflow-clip">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start relative">
           {/* Left Column: Sticky Header & Rating Summary Box */}

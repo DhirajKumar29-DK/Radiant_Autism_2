@@ -188,7 +188,7 @@ export default function ServicesGrid({
   const colsForDelay = isFourLayout ? 4 : 3;
 
   return (
-    <section className="py-16 md:py-22 bg-[#E9F3E6] relative overflow-hidden">
+    <section className="py-10 md:py-14 bg-[#E9F3E6] relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
         <ScrollReveal direction="up">
@@ -201,11 +201,9 @@ export default function ServicesGrid({
         </ScrollReveal>
 
         {/* Smart Responsive Cards Grid: 1x4 when 4 cards, 3-per-row centered when 3 or 5+ cards */}
-        <div className="flex flex-wrap justify-center items-stretch gap-5 lg:gap-6 pt-10">
+        <div className="flex flex-wrap justify-center items-stretch gap-5 lg:gap-6 pt-7">
           {displayedServices.map((svc, idx) => {
             const Icon = svc.icon;
-            // On homepage, clicking the card directs to /services. On /services, it directs to /services/[id]
-            const cardUrl = homeMode ? "/services" : `/services/${svc.id}`;
             const detailUrl = `/services/${svc.id}`;
 
             return (
@@ -218,7 +216,7 @@ export default function ServicesGrid({
                 <div className="w-full flex-1 bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-sm hover:shadow-xl hover:shadow-[#233F8C]/10 hover:border-[#233F8C] hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                   <div>
                     {/* Clickable Image Frame */}
-                    <Link href={cardUrl} className="block relative aspect-16/10 w-full overflow-hidden bg-slate-100 group/img">
+                    <Link href={detailUrl} className="block relative aspect-16/10 w-full overflow-hidden bg-slate-100 group/img">
                       <img
                         src={svc.image}
                         alt={svc.imgAlt}
@@ -238,14 +236,14 @@ export default function ServicesGrid({
                     <div className="p-4 sm:p-5 space-y-3">
                       {/* Icon + Title */}
                       <div className="flex items-start gap-2.5">
-                        <Link href={cardUrl} className="shrink-0">
+                        <Link href={detailUrl} className="shrink-0">
                           <div
                             className={`w-9 h-9 rounded-xl ${svc.iconBg} text-white flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform duration-300`}
                           >
                             <Icon className="w-4.5 h-4.5 stroke-[2.25]" />
                           </div>
                         </Link>
-                        <Link href={cardUrl} className="group-hover:text-[#233F8C] transition-colors min-w-0">
+                        <Link href={detailUrl} className="group-hover:text-[#233F8C] transition-colors min-w-0">
                           <h3 className="text-base sm:text-lg font-black text-slate-900 group-hover:text-[#233F8C] transition-colors leading-snug">
                             {svc.title}
                           </h3>
@@ -271,33 +269,23 @@ export default function ServicesGrid({
 
                   {/* Actions */}
                   <div className="px-4 pb-4 sm:px-5 sm:pb-5 pt-2">
-                    {homeMode ? (
+                    <div className={`grid grid-cols-1 ${isFourLayout ? "" : "sm:grid-cols-2"} gap-2`}>
                       <Link
-                        href="/services"
-                        className="w-full py-2.5 px-4 rounded-xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-xs tracking-wide transition-all duration-300 flex items-center justify-center gap-2 shadow-sm shadow-[#233F8C]/20 hover:shadow-md hover:shadow-[#233F8C]/30 transform hover:-translate-y-0.5 text-center group/btn"
+                        href={`/contact?service=${encodeURIComponent(svc.title)}`}
+                        className="py-2.5 px-3 rounded-xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-xs tracking-wide transition-all duration-300 flex items-center justify-center gap-1.5 shadow-sm shadow-[#233F8C]/20 text-center"
                       >
-                        <span>Explore In Services</span>
-                        <ArrowRight className="w-3.5 h-3.5 group-hover/btn:translate-x-1 transition-transform" />
+                        <Calendar className="w-3.5 h-3.5 shrink-0" />
+                        <span>Book Appointment</span>
                       </Link>
-                    ) : (
-                      <div className={`grid grid-cols-1 ${isFourLayout ? "" : "sm:grid-cols-2"} gap-2`}>
-                        <Link
-                          href={`/contact?service=${encodeURIComponent(svc.title)}`}
-                          className="py-2.5 px-3 rounded-xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-xs tracking-wide transition-all duration-300 flex items-center justify-center gap-1.5 shadow-sm shadow-[#233F8C]/20 text-center"
-                        >
-                          <Calendar className="w-3.5 h-3.5 shrink-0" />
-                          <span>Book Appointment</span>
-                        </Link>
 
-                        <Link
-                          href={detailUrl}
-                          className="py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-[#233F8C]/10 text-slate-800 hover:text-[#233F8C] border border-slate-200 hover:border-[#233F8C]/40 font-extrabold text-xs tracking-wide transition-all duration-300 flex items-center justify-center gap-1.5 text-center group/btn"
-                        >
-                          <span>View Details</span>
-                          <ArrowRight className="w-3.5 h-3.5 shrink-0 group-hover/btn:translate-x-1 transition-transform" />
-                        </Link>
-                      </div>
-                    )}
+                      <Link
+                        href={detailUrl}
+                        className="py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-[#233F8C]/10 text-slate-800 hover:text-[#233F8C] border border-slate-200 hover:border-[#233F8C]/40 font-extrabold text-xs tracking-wide transition-all duration-300 flex items-center justify-center gap-1.5 text-center group/btn"
+                      >
+                        <span>View Details</span>
+                        <ArrowRight className="w-3.5 h-3.5 shrink-0 group-hover/btn:translate-x-1 transition-transform" />
+                      </Link>
+                    </div>
                   </div>
                 </div>
               </ScrollReveal>
@@ -307,7 +295,7 @@ export default function ServicesGrid({
 
         {/* View All / Explore Services Button on Homepage */}
         {homeMode && (
-          <div className="text-center pt-10">
+          <div className="text-center pt-8">
             <Link
               href="/services"
               className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-xs uppercase tracking-wider shadow-lg shadow-[#233F8C]/25 hover:shadow-xl transition-all group"
