@@ -5,50 +5,12 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X, PhoneCall, ChevronRight, Phone, Mail } from "lucide-react";
 import DirectEmailLink from "@/components/common/DirectEmailLink";
+import SocialIcons from "@/components/common/SocialIcons";
 
 interface NavLink {
   name: string;
   path: string;
 }
-
-const TOP_SOCIAL_LINKS = [
-  {
-    label: "Facebook",
-    href: "https://facebook.com/radiantautism",
-    bgClass: "bg-[#1877F2] ring-1 ring-white/30",
-    icon: (
-      <svg className="w-3 h-3 text-white" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z" />
-      </svg>
-    ),
-  },
-  {
-    label: "Instagram",
-    href: "https://instagram.com/radiantautism",
-    bgClass: "bg-[linear-gradient(45deg,#ff9a3c_0%,#fd3a69_50%,#a832db_100%)] ring-1 ring-white/25",
-    icon: (
-      <svg className="w-3 h-3 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <rect width="18" height="18" x="3" y="3" rx="5" ry="5" />
-        <circle cx="12" cy="12" r="4" />
-        <circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none" />
-      </svg>
-    ),
-  },
-  {
-    label: "YouTube",
-    href: "https://youtube.com/@radiantautism",
-    bgClass: "bg-[#FF0000] ring-1 ring-white/25",
-    icon: (
-      <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" aria-hidden="true">
-        <path
-          fill="#ffffff"
-          d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46A2.75 2.75 0 0 0 2.42 7.2 28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81z"
-        />
-        <polygon fill="#FF0000" points="10,15.2 15.5,12 10,8.8" />
-      </svg>
-    ),
-  },
-];
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -122,21 +84,7 @@ export default function Navbar() {
           </div>
 
           {/* Social Icons: Facebook, Instagram, YouTube */}
-          <div className="flex items-center gap-2">
-            {TOP_SOCIAL_LINKS.map((social) => (
-              <a
-                key={social.label}
-                href={social.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={social.label}
-                title={social.label}
-                className={`w-[22px] h-[22px] rounded-full flex items-center justify-center shadow-xs transition-transform duration-200 hover:scale-110 ${social.bgClass}`}
-              >
-                {social.icon}
-              </a>
-            ))}
-          </div>
+          <SocialIcons size="sm" />
         </div>
       </div>
 

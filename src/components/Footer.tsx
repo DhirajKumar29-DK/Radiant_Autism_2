@@ -12,6 +12,7 @@ import {
   Code2,
 } from "lucide-react";
 import DirectEmailLink from "@/components/common/DirectEmailLink";
+import SocialIcons from "@/components/common/SocialIcons";
 
 export default function Footer() {
   const quickLinks = [
@@ -60,7 +61,7 @@ export default function Footer() {
         </svg>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          {/* 4-Column Content Layout (No Map, No Top Contact Strip, No Social Icons) */}
+          {/* 4-Column Content Layout */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/15">
             {/* Col 1: Logo & Overview */}
             <div className="space-y-4">
@@ -77,11 +78,12 @@ export default function Footer() {
               <p className="text-slate-200/90 text-sm leading-relaxed">
                 Empowering children with autism and determination through compassionate, evidence-based ABA, speech, and occupational therapy supervised by Registered Behaviour Analysts (RBA, Ontario).
               </p>
-              <div className="pt-1 flex items-center gap-2">
+              <div className="pt-1 flex flex-wrap items-center gap-3">
                 <span className="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-400/35 flex items-center gap-1.5">
                   <ShieldCheck className="w-3.5 h-3.5" />
                   OAP Covered Services
                 </span>
+                <SocialIcons size="md" />
               </div>
             </div>
 

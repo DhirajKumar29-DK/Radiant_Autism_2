@@ -215,7 +215,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                     </div>
                   )}
                   <div className="absolute bottom-5 left-6 right-6 text-white">
-                    <span className="text-sm sm:text-base font-black uppercase tracking-wider text-white drop-shadow-xs">Radiant Autism Center</span>
+                    <span className="text-xs font-extrabold uppercase tracking-wider text-white/95 drop-shadow-xs">Radiant Autism Center</span>
                   </div>
                 </div>
               </ScrollReveal>
