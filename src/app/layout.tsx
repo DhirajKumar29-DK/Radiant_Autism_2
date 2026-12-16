@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import AppShell from "@/components/layout/AppShell";
 import JsonLd from "@/components/JsonLd";
+import { getSiteNavigationRecord } from "@/lib/page-visibility";
 
 const plusJakarta = localFont({
   src: "./fonts/PlusJakartaSans-Variable.woff2",
@@ -87,18 +88,37 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  let initialNavLinks: { name: string; path: string }[] | undefined;
+
+  try {
+    const navRecord = await getSiteNavigationRecord();
+    if (navRecord?.navItemsJson) {
+      const parsed = JSON.parse(navRecord.navItemsJson);
+      if (Array.isArray(parsed)) {
+        initialNavLinks = parsed
+          .filter((item: any) => item.isVisible !== false && (item.path || item.href))
+          .map((item: any) => ({
+            name: String(item.name || item.label || "Link"),
+            path: String(item.path || item.href || "/"),
+          }));
+      }
+    }
+  } catch {
+    // Fallback handled inside Navbar
+  }
+
   return (
     <html lang="en" className={plusJakarta.variable}>
       <head>
         <JsonLd />
       </head>
       <body className="font-sans bg-slate-50 text-slate-900 antialiased selection:bg-sky-500 selection:text-white min-h-screen flex flex-col">
-        <AppShell>{children}</AppShell>
+        <AppShell initialNavLinks={initialNavLinks}>{children}</AppShell>
       </body>
     </html>
   );

@@ -5,7 +5,18 @@ import { usePathname } from "next/navigation";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
-export default function AppShell({ children }: { children: React.ReactNode }) {
+interface NavLink {
+  name: string;
+  path: string;
+}
+
+export default function AppShell({
+  children,
+  initialNavLinks,
+}: {
+  children: React.ReactNode;
+  initialNavLinks?: NavLink[];
+}) {
   const pathname = usePathname();
 
   // If navigating to Admin panel routes or Login auth page, hide public Navbar and Footer
@@ -26,7 +37,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
 
   return (
     <>
-      <Navbar />
+      <Navbar initialNavLinks={initialNavLinks} />
       <main className="flex-1">{children}</main>
       <Footer />
     </>

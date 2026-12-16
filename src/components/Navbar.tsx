@@ -12,7 +12,7 @@ interface NavLink {
   path: string;
 }
 
-export default function Navbar() {
+export default function Navbar({ initialNavLinks }: { initialNavLinks?: NavLink[] }) {
   const [isOpen, setIsOpen] = useState(false);
   const pathname = usePathname();
 
@@ -20,12 +20,10 @@ export default function Navbar() {
     { name: "Home", path: "/" },
     { name: "About Us", path: "/about" },
     { name: "Services", path: "/services" },
-    { name: "Gallery", path: "/gallery" },
-    { name: "Articles", path: "/blogs" },
     { name: "Contact Us", path: "/contact" },
   ];
 
-  const [navLinks, setNavLinks] = useState<NavLink[]>(defaultNavLinks);
+  const [navLinks, setNavLinks] = useState<NavLink[]>(initialNavLinks || defaultNavLinks);
 
   useEffect(() => {
     window.scrollTo({ top: 0, left: 0, behavior: "instant" as ScrollBehavior });
