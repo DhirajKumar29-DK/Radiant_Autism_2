@@ -229,7 +229,7 @@ export default function AdminNavigationPage() {
   ).length;
 
   return (
-    <div className="space-y-6 select-none max-w-7xl mx-auto">
+    <div className="space-y-6 select-none max-w-7xl mx-auto w-full">
       {/* Header Banner */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200/90 pb-5">
         <div>

@@ -14,12 +14,14 @@ export async function GET(request: NextRequest) {
       newAppointments,
       totalServices,
       totalTeam,
+      uniqueVisitors,
       recentAppointments,
     ] = await Promise.all([
       prisma.appointment.count(),
       prisma.appointment.count({ where: { status: "NEW" } }),
       prisma.service.count({ where: { isActive: true } }),
       prisma.teamMember.count({ where: { isActive: true } }),
+      prisma.siteVisitor.count(),
       prisma.appointment.findMany({
         take: 5,
         orderBy: { updatedAt: "desc" },
@@ -33,6 +35,7 @@ export async function GET(request: NextRequest) {
         newAppointments,
         totalServices,
         totalTeam,
+        uniqueVisitors,
       },
       recentAppointments,
     });

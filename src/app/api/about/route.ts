@@ -35,7 +35,10 @@ export async function GET() {
       });
     }
 
-    return NextResponse.json({ success: true, about });
+    return NextResponse.json(
+      { success: true, about },
+      { headers: { "Cache-Control": "public, s-maxage=60, stale-while-revalidate=300" } }
+    );
   } catch (error: unknown) {
     console.error("Error fetching about section:", error);
     const message = error instanceof Error ? error.message : "Internal Server Error";

@@ -10,7 +10,10 @@ export async function GET() {
       },
       orderBy: [{ updatedAt: "desc" }, { createdAt: "desc" }],
     });
-    return NextResponse.json({ success: true, testimonials });
+    return NextResponse.json(
+      { success: true, testimonials },
+      { headers: { "Cache-Control": "public, s-maxage=60, stale-while-revalidate=300" } }
+    );
   } catch (error) {
     console.error("Error fetching testimonials:", error);
     return NextResponse.json(

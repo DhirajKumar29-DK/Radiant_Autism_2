@@ -16,6 +16,7 @@ import {
   Phone,
   Mail,
   Star,
+  Eye,
 } from "lucide-react";
 
 interface Appointment {
@@ -37,6 +38,7 @@ export default function AdminDashboardPage() {
     newAppointments: 0,
     totalServices: 4,
     totalTeam: 4,
+    uniqueVisitors: 0,
   });
   const [recentAppointments, setRecentAppointments] = useState<Appointment[]>([]);
   const [isLoading, setIsLoading] = useState(true);
@@ -84,7 +86,7 @@ export default function AdminDashboardPage() {
   }
 
   return (
-    <div className="space-y-8 max-w-7xl mx-auto">
+    <div className="space-y-8 max-w-7xl mx-auto w-full">
       {/* Top Banner / Welcome */}
       <div className="bg-gradient-to-r from-[#233F8C] via-[#1f3880] to-[#172b66] text-white rounded-3xl p-6 sm:p-8 shadow-xl border border-[#1a3070] flex flex-col sm:flex-row sm:items-center justify-between gap-6">
         <div className="space-y-1.5">
@@ -112,7 +114,7 @@ export default function AdminDashboardPage() {
       </div>
 
       {/* KPI Stats Counter Grid */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
         {/* Total Appointments */}
         <div className="bg-white p-6 rounded-3xl border border-slate-200/90 shadow-xs space-y-3">
           <div className="flex items-center justify-between">
@@ -175,6 +177,22 @@ export default function AdminDashboardPage() {
             {stats.totalTeam}
           </div>
           <p className="text-[11px] text-slate-500 font-medium">RBA & Clinical staff members</p>
+        </div>
+
+        {/* Website Total Visitors */}
+        <div className="bg-white p-6 rounded-3xl border border-slate-200/90 shadow-xs space-y-3">
+          <div className="flex items-center justify-between">
+            <span className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
+              Website Total Visitors
+            </span>
+            <div className="w-10 h-10 rounded-2xl bg-purple-50 text-purple-600 flex items-center justify-center font-bold">
+              <Eye className="w-5 h-5" />
+            </div>
+          </div>
+          <div className="text-3xl font-black text-slate-900 font-mono">
+            {stats.uniqueVisitors ?? 0}
+          </div>
+          <p className="text-[11px] text-slate-500 font-medium">Total website visitors recorded</p>
         </div>
       </div>
 

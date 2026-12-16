@@ -206,3 +206,12 @@ model Testimonial {
   createdAt    DateTime @default(now())
   updatedAt    DateTime @updatedAt
 }
+
+model SiteVisitor {
+  id         String   @id @default(uuid())
+  ipAddress  String   @unique
+  userAgent  String?  @db.VarChar(255)
+  visitCount Int      @default(1)
+  firstVisit DateTime @default(now())
+  lastVisit  DateTime @default(now()) @updatedAt
+}

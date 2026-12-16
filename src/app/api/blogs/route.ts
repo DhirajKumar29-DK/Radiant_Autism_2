@@ -11,7 +11,10 @@ export async function GET() {
       orderBy: { publishedAt: "desc" },
     });
 
-    return NextResponse.json({ success: true, blogs });
+    return NextResponse.json(
+      { success: true, blogs },
+      { headers: { "Cache-Control": "public, s-maxage=60, stale-while-revalidate=300" } }
+    );
   } catch (error: unknown) {
     console.error("Error fetching public blogs:", error);
     const message = error instanceof Error ? error.message : "Internal Server Error";
