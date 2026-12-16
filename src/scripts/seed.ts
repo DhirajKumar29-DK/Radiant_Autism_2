@@ -77,7 +77,7 @@ async function main() {
         "Comprehensive Speech-Language Pathology (SLP) assessments and individualized therapy targeting verbal articulation, early vocalizations, receptive language, and alternative communication (AAC).",
       overviewParagraphs: JSON.stringify([
         "Our Speech and Language Services address articulation, early vocalizations, receptive and expressive language milestones, and alternative and augmentative communication (AAC).",
-        "Sessions are led by registered Speech-Language Pathologists who coordinate closely with our behavior team to ensure consistent, child-centered progress."
+        "Sessions are led by registered Speech-Language Pathologists who coordinate closely with our behavior team to ensure consistent, client-centered progress."
       ]),
       ageGroup: "All Ages",
       sessionFormat: "1:1 Focused Sessions & Collaborative Care",
@@ -115,7 +115,7 @@ async function main() {
         "Occupational therapy empowers children to engage fully in their everyday activities—from dressing and eating to playing and classroom tasks.",
         "Our purpose-built sensory gym provides a supportive space for movement, sensory regulation, and motor coordination."
       ]),
-      ageGroup: "Ages 2 to 18",
+      ageGroup: "Ages 2 Years to 14 Years",
       sessionFormat: "1:1 Sensory Gym & Tabletop Tasks",
       duration: "45–60 Minutes",
       clinicalLead: "Registered Occupational Therapist (OT)",
@@ -138,36 +138,41 @@ async function main() {
     {
       slug: "life-skills",
       title: "Life Skills & Group Programs",
-      tagline: "Structured peer circles, community navigation, and practical life skills.",
-      badge: "Ages 9–18 & Groups",
+      tagline: "Small social groups, community engagement, and practical daily life skills for ages 9–14.",
+      badge: "Ages 9–14 & Groups",
       badgeBg: "bg-purple-600",
       iconBg: "bg-purple-600",
       bulletColor: "text-purple-600",
       iconName: "Compass",
       image: "/gallery_group_play.jpg",
       shortDescription:
-        "Integrated peer social groups and practical life skills training for ages 9–18, plus pre-employment readiness to build lasting friendship, independence, and career exploration.",
-      overviewParagraphs: JSON.stringify([
-        "Our Life Skills & Group Programs bridge clinical therapy with real-world independence. Participants engage in structured peer circles, practical everyday routines, and pre-vocational exploration.",
-        "Pre-employment and advanced modules have specific behavioral prerequisites to ensure readiness and maximum benefit."
-      ]),
-      ageGroup: "Ages 9 to 18",
-      sessionFormat: "Small Peer Groups & Community Outings",
-      duration: "Weekly 2-Hour Modules",
+        "Level-based small groups and community engagement for ages 9–14, building everyday independence in meal preparation, cooking, laundry, locks, money skills, and public transit.",
+      overviewParagraphs: JSON.stringify({
+        badge: "About Program",
+        heading: "Life Skills & Group Programs",
+        highlightsTitle: "Core Program Highlights",
+        paragraphs: [
+          "Our Life Skills & Group Programs help clients aged 9 to 14 develop practical everyday independence through structured instruction tailored to each participant's current skill level.",
+          "Participants practice essential daily routines including meal preparation, basic cooking, doing laundry, safely opening and closing locks, understanding numbers and money, and taking public transit alongside small social groups and community engagement activities."
+        ],
+      }),
+      ageGroup: "Ages 9 to 14",
+      sessionFormat: "Small Group & Community Engagement",
+      duration: "Based on Program Selection",
       clinicalLead: "RBA & Senior Behaviour Technician Team",
-      features: JSON.stringify(["Ages 9–18 Dedicated Focus", "Structured Peer Social Groups", "Pre-Employment Skills (Prerequisite Needed)"]),
+      features: JSON.stringify(["Ages 9–14 Small Group Focus", "Community Engagement", "Cooking, Laundry & Transit Skills"]),
       whoNeedsThis: JSON.stringify({
-        subtitle: "Recommended for pre-teens and teens who want to build:",
+        subtitle: "Key everyday independence and social skills covered:",
         signs: [
-          "Peer socialization, conversations, and friendship building",
-          "Meal prep, money handling, and self-advocacy",
-          "Community travel and public navigation confidence",
-          "Workplace readiness and structured task completion"
+          "Meal preparation, safe kitchen habits, and basic cooking skills",
+          "Laundry routines, door locks, and practical household organization",
+          "Understanding numbers, making purchases, and money handling",
+          "Taking public transit, small group communication, and community engagement"
         ]
       }),
       keyBenefits: JSON.stringify([
-        { title: "Social Connection", description: "Safe, guided space to make lasting friends and share interests." },
-        { title: "Lifelong Independence", description: "Practical tools for adulthood, high school, and future careers." }
+        { title: "Practical Home Independence", description: "Hands-on skills in cooking, laundry, locks, and daily routines." },
+        { title: "Community Engagement & Transit", description: "Level-based small groups practicing real-world community navigation." }
       ]),
       order: 4,
     },
@@ -189,7 +194,7 @@ async function main() {
       role: "RBA, QBA - Clinical Director & Founder",
       badge: "Registered Behaviour Analyst (Ontario)",
       image: "/founder_portrait.jpg",
-      bio: "Over 12+ years of clinical expertise specializing in person-centered ABA, VB-MAPP assessment, and compassionate family-focused therapy.",
+      bio: "Over 12+ years of clinical expertise specializing in client-centered ABA, VB-MAPP assessment, and compassionate family-focused therapy.",
       order: 1,
     },
     {
@@ -197,7 +202,7 @@ async function main() {
       role: "Lead Speech-Language Pathologist (SLP)",
       badge: "Speech & AAC Specialist",
       image: "/hero_speech_therapy.jpg",
-      bio: "Specializing in pediatric articulation, early vocalization, AAC augmentative communication devices, and oral-motor feeding coordination.",
+      bio: "Specializing in speech articulation, early vocalization, AAC augmentative communication devices, and oral-motor feeding coordination.",
       order: 2,
     },
     {
@@ -245,7 +250,7 @@ async function main() {
       pageKey: "about",
       badgeText: "About Radiant Autism Center",
       title: "Empowering Growth, Building Confidence",
-      subtitle: "Discover our mission, our multidisciplinary RBA-supervised care team, and our commitment to compassionate, evidence-based pediatric therapy.",
+      subtitle: "Discover our mission, our multidisciplinary RBA-supervised care team, and our commitment to compassionate, evidence-based therapy.",
       bgImage: "/about_center_photo.jpg",
     },
     {

@@ -360,7 +360,7 @@ export default function ContactForm() {
                 <iframe
                   title="Radiant Autism Center Location Map"
                   src="https://maps.google.com/maps?q=Courtice,+Ontario&t=&z=13&ie=UTF8&iwloc=&output=embed"
-                  className="w-full h-[300px] sm:h-[320px] border-0 block"
+                  className="w-full h-[220px] sm:h-[240px] border-0 block"
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"

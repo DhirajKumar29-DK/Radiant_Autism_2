@@ -3,6 +3,12 @@ import prisma from "@/lib/prisma";
 import { verifyAdminToken } from "@/modules/auth/auth.service";
 import { revalidatePublicPages } from "@/lib/revalidate";
 
+import {
+  DEFAULT_ABOUT_HIGHLIGHTS,
+  DEFAULT_ABOUT_TITLE,
+  DEFAULT_ABOUT_DESCRIPTION_1,
+} from "@/lib/about-defaults";
+
 export async function GET() {
   try {
     let about = await prisma.aboutSection.findFirst();
@@ -11,21 +17,14 @@ export async function GET() {
       about = await prisma.aboutSection.create({
         data: {
           badgeText: "ABOUT RADIANT AUTISM CENTER",
-          title: "Dedicated Clinical Support for Every Child's Unique Potential",
-          description1:
-            "Radiant Autism Center is a multidisciplinary pediatric clinic dedicated to delivering research-backed, compassionate developmental therapies.",
-          description2:
-            "Supervised by our Registered Behaviour Analyst (RBA, Ontario), our team collaborates closely with families to establish individualized milestones.",
+          title: DEFAULT_ABOUT_TITLE,
+          description1: DEFAULT_ABOUT_DESCRIPTION_1,
+          description2: "",
           centerImage: "/about_center_photo.jpg",
-          highlightsJson: JSON.stringify([
-            "100% RBA Supervised Clinical Programs",
-            "Eligible for Ontario Autism Program (OAP) funding",
-            "Individualized 1:1 and peer-group social rooms",
-            "Family-centered progress reporting and collaboration",
-          ]),
+          highlightsJson: JSON.stringify(DEFAULT_ABOUT_HIGHLIGHTS),
           facilityHeading: "Modern Sensory-Rich Clinical Environment",
           facilityDesc:
-            "Our clinic features custom sensory gyms, private 1:1 intervention suites, gross-motor play zones, and parent observation rooms designed for safety, focus, and warmth.",
+            "Our clinic features custom sensory gyms, private 1:1 intervention suites, gross-motor play zones, and dedicated spaces designed for safety, focus, and warmth.",
           facilityImage: "/gallery_sensory_gym.jpg",
           facilityPointsJson: JSON.stringify([
             "On-site large gymnasium area for gross motor skills, movement, and play.",

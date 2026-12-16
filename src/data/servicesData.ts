@@ -51,19 +51,19 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
     image: "/hero_child_therapy.jpg",
     heroImage: "/hero_child_therapy.jpg",
     shortDescription:
-      "Applied Behaviour Analysis (ABA) autism therapy using research-based methods to target verbal skills, self-help, play, social skills, and socially significant goals for ages 2 to 20.",
+      "Client-centered Applied Behaviour Analysis (ABA) using research-based methods to target communication, self-help, play, and social goals for ages 2 years to 14 years.",
     overviewParagraphs: [
-      "Applied Behaviour Analysis (ABA) is a scientific approach to understanding and improving behaviour using data and research-based methods. At Radiant Autism Center, our ABA therapy targets each child's socially significant goals, such as verbal skills, academics, self-help, play skills, social skills, and life skills.",
-      "We utilize the principles of reinforcement, using play and motivation to increase desired behaviours safely and ethically. All ABA services are supervised by our Registered Behaviour Analyst, Jesenia Duran, ensuring the happiness, trust, and success of each individual.",
-      "We work with neurodivergent individuals (autism, ADHD, ADD, ID) as young as 2 years old and up to 20 years old. This program is fully covered under Ontario Autism Program (OAP) funding."
+      "Applied Behaviour Analysis (ABA) is a scientific, client-centered approach to understanding behaviour and building meaningful skills. At Radiant Autism Center, our ABA programs target each client's individual goals across verbal communication, self-help, play, academics, and social skills.",
+      "We utilize positive reinforcement and motivating, structured activities to support steady growth safely and ethically. All ABA programs are supervised by a Registered Behaviour Analyst (RBA, Ontario) to ensure clinical quality and individualized progress.",
+      "We support clients with ASD and other developmental needs aged 2 years to 14 years through 1:1 and small group sessions, welcoming funded (OAP / private insurance) and out-of-pocket clients."
     ],
-    ageGroup: "2 to 20 Years",
-    sessionFormat: "1:1 & Small Group Individualized Clinical Sessions",
-    duration: "Customized per Individualized Care Plan",
+    ageGroup: "2 Years to 14 Years",
+    sessionFormat: "1:1 & Small Group Individualized Sessions",
+    duration: "Based on Program Selection",
     clinicalLead: "Jesenia Duran, RBA (Registered Behaviour Analyst, Ontario)",
-    features: ["Ages 2 to 20 Years", "Registered Behaviour Analyst", "Target Verbal & Life Skills"],
+    features: ["Ages 2 Years to 14 Years", "Registered Behaviour Analyst", "Client-Centered Goals"],
     whoNeedsThis: {
-      subtitle: "ABA/IBI Therapy is recommended if your child demonstrates:",
+      subtitle: "Key developmental and behavioral areas supported in ABA:",
       signs: [
         "Delays in speech, verbal communication, or expressing wants/needs",
         "Difficulty with self-help skills like dressing, feeding, and toilet training",
@@ -637,8 +637,8 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
   "life-skills": {
     id: "life-skills",
     title: "Life Skills & Group Programs",
-    tagline: "Social skills, independence, daily living for ages 9–18, and pre-employment readiness.",
-    badge: "Ages 9–18 & Groups",
+    tagline: "Small social groups, community engagement, and practical daily life skills for ages 9–14.",
+    badge: "Ages 9–14 & Groups",
     badgeBg: "bg-purple-600",
     iconBg: "bg-purple-600",
     bulletColor: "text-purple-600",
@@ -646,80 +646,81 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
     image: "/gallery_group_play.jpg",
     heroImage: "/gallery_group_play.jpg",
     shortDescription:
-      "Integrated peer group programs, social skills development, and practical daily life skills for ages 9–18, plus pre-employment preparation.",
+      "Level-based small groups and community engagement for ages 9–14, building everyday independence in meal preparation, cooking, laundry, locks, money skills, and public transit.",
     overviewParagraphs: [
-      "At Radiant Autism Center, our Life Skills & Group Programs bring together structured peer interaction, social emotional learning, and essential daily living independence for children and youth aged 9 to 18.",
-      "Our Group Programs & Social Skills sessions provide safe, guided environments where learners practice conversation, active listening, turn-taking, friendship building, and emotional regulation alongside peers.",
-      "Our Life Skills curriculum targets practical daily independence: meal prep, personal hygiene, schedule management, community transit, and money handling.",
-      "Pre-Employment Skills Preparation: For older youth transitioning toward vocational goals, we offer workplace readiness and task completion coaching. Please note: Prerequisite needed (preference is given to students already enrolled in our skill building programs). (Covered with OAP funding)."
+      "Our Life Skills & Group Programs help clients aged 9 to 14 build practical everyday independence through structured, supportive instruction tailored to each participant's current skill level.",
+      "Participants practice essential daily routines including meal preparation, basic cooking, doing laundry, safely opening and closing locks, understanding numbers and handling money, and taking public transit with confidence.",
+      "Small group sessions and guided community engagement activities give learners real-world opportunities to practice social communication, teamwork, and everyday problem solving alongside compatible peers.",
+      "All group placements are organized by developmental and functional level rather than strict age, and both funded (OAP / private insurance) and out-of-pocket clients are welcome."
     ],
-    ageGroup: "Ages 9 to 18 Years",
-    sessionFormat: "Small Peer Groups & 1:1 Guided Practice",
-    duration: "60 to 90 Min Group & Coaching Sessions",
-    clinicalLead: "Life Skills Specialists & RBA Supervisory Team",
+    ageGroup: "Ages 9 to 14 Years",
+    sessionFormat: "Small Group & Community Engagement",
+    duration: "Based on Program Selection",
+    clinicalLead: "RBA & Senior Behaviour Technician Team",
     features: [
-      "Ages 9–18 Dedicated Focus",
-      "Structured Peer Social Groups",
-      "Pre-Employment Readiness (Prerequisite Needed)"
+      "Ages 9–14 Small Group Focus",
+      "Community Engagement",
+      "Cooking, Laundry & Transit Skills"
     ],
     whoNeedsThis: {
-      subtitle: "Life Skills training is ideal for teens and young adults preparing to:",
+      subtitle: "Key everyday independence and social skills covered in this program:",
       signs: [
-        "Learn independent community navigation and public transportation routing",
-        "Master self-care, meal preparation, grocery shopping, and budgeting",
-        "Build self-advocacy skills for college, university, or workplace environments",
-        "Create resumes, practice interview skills, and complete job/school applications",
-        "Develop structured daily schedules and routines for independent living"
+        "Meal preparation, safe kitchen routines, and basic cooking skills",
+        "Household tasks including sorting, washing, and folding laundry",
+        "Using locks and keys safely along with personal organization routines",
+        "Understanding numbers, making purchases, and practical money handling",
+        "Public bus navigation, safety awareness, and community engagement",
+        "Small group communication, turn-taking, and confidence with peers"
       ]
     },
     keyBenefits: [
       {
-        title: "Real-World Community Practice",
-        description: "Hands-on training in grocery stores, transit routes, and daily community settings."
+        title: "Practical Home Independence",
+        description: "Hands-on practice with cooking, meal prep, laundry, locks, and everyday routines."
       },
       {
-        title: "Career & Education Prep",
-        description: "Resume building, job application assistance, and college/workplace readiness."
+        title: "Community Engagement & Transit",
+        description: "Building real-world confidence with public transit, errands, and community skills."
       },
       {
-        title: "Self-Advocacy & Confidence",
-        description: "Empowering individuals to communicate their needs and rights confidently."
+        title: "Money & Functional Numeracy",
+        description: "Learning practical number awareness, budgeting basics, and everyday transactions."
       },
       {
-        title: "OAP Funding Covered",
-        description: "Covered under Ontario Autism Program (OAP) funding."
+        title: "OAP & Flexible Access",
+        description: "Available for OAP funded, privately insured, and out-of-pocket clients."
       }
     ],
     clinicalProcess: [
       {
         stepNumber: "01",
-        title: "Independence Assessment",
-        description: "Evaluating current self-help, community, and career-readiness skill levels."
+        title: "Functional Skill Intake",
+        description: "Reviewing current independence skills, comfort level, and communication goals."
       },
       {
         stepNumber: "02",
-        title: "Personalized Life Roadmap",
-        description: "Setting tangible goals across transit, meal prep, budgeting, and self-advocacy."
+        title: "Level-Based Small Group Match",
+        description: "Placing each client into a small group aligned with their abilities and goals."
       },
       {
         stepNumber: "03",
-        title: "Hands-on Community Practice",
-        description: "Practicing real-world skills directly in community environments and workshop settings."
+        title: "Hands-On Skills & Community Practice",
+        description: "Guided instruction in cooking, laundry, money skills, locks, and transit."
       },
       {
         stepNumber: "04",
-        title: "Transition & Goal Mastery",
-        description: "Reviewing independence milestones as participants transition to school, work, or living."
+        title: "Everyday Independence Growth",
+        description: "Reinforcing practical habits across home, school, and community environments."
       }
     ],
     faqs: [
       {
-        question: "What topics are covered in the Life Skills program?",
-        answer: "We cover public transit navigation, grocery shopping, meal prep, cleaning, grooming, budgeting, self-advocacy, resume building, and job/school applications."
+        question: "What practical skills are covered in Life Skills & Group Programs?",
+        answer: "Sessions focus on everyday independence for ages 9 to 14, including meal preparation, basic cooking, laundry, opening and closing locks, money and number awareness, public transit skills, and small group social interaction."
       },
       {
-        question: "Is Life Skills covered by OAP funding?",
-        answer: "Yes, the Life Skills program is covered under OAP funding."
+        question: "How are small groups organized?",
+        answer: "Participants are grouped by current skill level and learning goals rather than solely by age, allowing everyone to progress comfortably."
       }
     ]
   }

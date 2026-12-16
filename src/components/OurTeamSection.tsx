@@ -42,7 +42,7 @@ const DEFAULT_MEMBERS: TeamMember[] = [
     role: "RBA, QBA - Clinical Director & Founder",
     badge: "Registered Behaviour Analyst (Ontario)",
     image: "/founder_portrait.jpg",
-    bio: "Over 12+ years of clinical expertise specializing in person-centered ABA, VB-MAPP assessment, and compassionate family-focused therapy.",
+    bio: "Over 12+ years of clinical expertise specializing in client-centered ABA, VB-MAPP assessment, and compassionate family-focused support.",
     instagram: "https://instagram.com/radiantautism",
     order: 1,
     isActive: true,
@@ -53,7 +53,7 @@ const DEFAULT_MEMBERS: TeamMember[] = [
     role: "Lead Speech-Language Pathologist (SLP)",
     badge: "Speech & AAC Specialist",
     image: "/hero_speech_therapy.jpg",
-    bio: "Specializing in pediatric articulation, early vocalization, AAC augmentative communication devices, and oral-motor feeding coordination.",
+    bio: "Specializing in speech articulation, early vocalization, AAC augmentative communication devices, and oral-motor feeding coordination.",
     instagram: "https://instagram.com/radiantautism",
     order: 2,
     isActive: true,
@@ -223,7 +223,7 @@ export default function OurTeamSection({ initialMembers }: { initialMembers?: Te
               </h4>
               <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 text-slate-700 text-xs sm:text-sm leading-relaxed whitespace-pre-line">
                 {selectedMember.bio ||
-                  "Supervising evidence-based developmental support and dedicated to person-centered progress."}
+                  "Supervising evidence-based developmental support and dedicated to client-centered progress."}
               </div>
             </div>
 

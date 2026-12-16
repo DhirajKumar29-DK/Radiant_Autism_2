@@ -18,7 +18,7 @@ const PRIVACY_SECTIONS: LegalSection[] = [
     title: "Our Privacy Commitment & Ontario Regulatory Framework (PHIPA & PIPEDA)",
     paragraphs: [
       "Radiant Autism Center ('we', 'our', 'the Center'), located in Courtice, Ontario, Canada, is dedicated to safeguarding the confidentiality, dignity, and security of the families and children we serve.",
-      "As a pediatric developmental and behavioral therapy center operating in Ontario, our handling of clinical client records and Personal Health Information (PHI) is governed by Ontario's Personal Health Information Protection Act, 2004 (PHIPA). General website interactions, appointment inquiries, and administrative records are governed by Canada's Personal Information Protection and Electronic Documents Act (PIPEDA).",
+      "As a developmental and behavioral therapy center operating in Ontario, our handling of clinical client records and Personal Health Information (PHI) is governed by Ontario's Personal Health Information Protection Act, 2004 (PHIPA). General website interactions, appointment inquiries, and administrative records are governed by Canada's Personal Information Protection and Electronic Documents Act (PIPEDA).",
     ],
     callout: {
       type: "info",
@@ -44,7 +44,7 @@ const PRIVACY_SECTIONS: LegalSection[] = [
     number: "03",
     title: "How We Use Information & Ontario Autism Program (OAP) Sharing",
     paragraphs: [
-      "Information shared with Radiant Autism Center is used strictly to evaluate child support needs, schedule intake consultations, formulate RBA-supervised treatment plans, provide family progress updates, and administer billing.",
+      "Information shared with Radiant Autism Center is used strictly to evaluate client support needs, schedule intake consultations, formulate RBA-supervised service plans, coordinate care as needed, and administer funding or billing.",
     ],
     bullets: [
       "Explicit Consent for OAP & Insurance Coordination: Treatment summaries, attendance verifications, or invoices are shared with AccessOAP, the Ministry of Children, Community and Social Services (MCCSS), extended health insurance providers, family physicians, or schools ONLY with the explicit written consent of a parent or legal guardian.",
@@ -67,7 +67,7 @@ const PRIVACY_SECTIONS: LegalSection[] = [
     title: "Safeguards, Retention & Clinical Record Storage",
     bullets: [
       "Technical & Administrative Safeguards: Our website enforces HTTPS/TLS encryption in transit, restricted role-based access in our clinical administration portal, and strict staff confidentiality training.",
-      "Retention Periods: Clinical records and assessments are retained securely in accordance with regulatory standards set by the College of Psychologists and Behaviour Analysts of Ontario (CPBAO) and applicable Ontario health colleges (typically a minimum of 10 years following the last clinical visit, or 10 years past the child's 18th birthday).",
+      "Retention & Secure Disposal: Client personal and clinical information is kept secure and confidential at all times, and is safely destroyed once services are completed and records are no longer required under applicable legal obligations.",
       "CASL Compliance: In compliance with Canada's Anti-Spam Legislation (CASL), we communicate regarding appointment confirmations, clinical care updates, or resources you explicitly request, and honor opt-out requests promptly.",
     ],
   },

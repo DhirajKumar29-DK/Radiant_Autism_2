@@ -34,20 +34,23 @@ interface AboutData {
   updatedAt?: string;
 }
 
+import {
+  DEFAULT_ABOUT_BADGE,
+  DEFAULT_ABOUT_IMAGE_BADGE,
+  DEFAULT_ABOUT_TITLE,
+  DEFAULT_ABOUT_DESCRIPTION_1,
+  DEFAULT_ABOUT_IMAGE,
+  DEFAULT_ABOUT_HIGHLIGHTS,
+} from "@/lib/about-defaults";
+
 export default function AdminAboutOverviewPage() {
   const [about, setAbout] = useState<AboutData>({
-    badgeText: "ABOUT RADIANT AUTISM CENTER",
-    imageBadge: "OAP Covered Services",
-    title: "Dedicated Clinical Support for Every Child's Unique Potential",
-    description:
-      "Radiant Autism Center is a multidisciplinary pediatric clinic dedicated to delivering research-backed, compassionate developmental therapies.",
-    centerImage: "/about_center_photo.jpg",
-    highlights: [
-      "100% RBA Supervised Clinical Programs",
-      "Eligible for Ontario Autism Program (OAP) funding",
-      "Individualized 1:1 and peer-group social rooms",
-      "Family-centered progress reporting and collaboration",
-    ],
+    badgeText: DEFAULT_ABOUT_BADGE,
+    imageBadge: DEFAULT_ABOUT_IMAGE_BADGE,
+    title: DEFAULT_ABOUT_TITLE,
+    description: DEFAULT_ABOUT_DESCRIPTION_1,
+    centerImage: DEFAULT_ABOUT_IMAGE,
+    highlights: DEFAULT_ABOUT_HIGHLIGHTS,
     status: "ACTIVE",
   });
 
@@ -533,7 +536,7 @@ export default function AdminAboutOverviewPage() {
                   required
                   value={formData.title}
                   onChange={(e) => setFormData((prev) => ({ ...prev, title: e.target.value }))}
-                  placeholder="e.g. Compassionate, Modern & Person-Centered Care For Every Child"
+                  placeholder="e.g. Compassionate, Modern & Client-Centered Care For Every Client"
                   className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-black text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C] transition-all text-sm"
                 />
               </div>

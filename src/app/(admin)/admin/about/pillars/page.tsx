@@ -30,44 +30,12 @@ interface PillarItem {
   status?: StatusType;
 }
 
-const DEFAULT_PILLARS: PillarItem[] = [
-  {
-    id: "01",
-    title: "Person-Centered ABA",
-    badge: "Empowerment",
-    desc: "Every intervention honors the child's individual personality, dignity, strengths, and natural communication pace.",
-    icon: "HeartHandshake",
-    points: ["Dignity-first approach", "Positive Reinforcement"],
-    status: "ACTIVE",
-  },
-  {
-    id: "02",
-    title: "1:1 RBA Supervision",
-    badge: "RBA Led",
-    desc: "Registered Behaviour Analysts (Ontario) directly design, continuously monitor, and adjust clinical progress for every child.",
-    icon: "Award",
-    points: ["Certified Clinicians", "VB-MAPP & ABLLS-R"],
-    status: "ACTIVE",
-  },
-  {
-    id: "03",
-    title: "Multidisciplinary Integration",
-    badge: "360° Care",
-    desc: "Seamlessly combining speech-language pathology, occupational sensory care, and pediatric physio for holistic development.",
-    icon: "Users",
-    points: ["Speech + OT + ABA", "Unified Goal Roadmap"],
-    status: "ACTIVE",
-  },
-  {
-    id: "04",
-    title: "OAP Covered & CEU Programs",
-    badge: "Accredited",
-    desc: "Clinical center offering OAP eligible family support funding programs and professional clinical development.",
-    icon: "ShieldCheck",
-    points: ["OAP Covered Services", "Parent CEU Training"],
-    status: "ACTIVE",
-  },
-];
+import { DEFAULT_CLINICAL_PILLARS } from "@/lib/about-defaults";
+
+const DEFAULT_PILLARS: PillarItem[] = DEFAULT_CLINICAL_PILLARS.map((p) => ({
+  ...p,
+  status: "ACTIVE",
+}));
 
 export default function AdminAboutPillarsPage() {
   const [pillars, setPillars] = useState<PillarItem[]>(DEFAULT_PILLARS);
@@ -605,7 +573,7 @@ export default function AdminAboutPillarsPage() {
                   required
                   value={formData.title}
                   onChange={(e) => setFormData((prev) => ({ ...prev, title: e.target.value }))}
-                  placeholder="e.g. Person-Centered ABA"
+                  placeholder="e.g. Client-Centered ABA"
                   className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-bold text-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#233F8C]/20 focus:border-[#233F8C]"
                 />
               </div>

@@ -31,9 +31,9 @@ const DEFAULT_GALLERY_PHOTOS = [
   },
   {
     id: 5,
-    title: "Pediatric Physical Movement Room",
-    category: "Physiotherapy",
-    image: "/service_physio.jpg",
+    title: "Small Group & Life Skills Studio",
+    category: "Group Activities",
+    image: "/gallery_group_play.jpg",
   },
 ];
 

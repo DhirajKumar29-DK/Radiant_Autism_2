@@ -232,9 +232,23 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
             <div className="lg:col-span-7 space-y-6">
               <ScrollReveal direction="up">
                 <SectionHeading
-                  badgeText={service.overviewBadge || "Clinical Overview"}
+                  badgeText={
+                    service.overviewBadge &&
+                    service.overviewBadge !== "Clinical Overview" &&
+                    service.overviewBadge !== "Program Overview"
+                      ? service.overviewBadge
+                      : "About Program"
+                  }
                   badgeVariant="blue"
-                  title={service.overviewHeading || "Understanding Our Approach to This Therapy"}
+                  title={
+                    service.overviewHeading &&
+                    service.overviewHeading !== "Understanding Our Approach to This Therapy" &&
+                    service.overviewHeading !== `About ${service.title}`
+                      ? service.overviewHeading
+                      : service.title
+                  }
+                  titleClassName="text-2xl sm:text-3xl lg:text-[34px]"
+                  className="mb-4! sm:mb-6!"
                   align="left"
                 />
               </ScrollReveal>
@@ -284,10 +298,10 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                 <div className="bg-gradient-to-b from-[#faf6ee] to-[#fffbf2] rounded-3xl p-7 sm:p-8 border-2 border-amber-300/70 shadow-lg shadow-amber-900/5 space-y-6 sticky top-32">
                   <div className="space-y-2">
                     <span className="px-3.5 py-1 rounded-full text-xs font-extrabold bg-amber-200 text-amber-950 uppercase tracking-wider shadow-2xs">
-                      Parent Checklist
+                      Program Focus
                     </span>
                     <h3 className="text-xl sm:text-2xl font-black text-slate-900 leading-snug">
-                      Is This Therapy Right For Your Child?
+                      Some of the Areas Covered
                     </h3>
                     <p className="text-xs text-slate-600 font-medium">
                       {service.whoNeedsThis.subtitle}
@@ -308,7 +322,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                       href="/contact"
                       className="w-full py-3.5 px-4 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-xs text-center shadow-lg transition-all flex items-center justify-center gap-2 group"
                     >
-                      <span>Schedule Free Screening Call</span>
+                      <span>Book a Consultation</span>
                       <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                     </Link>
                   </div>
@@ -334,7 +348,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
             {service.clinicalProcess.map((proc, idx) => (
               <ScrollReveal key={idx} delay={idx * 120} direction="up">
-                <div className="bg-white rounded-3xl p-7 border-2 border-[#233F8C]/20 shadow-xs hover:shadow-xl hover:shadow-[#233F8C]/10 hover:border-[#233F8C] transition-all duration-300 flex flex-col justify-between h-full relative group">
+                <div className="bg-white rounded-3xl p-7 border-2 border-[#233F8C]/20 shadow-xs hover:shadow-xl hover:shadow-[#233F8C]/10 hover:border-[#233F8C] hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between h-full relative group">
                   <div className="space-y-4">
                     <div className="flex items-center justify-between">
                       <span className="text-3xl font-black text-[#233F8C] group-hover:scale-105 transition-transform">

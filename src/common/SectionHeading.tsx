@@ -12,6 +12,7 @@ interface SectionHeadingProps {
   subtitle?: string;
   align?: "center" | "left";
   className?: string;
+  titleClassName?: string;
 }
 
 export default function SectionHeading({
@@ -22,6 +23,7 @@ export default function SectionHeading({
   subtitle,
   align = "center",
   className = "",
+  titleClassName = "text-3xl sm:text-4xl lg:text-[44px]",
 }: SectionHeadingProps) {
   const alignmentClass = align === "center" ? "text-center max-w-3xl mx-auto" : "text-left max-w-3xl";
 
@@ -30,7 +32,7 @@ export default function SectionHeading({
       {badgeText && (
         <Badge text={badgeText} variant={badgeVariant} icon={badgeIcon} />
       )}
-      <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-black text-slate-900 tracking-tight leading-[1.12]">
+      <h2 className={`${titleClassName} font-black text-slate-900 tracking-tight leading-[1.15]`}>
         {title}
       </h2>
       {subtitle && (

@@ -30,7 +30,7 @@ export interface LegalSection {
 }
 
 interface LegalPolicyLayoutProps {
-  activeSlug: "privacy-policy" | "refund-policy" | "terms-and-conditions";
+  activeSlug: "privacy-policy" | "terms-and-conditions";
   badge: string;
   title: string;
   subtitle: string;
@@ -49,12 +49,6 @@ const POLICY_TABS = [
     label: "Privacy Policy",
     href: "/privacy-policy",
     icon: ShieldCheck,
-  },
-  {
-    slug: "refund-policy" as const,
-    label: "Refund & Cancellation",
-    href: "/refund-policy",
-    icon: RefreshCcw,
   },
   {
     slug: "terms-and-conditions" as const,

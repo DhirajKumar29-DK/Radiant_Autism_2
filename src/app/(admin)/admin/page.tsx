@@ -299,7 +299,7 @@ export default function AdminDashboardPage() {
               Manage Services
             </h4>
             <p className="text-xs text-slate-500 font-medium">
-              Add new programs, update descriptions, badges, and pricing.
+              Add new programs, update descriptions, badges, and program details.
             </p>
           </div>
         </Link>

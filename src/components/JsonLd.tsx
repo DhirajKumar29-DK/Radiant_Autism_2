@@ -61,7 +61,7 @@ export default function JsonLd() {
           "Behavioral Therapy",
           "Speech Therapy",
           "Occupational Therapy",
-          "Pediatric Rehabilitation"
+          "Autism & Developmental Support"
         ],
         "availableService": [
           {

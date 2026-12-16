@@ -13,40 +13,9 @@ interface PillarItem {
   points: string[];
 }
 
-const DEFAULT_PILLARS: PillarItem[] = [
-  {
-    id: "01",
-    title: "Person-Centered ABA",
-    badge: "Empowerment",
-    desc: "Every intervention honors the child's individual personality, dignity, strengths, and natural communication pace.",
-    icon: "HeartHandshake",
-    points: ["Dignity-first approach", "Positive Reinforcement"],
-  },
-  {
-    id: "02",
-    title: "1:1 RBA Supervision",
-    badge: "RBA Led",
-    desc: "Registered Behaviour Analysts (Ontario) directly design, continuously monitor, and adjust clinical progress for every child.",
-    icon: "Award",
-    points: ["Certified Clinicians", "VB-MAPP & ABLLS-R"],
-  },
-  {
-    id: "03",
-    title: "Multidisciplinary Integration",
-    badge: "360° Care",
-    desc: "Seamlessly combining speech-language pathology, occupational sensory care, and pediatric physio for holistic development.",
-    icon: "Users",
-    points: ["Speech + OT + ABA", "Unified Goal Roadmap"],
-  },
-  {
-    id: "04",
-    title: "OAP Covered & CEU Programs",
-    badge: "Accredited",
-    desc: "Clinical center offering OAP eligible family support funding programs and professional clinical development.",
-    icon: "ShieldCheck",
-    points: ["OAP Covered Services", "Parent CEU Training"],
-  },
-];
+import { DEFAULT_CLINICAL_PILLARS } from "@/lib/about-defaults";
+
+const DEFAULT_PILLARS: PillarItem[] = DEFAULT_CLINICAL_PILLARS;
 
 const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
   HeartHandshake,
@@ -110,7 +79,7 @@ export default function ClinicalPillars({ initialPillars }: { initialPillars?: P
             </h2>
 
             <p className="text-slate-600 text-base sm:text-lg leading-[1.65] font-medium">
-              We hold ourselves to the highest global healthcare standards to ensure your child receives gentle, evidence-based, and compassionate therapy.
+              We uphold evidence-based local clinical standards to ensure every client receives gentle, respectful, and compassionate support.
             </p>
           </div>
         </ScrollReveal>

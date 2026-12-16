@@ -19,20 +19,23 @@ interface AboutData {
   highlights: string[];
 }
 
+import {
+  DEFAULT_ABOUT_BADGE,
+  DEFAULT_ABOUT_IMAGE_BADGE,
+  DEFAULT_ABOUT_TITLE,
+  DEFAULT_ABOUT_DESCRIPTION_1,
+  DEFAULT_ABOUT_IMAGE,
+  DEFAULT_ABOUT_HIGHLIGHTS,
+} from "@/lib/about-defaults";
+
 const DEFAULT_ABOUT: AboutData = {
-  badgeText: "ABOUT RADIANT AUTISM CENTER",
-  imageBadge: "OAP Covered Services",
-  title: "Dedicated Clinical Support for Every Child's Unique Potential",
-  description1:
-    "Radiant Autism Center is a multidisciplinary pediatric clinic dedicated to delivering research-backed, compassionate developmental therapies.\n\nSupervised by our Registered Behaviour Analyst (RBA, Ontario), our team collaborates closely with families to establish individualized milestones.",
+  badgeText: DEFAULT_ABOUT_BADGE,
+  imageBadge: DEFAULT_ABOUT_IMAGE_BADGE,
+  title: DEFAULT_ABOUT_TITLE,
+  description1: DEFAULT_ABOUT_DESCRIPTION_1,
   description2: "",
-  centerImage: "/about_center_photo.jpg",
-  highlights: [
-    "100% RBA Supervised Clinical Programs",
-    "Eligible for Ontario Autism Program (OAP) funding",
-    "Individualized 1:1 and peer-group social rooms",
-    "Family-centered progress reporting and collaboration",
-  ],
+  centerImage: DEFAULT_ABOUT_IMAGE,
+  highlights: DEFAULT_ABOUT_HIGHLIGHTS,
 };
 
 export default function AboutSection({ initialData }: { initialData?: AboutData }) {
@@ -112,8 +115,8 @@ export default function AboutSection({ initialData }: { initialData?: AboutData 
                     <ShieldCheck className="w-6 h-6" />
                   </div>
                   <div>
-                    <h5 className="font-bold text-xs text-slate-900">100% Person-Centered Care</h5>
-                    <p className="text-[11px] text-slate-500">Child dignity & safety first</p>
+                    <h5 className="font-bold text-xs text-slate-900">100% Client-Centered Care</h5>
+                    <p className="text-[11px] text-slate-500">Client dignity & safety first</p>
                   </div>
                 </div>
               </div>
@@ -132,7 +135,7 @@ export default function AboutSection({ initialData }: { initialData?: AboutData 
                   {about.title}
                 </h2>
 
-                <div className="text-slate-600 text-base sm:text-lg leading-[1.75] font-normal whitespace-pre-line space-y-4">
+                <div className="text-slate-800 text-base sm:text-[17px] leading-[1.7] font-medium whitespace-pre-line space-y-4">
                   {about.description1}
                   {about.description2 && <div className="mt-4">{about.description2}</div>}
                 </div>

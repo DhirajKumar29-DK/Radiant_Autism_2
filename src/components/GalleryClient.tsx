@@ -52,10 +52,10 @@ const DEFAULT_GALLERY_ITEMS: GalleryPhoto[] = [
   },
   {
     id: 6,
-    title: "Pediatric Physical Movement Session",
-    category: "Physiotherapy",
-    image: "/service_physio.jpg",
-    tag: "Movement",
+    title: "Sensory Gym & Motor Skills Studio",
+    category: "Sensory Gym",
+    image: "/gallery_sensory_gym.jpg",
+    tag: "Movement & Play",
   },
   {
     id: 7,

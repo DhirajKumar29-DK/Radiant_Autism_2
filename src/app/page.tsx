@@ -3,6 +3,12 @@ import type { Metadata } from "next";
 import prisma from "@/lib/prisma";
 import { getSiteNavigationRecord } from "@/lib/page-visibility";
 import HomeSectionsContainer from "@/components/HomeSectionsContainer";
+import {
+  DEFAULT_ABOUT_HIGHLIGHTS,
+  DEFAULT_ABOUT_TITLE,
+  DEFAULT_ABOUT_DESCRIPTION_1,
+  DEFAULT_ABOUT_IMAGE_BADGE,
+} from "@/lib/about-defaults";
 
 export const revalidate = 60;
 
@@ -33,12 +39,7 @@ export default async function HomePage() {
     ]);
 
     if (aboutRecord) {
-      let highlights = [
-        "100% RBA Supervised Clinical Programs",
-        "Eligible for Ontario Autism Program (OAP) funding",
-        "Individualized 1:1 and peer-group social rooms",
-        "Family-centered progress reporting and collaboration",
-      ];
+      let highlights = DEFAULT_ABOUT_HIGHLIGHTS;
       if (aboutRecord.highlightsJson) {
         try {
           const parsed = JSON.parse(aboutRecord.highlightsJson);
@@ -50,9 +51,9 @@ export default async function HomePage() {
 
       initialAbout = {
         badgeText: aboutRecord.badgeText || "ABOUT RADIANT AUTISM CENTER",
-        imageBadge: aboutRecord.imageBadge || "OAP Covered Services",
-        title: aboutRecord.title || "Dedicated Clinical Support for Every Child's Unique Potential",
-        description1: aboutRecord.description1 || "",
+        imageBadge: aboutRecord.imageBadge || DEFAULT_ABOUT_IMAGE_BADGE,
+        title: aboutRecord.title || DEFAULT_ABOUT_TITLE,
+        description1: aboutRecord.description1 || DEFAULT_ABOUT_DESCRIPTION_1,
         description2: aboutRecord.description2 || "",
         centerImage: aboutRecord.centerImage || "/about_center_photo.jpg",
         highlights,

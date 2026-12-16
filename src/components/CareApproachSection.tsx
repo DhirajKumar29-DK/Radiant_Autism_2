@@ -48,8 +48,8 @@ export default function CareApproachSection() {
     },
     {
       icon: ShieldCheck,
-      title: "OAP Covered & Transparent",
-      desc: "100% OAP funding eligible services with transparent rates and accessible care.",
+      title: "OAP & Private Insurance",
+      desc: "All core programs are eligible under the Ontario Autism Program (OAP), alongside private insurance and out-of-pocket options.",
       color: "from-emerald-500 to-teal-600",
       shadow: "shadow-emerald-500/20",
     },
@@ -69,8 +69,8 @@ export default function CareApproachSection() {
     },
     {
       icon: HandHeart,
-      title: "Ongoing Caregiver Coaching",
-      desc: "Complimentary consultations, workshops, and training for parents of autistic children.",
+      title: "Caregiver & Provider Collaboration",
+      desc: "Initial intake consultations and ongoing collaboration with families, schools, and other service providers.",
       color: "from-amber-500 to-orange-600",
       shadow: "shadow-amber-500/20",
     },
@@ -108,8 +108,7 @@ export default function CareApproachSection() {
             const Icon = pillar.icon;
             return (
               <ScrollReveal key={idx} delay={(idx % 4) * 120} direction="up">
-                <div className="bg-[#FFF8F2] rounded-3xl p-6 border-2 border-[#F6E8DC] shadow-sm hover:shadow-xl hover:border-[#233F8C]/50 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between h-full group cursor-pointer relative overflow-hidden">
-                  <div className="absolute top-0 right-0 w-20 h-20 bg-transparent rounded-full blur-xl pointer-events-none group-hover:bg-[#233F8C]/10 transition-colors" />
+                <div className="bg-[#FFF8F2] rounded-3xl p-6 border-2 border-[#F6E8DC] shadow-sm hover:shadow-xl hover:border-[#233F8C]/50 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between h-full group relative overflow-hidden">
 
                   <div className="space-y-4 relative z-10">
                     {/* Icon Pod */}

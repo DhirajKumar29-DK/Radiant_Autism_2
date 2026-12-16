@@ -92,11 +92,11 @@ const emptyForm = {
   iconName: "Brain",
   image: "",
   shortDescription: "",
-  overviewBadge: "Clinical Overview",
-  overviewHeading: "Understanding Our Approach to This Therapy",
+  overviewBadge: "About Program",
+  overviewHeading: "",
   overviewHighlightsTitle: "Core Program Highlights",
   overviewText: "",
-  features: ["Ages 2 to 20 Years", "Registered Behaviour Analyst", "Target Verbal & Life Skills"] as string[],
+  features: ["Ages 2 Years to 14 Years", "Registered Behaviour Analyst", "Client-Centered Support"] as string[],
   ageGroup: "",
   sessionFormat: "",
   duration: "",
@@ -190,8 +190,8 @@ export default function AdminServicesPage() {
 
     // Overview paragraphs
     let parsedOverview = "";
-    let parsedOverviewBadge = "Clinical Overview";
-    let parsedOverviewHeading = "Understanding Our Approach to This Therapy";
+    let parsedOverviewBadge = "About Program";
+    let parsedOverviewHeading = svc.title || "";
     let parsedHighlightsTitle = "Core Program Highlights";
 
     try {
@@ -203,8 +203,20 @@ export default function AdminServicesPage() {
           if (Array.isArray(parsed.paragraphs)) {
             parsedOverview = parsed.paragraphs.join("\n\n");
           }
-          if (parsed.badge) parsedOverviewBadge = parsed.badge;
-          if (parsed.heading) parsedOverviewHeading = parsed.heading;
+          if (
+            parsed.badge &&
+            parsed.badge !== "Clinical Overview" &&
+            parsed.badge !== "Program Overview"
+          ) {
+            parsedOverviewBadge = parsed.badge;
+          }
+          if (
+            parsed.heading &&
+            parsed.heading !== "Understanding Our Approach to This Therapy" &&
+            parsed.heading !== `About ${svc.title}`
+          ) {
+            parsedOverviewHeading = parsed.heading;
+          }
           if (parsed.highlightsTitle) parsedHighlightsTitle = parsed.highlightsTitle;
         } else {
           parsedOverview = svc.overviewParagraphs;
@@ -216,10 +228,10 @@ export default function AdminServicesPage() {
     if (!parsedOverview && staticFallback?.overviewParagraphs) {
       parsedOverview = staticFallback.overviewParagraphs.join("\n\n");
     }
-    if (staticFallback?.overviewBadge && parsedOverviewBadge === "Clinical Overview") {
+    if (staticFallback?.overviewBadge && parsedOverviewBadge === "About Program") {
       parsedOverviewBadge = staticFallback.overviewBadge;
     }
-    if (staticFallback?.overviewHeading && parsedOverviewHeading === "Understanding Our Approach to This Therapy") {
+    if (staticFallback?.overviewHeading && parsedOverviewHeading === (svc.title || "")) {
       parsedOverviewHeading = staticFallback.overviewHeading;
     }
     if (staticFallback?.overviewHighlightsTitle && parsedHighlightsTitle === "Core Program Highlights") {
@@ -569,8 +581,8 @@ export default function AdminServicesPage() {
         image: formData.image,
         shortDescription: formData.shortDescription || formData.tagline,
         overviewParagraphs: {
-          badge: formData.overviewBadge || "Clinical Overview",
-          heading: formData.overviewHeading || "Understanding Our Approach to This Therapy",
+          badge: formData.overviewBadge || "About Program",
+          heading: formData.overviewHeading.trim() || formData.title,
           highlightsTitle: formData.overviewHighlightsTitle || "Core Program Highlights",
           paragraphs: formData.overviewText
             .split("\n\n")
@@ -940,7 +952,7 @@ export default function AdminServicesPage() {
                 }`}
               >
                 <ListCheck className="w-4 h-4 shrink-0" />
-                <span>3. Parent Checklist</span>
+                <span>3. Areas Covered</span>
               </button>
 
               <button
@@ -1139,7 +1151,7 @@ export default function AdminServicesPage() {
                           onChange={(e) =>
                             setFormData((prev) => ({ ...prev, overviewHeading: e.target.value }))
                           }
-                          placeholder="e.g. Understanding Our Approach to This Therapy"
+                          placeholder="e.g. Life Skills & Group Programs"
                           className="w-full p-3 bg-white border border-slate-200 rounded-xl font-bold text-slate-800 text-sm focus:outline-none focus:border-[#233F8C]"
                         />
                       </div>
@@ -1264,17 +1276,17 @@ export default function AdminServicesPage() {
                     <div className="flex items-center gap-2 text-amber-800">
                       <Sparkles className="w-4 h-4 text-amber-600" />
                       <span className="font-black text-xs uppercase tracking-wider">
-                        Landing Page: Parent Checklist Card (Yellow Box)
+                        Landing Page: Some of the Areas Covered Card (Yellow Box)
                       </span>
                     </div>
                     <p className="text-xs text-amber-900/80 font-medium leading-relaxed">
-                      This checklist appears prominently on the right side of the overview section to help parents recognize whether their child would benefit from this therapy.
+                      This card appears on the right side of the program overview section to highlight key focus areas covered in this service.
                     </p>
                   </div>
 
                   <div className="space-y-1.5">
                     <label className="font-extrabold text-slate-700 uppercase tracking-wider text-[11px]">
-                      Checklist Card Subtitle / Prompt
+                      Areas Covered Intro Subtitle
                     </label>
                     <input
                       type="text"
@@ -1282,7 +1294,7 @@ export default function AdminServicesPage() {
                       onChange={(e) =>
                         setFormData((prev) => ({ ...prev, checklistSubtitle: e.target.value }))
                       }
-                      placeholder="e.g. This therapy is recommended if your child demonstrates:"
+                      placeholder="e.g. Core skills and areas supported in this program:"
                       className="w-full p-3 bg-slate-50 border border-slate-200 rounded-2xl font-bold text-slate-800 text-sm focus:outline-none focus:border-[#233F8C]"
                     />
                   </div>

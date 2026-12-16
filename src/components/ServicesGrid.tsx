@@ -37,11 +37,11 @@ const DEFAULT_SERVICES = [
     image: "/hero_child_therapy.jpg",
     imgAlt: "ABA Therapy session",
     description:
-      "Evidence-based Applied Behaviour Analysis (ABA) targeting functional communication, positive behavior reinforcement, play skills, self-help, and individualized developmental milestones for ages 2 to 20.",
+      "Evidence-based Applied Behaviour Analysis (ABA) targeting functional communication, positive reinforcement, social skills, self-help, and individualized goals for ages 2 years to 14 years.",
     features: [
       "RBA Supervised Clinical Care",
-      "Ages 2 to 20 Years",
-      "Target Verbal & Daily Life Skills",
+      "Ages 2 Years to 14 Years",
+      "OAP & Out-of-Pocket Options",
     ],
   },
   {
@@ -83,19 +83,19 @@ const DEFAULT_SERVICES = [
   {
     id: "life-skills",
     title: "Life Skills & Group Programs",
-    badge: "Ages 9–18 & Groups",
+    badge: "Ages 9–14 & Groups",
     badgeBg: "bg-purple-600",
     iconBg: "bg-purple-600",
     bulletColor: "text-purple-600",
     icon: Compass,
     image: "/gallery_group_play.jpg",
-    imgAlt: "Life skills and social peer group session",
+    imgAlt: "Life skills and small group community engagement session",
     description:
-      "Integrated peer social groups and practical life skills training for ages 9–18, plus pre-employment readiness to build lasting friendship, independence, and career exploration.",
+      "Level-based small groups and community engagement for ages 9–14, building everyday independence in meal preparation, cooking, laundry, locks, money awareness, and public transit.",
     features: [
-      "Ages 9–18 Dedicated Focus",
-      "Structured Peer Social Groups",
-      "Pre-Employment Skills (Prerequisite Needed)",
+      "Ages 9–14 Small Group Focus",
+      "Community Engagement",
+      "Practical Daily Living Skills",
     ],
   },
 ];

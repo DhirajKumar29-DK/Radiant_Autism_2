@@ -10,8 +10,8 @@ export async function getServiceBySlug(slug: string): Promise<ServiceDetail | nu
 
     if (dbSvc) {
       let overviewParagraphs: string[] = [];
-      let overviewBadge = "Clinical Overview";
-      let overviewHeading = "Understanding Our Approach to This Therapy";
+      let overviewBadge = "About Program";
+      let overviewHeading = dbSvc.title;
       let overviewHighlightsTitle = "Core Program Highlights";
 
       try {
@@ -23,8 +23,20 @@ export async function getServiceBySlug(slug: string): Promise<ServiceDetail | nu
             if (Array.isArray(parsed.paragraphs)) {
               overviewParagraphs = parsed.paragraphs;
             }
-            if (parsed.badge) overviewBadge = parsed.badge;
-            if (parsed.heading) overviewHeading = parsed.heading;
+            if (
+              parsed.badge &&
+              parsed.badge !== "Clinical Overview" &&
+              parsed.badge !== "Program Overview"
+            ) {
+              overviewBadge = parsed.badge;
+            }
+            if (
+              parsed.heading &&
+              parsed.heading !== "Understanding Our Approach to This Therapy" &&
+              parsed.heading !== `About ${dbSvc.title}`
+            ) {
+              overviewHeading = parsed.heading;
+            }
             if (parsed.highlightsTitle) overviewHighlightsTitle = parsed.highlightsTitle;
           } else {
             overviewParagraphs = [dbSvc.overviewParagraphs];
@@ -45,11 +57,11 @@ export async function getServiceBySlug(slug: string): Promise<ServiceDetail | nu
       }
 
       let whoNeedsThis = {
-        subtitle: `${dbSvc.title} is recommended if your child demonstrates:`,
+        subtitle: `Key areas supported through ${dbSvc.title}:`,
         signs: [
-          "Needs individualized pediatric clinical support",
-          "Developing verbal and functional communication",
-          "Working towards independence in daily life activities",
+          "Individualized support tailored to each client's abilities",
+          "Developing functional communication and social skills",
+          "Building practical independence in daily living routines",
         ],
       };
       try {
@@ -60,8 +72,8 @@ export async function getServiceBySlug(slug: string): Promise<ServiceDetail | nu
 
       let keyBenefits = [
         {
-          title: "Targeted Clinical Growth",
-          description: "Evidence-based pediatric therapy tailored to developmental milestones.",
+          title: "Client-Centered Growth",
+          description: "Evidence-based support tailored to each client's individual goals and abilities.",
         },
         {
           title: "Registered Clinical Supervision",
@@ -102,8 +114,8 @@ export async function getServiceBySlug(slug: string): Promise<ServiceDetail | nu
         image: dbSvc.image || fallback?.image || "/hero_child_therapy.jpg",
         heroImage: dbSvc.image || fallback?.heroImage || "/hero_child_therapy.jpg",
         shortDescription: dbSvc.shortDescription || fallback?.shortDescription || dbSvc.tagline || "",
-        overviewBadge: overviewBadge || fallback?.overviewBadge || "Clinical Overview",
-        overviewHeading: overviewHeading || fallback?.overviewHeading || "Understanding Our Approach to This Therapy",
+        overviewBadge: overviewBadge || fallback?.overviewBadge || "About Program",
+        overviewHeading: overviewHeading || fallback?.overviewHeading || dbSvc.title,
         overviewHighlightsTitle: overviewHighlightsTitle || fallback?.overviewHighlightsTitle || "Core Program Highlights",
         overviewParagraphs:
           overviewParagraphs.length > 0
@@ -132,8 +144,8 @@ export async function getServiceBySlug(slug: string): Promise<ServiceDetail | nu
           },
           {
             stepNumber: "03",
-            title: "Ongoing Therapy & Data Tracking",
-            description: "Continuous progress monitoring, parent updates, and program refinement.",
+            title: "Ongoing Support & Goal Tracking",
+            description: "Consistent sessions, collaboration with providers as needed, and program refinement.",
           },
           {
             stepNumber: "04",

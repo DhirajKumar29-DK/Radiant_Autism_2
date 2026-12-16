@@ -17,7 +17,7 @@ const TERMS_SECTIONS: LegalSection[] = [
     number: "01",
     title: "Acceptance of Website Terms",
     paragraphs: [
-      "Welcome to the website of Radiant Autism Center ('we', 'our', 'the Center'), operating in Courtice, Ontario, Canada. By browsing this website, reading clinical guides, or submitting an appointment/consultation inquiry, you agree to comply with and be bound by these Terms & Conditions, our Privacy Policy, and our Refund & Cancellation Policy.",
+      "Welcome to the website of Radiant Autism Center ('we', 'our', 'the Center'), operating in Courtice, Ontario, Canada. By browsing this website, reading guides, or submitting an appointment/consultation inquiry, you agree to comply with and be bound by these Terms & Conditions and our Privacy Policy.",
     ],
   },
   {
@@ -55,11 +55,10 @@ const TERMS_SECTIONS: LegalSection[] = [
   {
     id: "fees-oap-insurance",
     number: "05",
-    title: "Clinical Fees, Ontario Autism Program (OAP) & Insurance",
+    title: "Funding Options & Client Service Agreements",
     bullets: [
-      "Fee Transparency: Specific hourly rates, supervision charges, assessment costs, and payment schedules are documented clearly in your individualized Client Service Agreement before therapy begins.",
-      "OAP Core Clinical Services & Private Insurance: While Radiant Autism Center structures clinical services under Registered Behaviour Analyst (RBA, Ontario), SLP, and OT supervision compatible with OAP Core Clinical Services and extended health plans, families remain responsible for confirming their own OAP funding status, invoice deadlines, and insurance policy coverage limits.",
-      "Out-of-Pocket Responsibility: Any balances or late-cancellation charges not covered by OAP or private insurers remain the responsibility of the signing parent/guardian.",
+      "Program & Fee Details After Consultation: Specific program recommendations, fee details, and scheduling terms are discussed after booking an initial consultation and set out clearly in your written Client Service Agreement before services begin.",
+      "Funded & Out-of-Pocket Clients: Radiant Autism Center welcomes both funded clients (Ontario Autism Program and private insurance, where applicable) and out-of-pocket clients. Families remain responsible for confirming their own OAP funding eligibility or private insurance coverage with their provider.",
     ],
   },
   {

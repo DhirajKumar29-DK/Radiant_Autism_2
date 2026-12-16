@@ -171,10 +171,6 @@ export default function Footer() {
                 Privacy Policy
               </Link>
               <span className="text-white/30">•</span>
-              <Link href="/refund-policy" className="hover:text-white transition-colors">
-                Refund Policy
-              </Link>
-              <span className="text-white/30">•</span>
               <Link href="/terms-and-conditions" className="hover:text-white transition-colors">
                 Terms & Conditions
               </Link>
