@@ -83,7 +83,7 @@ const DEFAULT_SERVICES = [
   {
     id: "life-skills",
     title: "Life Skills & Group Programs",
-    badge: "Ages 9–14 & Groups",
+    badge: "Ages 2–14 & Groups",
     badgeBg: "bg-purple-600",
     iconBg: "bg-purple-600",
     bulletColor: "text-purple-600",
@@ -91,9 +91,9 @@ const DEFAULT_SERVICES = [
     image: "/gallery_group_play.jpg",
     imgAlt: "Life skills and small group community engagement session",
     description:
-      "Level-based small groups and community engagement for ages 9–14, building everyday independence in meal preparation, cooking, laundry, locks, money awareness, and public transit.",
+      "Level-based small groups and community engagement for ages 2–14, building everyday independence in meal preparation, cooking, laundry, locks, money awareness, and public transit.",
     features: [
-      "Ages 9–14 Small Group Focus",
+      "Ages 2–14 Small Group Focus",
       "Community Engagement",
       "Practical Daily Living Skills",
     ],
@@ -189,7 +189,7 @@ export default function ServicesGrid({
 
   return (
     <section className="py-10 md:py-14 bg-[#E9F3E6] relative overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-[1480px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
         <ScrollReveal direction="up">
           <SectionHeading
@@ -201,7 +201,7 @@ export default function ServicesGrid({
         </ScrollReveal>
 
         {/* Smart Responsive Cards Grid: 1x4 when 4 cards, 3-per-row centered when 3 or 5+ cards */}
-        <div className="flex flex-wrap justify-center items-stretch gap-5 lg:gap-6 pt-7">
+        <div className="flex flex-wrap justify-center items-stretch gap-4 lg:gap-5 pt-7">
           {displayedServices.map((svc, idx) => {
             const Icon = svc.icon;
             const detailUrl = `/services/${svc.id}`;
@@ -213,7 +213,7 @@ export default function ServicesGrid({
                 direction="up"
                 className={`${itemWidthClass} flex`}
               >
-                <div className="w-full flex-1 bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-sm hover:shadow-xl hover:shadow-[#233F8C]/10 hover:border-[#233F8C] hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div className="w-full flex-1 bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-sm hover:shadow-xl hover:shadow-[#233F8C]/10 hover:border-[#233F8C] hover:ring-2 hover:ring-[#233F8C] hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                   <div>
                     {/* Clickable Image Frame */}
                     <Link href={detailUrl} className="block relative aspect-16/10 w-full overflow-hidden bg-slate-100 group/img">

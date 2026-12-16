@@ -138,29 +138,29 @@ async function main() {
     {
       slug: "life-skills",
       title: "Life Skills & Group Programs",
-      tagline: "Small social groups, community engagement, and practical daily life skills for ages 9–14.",
-      badge: "Ages 9–14 & Groups",
+      tagline: "Small social groups, community engagement, and practical daily life skills for ages 2–14.",
+      badge: "Ages 2–14 & Groups",
       badgeBg: "bg-purple-600",
       iconBg: "bg-purple-600",
       bulletColor: "text-purple-600",
       iconName: "Compass",
       image: "/gallery_group_play.jpg",
       shortDescription:
-        "Level-based small groups and community engagement for ages 9–14, building everyday independence in meal preparation, cooking, laundry, locks, money skills, and public transit.",
+        "Level-based small groups and community engagement for ages 2–14, building everyday independence in meal preparation, cooking, laundry, locks, money skills, and public transit.",
       overviewParagraphs: JSON.stringify({
         badge: "About Program",
         heading: "Life Skills & Group Programs",
         highlightsTitle: "Core Program Highlights",
         paragraphs: [
-          "Our Life Skills & Group Programs help clients aged 9 to 14 develop practical everyday independence through structured instruction tailored to each participant's current skill level.",
+          "Our Life Skills & Group Programs help clients aged 2 to 14 develop practical everyday independence through structured instruction tailored to each participant's current skill level.",
           "Participants practice essential daily routines including meal preparation, basic cooking, doing laundry, safely opening and closing locks, understanding numbers and money, and taking public transit alongside small social groups and community engagement activities."
         ],
       }),
-      ageGroup: "Ages 9 to 14",
+      ageGroup: "Ages 2 to 14",
       sessionFormat: "Small Group & Community Engagement",
       duration: "Based on Program Selection",
       clinicalLead: "RBA & Senior Behaviour Technician Team",
-      features: JSON.stringify(["Ages 9–14 Small Group Focus", "Community Engagement", "Cooking, Laundry & Transit Skills"]),
+      features: JSON.stringify(["Ages 2–14 Small Group Focus", "Community Engagement", "Cooking, Laundry & Transit Skills"]),
       whoNeedsThis: JSON.stringify({
         subtitle: "Key everyday independence and social skills covered:",
         signs: [

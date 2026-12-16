@@ -5,10 +5,13 @@ export async function getServiceBySlug(slug: string): Promise<ServiceDetail | nu
   // 1. Try fetching from Prisma DB
   try {
     const dbSvc = await prisma.service.findFirst({
-      where: { slug, isActive: true },
+      where: { slug },
     });
 
     if (dbSvc) {
+      if (dbSvc.isDeleted || !dbSvc.isActive) {
+        return null;
+      }
       let overviewParagraphs: string[] = [];
       let overviewBadge = "About Program";
       let overviewHeading = dbSvc.title;

@@ -298,7 +298,15 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                 <div className="bg-gradient-to-b from-[#faf6ee] to-[#fffbf2] rounded-3xl p-7 sm:p-8 border-2 border-amber-300/70 shadow-lg shadow-amber-900/5 space-y-6 sticky top-32">
                   <div className="space-y-2">
                     <span className="px-3.5 py-1 rounded-full text-xs font-extrabold bg-amber-200 text-amber-950 uppercase tracking-wider shadow-2xs">
-                      Program Focus
+                      {service.id === "aba-therapy"
+                        ? "OUR ABA THERAPY APPROACH"
+                        : service.id === "speech-therapy"
+                          ? "OUR SPEECH THERAPY APPROACH"
+                          : service.id === "occupational-therapy"
+                            ? "OUR OCCUPATIONAL THERAPY APPROACH"
+                            : service.id === "life-skills"
+                              ? "OUR LIFE SKILLS APPROACH"
+                              : "OUR PROGRAM APPROACH"}
                     </span>
                     <h3 className="text-xl sm:text-2xl font-black text-slate-900 leading-snug">
                       Some of the Areas Covered
@@ -335,12 +343,12 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
 
       {/* 4. 4-Step Clinical Process */}
       <section className="py-8 md:py-12 bg-gradient-to-b from-white via-blue-50/25 to-white border-t border-slate-200/80 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="max-w-[1480px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <ScrollReveal direction="up">
             <SectionHeading
               badgeText="Our Process"
               badgeVariant="blue"
-              title="How We Deliver This Therapy Service Step-By-Step"
+              title="Our Step-By-Step Process"
               subtitle="A structured, transparent clinical roadmap from initial diagnostic intake to independent milestone mastery."
             />
           </ScrollReveal>
@@ -348,7 +356,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
             {service.clinicalProcess.map((proc, idx) => (
               <ScrollReveal key={idx} delay={idx * 120} direction="up">
-                <div className="bg-white rounded-3xl p-7 border-2 border-[#233F8C]/20 shadow-xs hover:shadow-xl hover:shadow-[#233F8C]/10 hover:border-[#233F8C] hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between h-full relative group">
+                <div className="bg-white rounded-3xl p-7 border-2 border-[#233F8C]/20 shadow-xs hover:shadow-xl hover:shadow-[#233F8C]/10 hover:border-[#233F8C] hover:ring-1 hover:ring-[#233F8C] hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between h-full relative group">
                   <div className="space-y-4">
                     <div className="flex items-center justify-between">
                       <span className="text-3xl font-black text-[#233F8C] group-hover:scale-105 transition-transform">

@@ -78,7 +78,7 @@ export default function CareApproachSection() {
 
   return (
     <section className="py-10 md:py-14 bg-white text-slate-900 relative border-y border-slate-200/80 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-[1480px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
         {/* Header Section */}
         <ScrollReveal direction="up">
@@ -103,12 +103,12 @@ export default function CareApproachSection() {
         </ScrollReveal>
 
         {/* 8 Feature Glass Cards Grid (4 Columns x 2 Rows with Staggered Scroll Reveal) */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-8 md:mt-10 max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-8 md:mt-10 mx-auto">
           {pillars.map((pillar, idx) => {
             const Icon = pillar.icon;
             return (
               <ScrollReveal key={idx} delay={(idx % 4) * 120} direction="up">
-                <div className="bg-[#FFF8F2] rounded-3xl p-6 border-2 border-[#F6E8DC] shadow-sm hover:shadow-xl hover:border-[#233F8C]/50 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between h-full group relative overflow-hidden">
+                <div className="bg-[#FFF8F2] rounded-3xl p-6 border-2 border-[#F6E8DC] shadow-sm hover:shadow-xl hover:border-[#233F8C] hover:ring-1 hover:ring-[#233F8C] hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between h-full group relative overflow-hidden">
 
                   <div className="space-y-4 relative z-10">
                     {/* Icon Pod */}
