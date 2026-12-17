@@ -18,7 +18,7 @@ export default function OurApproachProcess() {
       icon: MessageSquareText,
       title: "INITIAL CONSULTATION & REGISTRATION",
       description:
-        "A warm and welcoming consultation and intake registration to understand each child's unique strengths, individual needs, and goals, and recommend the most suitable Radiant Autism programs to support their growth and development.",
+        "A warm intake consultation to understand each child's strengths and goals, and match them with the right Radiant program.",
     },
     {
       id: 2,
@@ -64,7 +64,7 @@ export default function OurApproachProcess() {
               OUR APPROACH
             </h2>
             <div className="w-12 h-1 bg-[#233F8C] rounded-full mx-auto mt-3" />
-            <p className="text-slate-600 text-sm sm:text-base mt-4 font-medium leading-relaxed">
+            <p className="text-slate-600 text-[15px] sm:text-[17px] mt-4 font-medium leading-relaxed">
               A transparent, 5-step clinical roadmap designed to ensure clarity and steady developmental progress.
             </p>
           </div>
@@ -96,25 +96,20 @@ export default function OurApproachProcess() {
               return (
                 <ScrollReveal key={step.id} delay={idx * 120} direction="up">
                   <div className="flex flex-col items-center text-center group cursor-pointer">
-                    {/* Deep Blue Circular Icon Box with Floating Step Badge */}
+                    {/* Deep Blue Circular Icon Box */}
                     <div className="relative">
                       <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-gradient-to-tr from-slate-900 via-[#233F8C] to-[#1a3070] text-white flex items-center justify-center shadow-xl shadow-[#233F8C]/20 group-hover:scale-110 group-hover:bg-[#233F8C] transition-all duration-300 shrink-0 border-4 border-white">
                         <Icon className="w-10 h-10 sm:w-12 sm:h-12 stroke-[1.5]" />
                       </div>
-
-                      {/* Floating Step Number Pill */}
-                      <span className="absolute -top-1 -right-1 px-2.5 py-0.5 rounded-full bg-[#233F8C] text-white text-[11px] font-black font-mono shadow-md border-2 border-white">
-                        {step.stepNum}
-                      </span>
                     </div>
 
                     {/* Step Title */}
-                    <h3 className="mt-5 mb-2 font-black text-slate-900 text-xs sm:text-sm tracking-wider uppercase group-hover:text-[#233F8C] transition-colors leading-snug">
+                    <h3 className="mt-5 mb-2 font-black text-slate-900 text-[13px] sm:text-[15px] tracking-wider uppercase group-hover:text-[#233F8C] transition-colors leading-snug">
                       {step.title}
                     </h3>
 
                     {/* Description */}
-                    <p className="text-slate-600 text-xs leading-relaxed max-w-[220px] mx-auto font-medium">
+                    <p className="text-slate-600 text-[14px] leading-relaxed max-w-[240px] mx-auto font-medium">
                       {step.description}
                     </p>
                   </div>

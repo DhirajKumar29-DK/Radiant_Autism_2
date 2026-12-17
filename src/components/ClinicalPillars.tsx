@@ -95,15 +95,8 @@ export default function ClinicalPillars({ initialPillars }: { initialPillars?: P
                   <div className="absolute -bottom-10 -right-10 w-28 h-28 bg-[#233F8C]/10 rounded-full blur-xl group-hover:scale-150 transition-transform duration-500 pointer-events-none" />
 
                   <div>
-                    {/* Top Row: Number Badge */}
-                    <div className="flex items-center justify-start">
-                      <span className="w-10 h-10 rounded-2xl bg-[#233F8C]/10 text-[#233F8C] font-black text-xs flex items-center justify-center border border-[#233F8C]/25 shadow-xs group-hover:bg-[#233F8C] group-hover:text-white transition-colors duration-300">
-                        {pillar.id || `0${idx + 1}`}
-                      </span>
-                    </div>
-
                     {/* Icon Box */}
-                    <div className="w-14 h-14 rounded-2xl bg-[#233F8C] text-white shadow-lg shadow-[#233F8C]/20 flex items-center justify-center my-6 group-hover:scale-110 transition-transform duration-300">
+                    <div className="w-14 h-14 rounded-2xl bg-[#233F8C] text-white shadow-lg shadow-[#233F8C]/20 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300">
                       <Icon className="w-7 h-7 stroke-[2]" />
                     </div>
 
@@ -113,7 +106,7 @@ export default function ClinicalPillars({ initialPillars }: { initialPillars?: P
                     </h3>
 
                     {/* Description */}
-                    <p className="text-slate-600 text-xs sm:text-sm leading-relaxed pt-2 font-medium">
+                    <p className="text-slate-600 text-[13px] sm:text-[15px] leading-relaxed pt-2 font-medium">
                       {pillar.desc}
                     </p>
                   </div>

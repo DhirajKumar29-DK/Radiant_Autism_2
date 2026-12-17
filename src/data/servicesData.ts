@@ -65,11 +65,10 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
     whoNeedsThis: {
       subtitle: "Key developmental and behavioral areas supported in ABA:",
       signs: [
-        "Delays in speech, verbal communication, or expressing wants/needs",
-        "Difficulty with self-help skills like dressing, feeding, and toilet training",
-        "Challenging behaviors at home or school needing structured reinforcement",
-        "Challenges in turn-taking, interactive play, or social interaction",
-        "Need for data-driven, individualized skill acquisition goals"
+        "Building verbal communication, functional requests, and language skills",
+        "Developing self-help skills such as dressing, feeding, and daily routines",
+        "Using positive reinforcement strategies for home, school, and community success",
+        "Strengthening turn-taking, interactive play, and social engagement"
       ]
     },
     keyBenefits: [
@@ -154,7 +153,6 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
         "Building clear speech sounds, pronunciation, and expressive vocabulary",
         "Strengthening language comprehension and following spoken instructions",
         "Supporting Alternative and Augmentative Communication (AAC) strategies",
-        "Addressing speech fluency and oral-motor coordination goals",
         "Developing social conversation, turn-taking, and functional communication"
       ]
     },
@@ -234,13 +232,12 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
     clinicalLead: "Saghar Baqizada (Registered Occupational Therapist)",
     features: ["Registered OT Lead", "Sensory Regulation", "Fine & Gross Motor Skills"],
     whoNeedsThis: {
-      subtitle: "Occupational Therapy is recommended if your child demonstrates:",
+      subtitle: "Supporting motor, sensory, and daily independence goals through individualized care:",
       signs: [
-        "Sensory processing sensitivities (overwhelmed by noise, textures, lights)",
-        "Difficulty with fine motor skills like holding a pencil, cutting, or buttoning",
-        "Gross motor challenges with balance, jumping, catching, or core strength",
-        "Trouble staying calm and self-regulating during emotional meltdowns",
-        "Delays in mastering independent self-care routines (eating, dressing)"
+        "Sensory processing support for sound, textures, movement, and focus",
+        "Fine motor skills including pencil grasp, cutting, and buttoning",
+        "Gross motor strength, balance, and physical coordination",
+        "Independent self-care routines and emotional self-regulation strategies"
       ]
     },
     keyBenefits: [
@@ -326,12 +323,10 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
     whoNeedsThis: {
       subtitle: "Key everyday independence and social skills covered in this program:",
       signs: [
-        "Meal preparation, safe kitchen routines, and basic cooking skills",
-        "Household tasks including sorting, washing, and folding laundry",
-        "Using locks and keys safely along with personal organization routines",
+        "Meal preparation, safe kitchen habits, and basic cooking skills",
+        "Laundry routines, opening and closing door locks, and household organization",
         "Understanding numbers, making purchases, and practical money handling",
-        "Public bus navigation, safety awareness, and community engagement",
-        "Small group communication, turn-taking, and confidence with peers"
+        "Taking public transit safely and small group community engagement"
       ]
     },
     keyBenefits: [

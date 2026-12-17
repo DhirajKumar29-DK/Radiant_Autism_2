@@ -369,7 +369,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                     <h3 className="text-base font-black text-slate-900 leading-snug group-hover:text-[#233F8C] transition-colors">
                       {proc.title}
                     </h3>
-                    <p className="text-slate-700 text-[13px] font-medium leading-relaxed">
+                    <p className="text-slate-700 text-[14px] font-medium leading-relaxed">
                       {proc.description}
                     </p>
                   </div>

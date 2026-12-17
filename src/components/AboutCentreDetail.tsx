@@ -143,7 +143,7 @@ export default function AboutCentreDetail({ initialData }: { initialData?: Parti
                   <span>{detail.badgeText || "About Radiant Autism Center"}</span>
                 </div>
 
-                <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-black text-slate-900 tracking-tight leading-[1.12]">
+                <h2 className="text-2xl sm:text-3xl lg:text-[31px] xl:text-[34px] font-black text-slate-900 tracking-tight leading-[1.15]">
                   {detail.title}
                 </h2>
 
@@ -187,11 +187,11 @@ export default function AboutCentreDetail({ initialData }: { initialData?: Parti
                   <span>{detail.facilityHeading ? "Facility Highlights" : "Designed for Learning & Comfort"}</span>
                 </div>
 
-                <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-black text-slate-900 tracking-tight leading-[1.12]">
+                <h2 className="text-2xl sm:text-3xl lg:text-[31px] xl:text-[34px] font-black text-slate-900 tracking-tight leading-[1.15]">
                   {detail.facilityHeading || "Our Purpose-Built Facility & Spaces"}
                 </h2>
 
-                <div className="text-slate-600 text-base sm:text-lg leading-[1.75] font-normal whitespace-pre-line">
+                <div className="text-slate-800 text-base sm:text-[17px] leading-[1.7] font-medium whitespace-pre-line">
                   {detail.facilityDesc}
                 </div>
 

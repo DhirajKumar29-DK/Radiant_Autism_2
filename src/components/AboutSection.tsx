@@ -131,7 +131,7 @@ export default function AboutSection({ initialData }: { initialData?: AboutData 
                   <span>{about.badgeText}</span>
                 </div>
 
-                <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-black text-slate-900 tracking-tight leading-[1.12]">
+                <h2 className="text-3xl sm:text-4xl lg:text-[38px] xl:text-[40px] font-black text-slate-900 tracking-tight leading-[1.13]">
                   {about.title}
                 </h2>
 
