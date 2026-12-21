@@ -12,7 +12,7 @@ const getSocialLinks = (isMd: boolean) => {
   return [
     {
       label: "Facebook",
-      href: "https://facebook.com/radiantautism",
+      href: "#",
       hoverBgClass: "bg-[#1877F2]",
       icon: (
         <svg className={`${iconDim} text-white`} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -22,7 +22,7 @@ const getSocialLinks = (isMd: boolean) => {
     },
     {
       label: "Instagram",
-      href: "https://instagram.com/radiantautism",
+      href: "#",
       hoverBgClass: "bg-[linear-gradient(45deg,#ff9a3c_0%,#fd3a69_50%,#a832db_100%)]",
       icon: (
         <svg
@@ -43,7 +43,7 @@ const getSocialLinks = (isMd: boolean) => {
     },
     {
       label: "YouTube",
-      href: "https://youtube.com/@radiantautism",
+      href: "#",
       hoverBgClass: "bg-[#FF0000]",
       icon: (
         <svg className={ytDim} viewBox="0 0 24 24" aria-hidden="true">
@@ -60,7 +60,7 @@ const getSocialLinks = (isMd: boolean) => {
     },
     {
       label: "LinkedIn",
-      href: "https://linkedin.com/company/radiantautism",
+      href: "#",
       hoverBgClass: "bg-[#0A66C2]",
       icon: (
         <svg className={`${iconDim} text-white`} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -70,7 +70,7 @@ const getSocialLinks = (isMd: boolean) => {
     },
     {
       label: "X",
-      href: "https://x.com/radiantautism",
+      href: "#",
       hoverBgClass: "bg-black",
       icon: (
         <svg
@@ -100,8 +100,8 @@ export default function SocialIcons({ size = "sm", className = "" }: SocialIcons
         <a
           key={social.label}
           href={social.href}
-          target="_blank"
-          rel="noopener noreferrer"
+          target={social.href === "#" ? undefined : "_blank"}
+          rel={social.href === "#" ? undefined : "noopener noreferrer"}
           aria-label={social.label}
           title={social.label}
           className={`group relative overflow-hidden ${btnSize} rounded-full bg-white/15 ring-1 ring-white/25 flex items-center justify-center shadow-xs transition-all duration-200 hover:scale-110 hover:ring-white/40`}

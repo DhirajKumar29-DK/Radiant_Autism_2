@@ -88,10 +88,10 @@ export default async function ContactPage() {
                   <div className="w-9 h-9 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
                     <MapPin className="w-4 h-4" />
                   </div>
-                  <h3 className="font-extrabold text-base sm:text-lg text-white">Visit Center</h3>
+                  <h3 className="font-extrabold text-base sm:text-lg text-white">Visit Our Center</h3>
                 </div>
                 <div className="space-y-1 text-sm text-slate-300 leading-relaxed">
-                  <p className="font-semibold text-white">Radiant Autism Center — Courtice, Ontario</p>
+                  <p className="font-semibold text-white">Radiant Autism Center, Courtice, Ontario</p>
                   <p className="text-slate-400">Accessible clinical facility with free on-site parking.</p>
                 </div>
                 <a
@@ -110,11 +110,11 @@ export default async function ContactPage() {
                   <div className="w-9 h-9 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0">
                     <Clock className="w-4 h-4" />
                   </div>
-                  <h3 className="font-extrabold text-base sm:text-lg text-white">Operating Hours</h3>
+                  <h3 className="font-extrabold text-base sm:text-lg text-white">Hours of Operation</h3>
                 </div>
                 <div className="space-y-1.5 text-sm">
                   <div className="flex items-center justify-between gap-4 text-slate-300">
-                    <span>Mon – Fri</span>
+                    <span>Monday – Friday</span>
                     <span className="font-semibold text-white">8:00 AM – 6:00 PM</span>
                   </div>
                   <div className="flex items-center justify-between gap-4 text-slate-300">
@@ -123,7 +123,7 @@ export default async function ContactPage() {
                   </div>
                   <div className="flex items-center justify-between gap-4 text-slate-400">
                     <span>Sunday</span>
-                    <span>Closed (On-call urgent)</span>
+                    <span>Closed (on call for urgent matters)</span>
                   </div>
                 </div>
               </div>

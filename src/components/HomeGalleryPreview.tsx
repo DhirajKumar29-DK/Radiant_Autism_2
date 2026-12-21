@@ -13,7 +13,7 @@ const DEFAULT_GALLERY_PHOTOS = [
   },
   {
     id: 2,
-    title: "Play-Based 1:1 ABA Learning Room",
+    title: "Play-Based One-on-One ABA Learning Room",
     category: "ABA Therapy",
     image: "/hero_child_therapy.jpg",
   },
@@ -97,7 +97,7 @@ export default function HomeGalleryPreview() {
             </h2>
 
             <p className="text-slate-100/90 text-base sm:text-lg leading-[1.65] font-medium">
-              Take a visual glimpse into our sensory gyms, 1:1 learning rooms, group activity areas, and cheerful child development environment.
+              Take a look inside our sensory gyms, one-on-one learning rooms, group activity areas, and cheerful child development space.
             </p>
           </div>
         </ScrollReveal>

@@ -21,7 +21,7 @@ export default function CareApproachSection() {
     {
       icon: Heart,
       title: "Personalized & Holistic Care",
-      desc: "Individualized therapy plans designed around each child's unique strengths, needs, and developmental goals.",
+      desc: "Therapy plans built around each child's unique strengths, needs, and developmental goals.",
       color: "from-sky-500 to-blue-600",
       shadow: "shadow-blue-500/20",
     },
@@ -35,7 +35,7 @@ export default function CareApproachSection() {
     {
       icon: Award,
       title: "Experienced Clinical Team",
-      desc: "Compassionate, individualized support delivered by qualified professionals dedicated to each child's development.",
+      desc: "Compassionate, individualized support from qualified professionals dedicated to each child's development.",
       color: "from-indigo-600 to-purple-600",
       shadow: "shadow-purple-500/20",
     },
@@ -49,21 +49,21 @@ export default function CareApproachSection() {
     {
       icon: ShieldCheck,
       title: "OAP & Private Insurance",
-      desc: "We welcome families exploring service funding through the Ontario Autism Program (OAP), private insurance, and private-pay options.",
+      desc: "We welcome families exploring funding through the Ontario Autism Program (OAP), private insurance, and private-pay options.",
       color: "from-emerald-500 to-teal-600",
       shadow: "shadow-emerald-500/20",
     },
     {
       icon: Building2,
       title: "Community Outreach Support",
-      desc: "A supportive environment that encourages social interaction, shared experiences, and opportunities for meaningful development.",
+      desc: "A supportive environment that encourages social interaction, shared experiences, and opportunities for meaningful growth.",
       color: "from-teal-600 to-sky-600",
       shadow: "shadow-teal-500/20",
     },
     {
       icon: FileCheck2,
       title: "Evidence-Based Approach",
-      desc: "Therapeutic approaches informed by established research, with individual progress monitored through appropriate assessment and ongoing evaluation.",
+      desc: "Therapy methods grounded in established research, with each child's progress tracked through appropriate assessment and ongoing evaluation.",
       color: "from-sky-600 to-blue-600",
       shadow: "shadow-sky-500/20",
     },
@@ -89,11 +89,11 @@ export default function CareApproachSection() {
             </div>
 
             <h3 className="text-2xl sm:text-4xl font-serif text-[#233F8C] font-medium tracking-tight">
-              The Radiant Approach To Care
+              The Radiant Approach to Care
             </h3>
 
             <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-black text-slate-900 tracking-tight leading-[1.3] py-1 bg-gradient-to-r from-slate-900 via-[#233F8C] to-slate-900 bg-clip-text text-transparent">
-              Going Above & Beyond For Every Child
+              Going Above and Beyond for Every Child
             </h2>
 
             <p className="text-slate-600 text-base sm:text-lg leading-[1.65] max-w-2xl mx-auto font-medium">
@@ -147,7 +147,7 @@ export default function CareApproachSection() {
               href="/contact"
               className="inline-flex items-center gap-2.5 px-9 py-4 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-black text-xs sm:text-sm tracking-wider shadow-lg shadow-[#233F8C]/25 hover:shadow-xl hover:shadow-[#233F8C]/40 transition-all transform hover:-translate-y-0.5 group"
             >
-              <span>Get Started With Radiant Today</span>
+              <span>Get Started with Radiant Today</span>
               <ArrowRight className="w-4.5 h-4.5 group-hover:translate-x-1 transition-transform" />
             </Link>
           </div>

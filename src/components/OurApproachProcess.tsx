@@ -18,7 +18,7 @@ export default function OurApproachProcess() {
       icon: MessageSquareText,
       title: "INITIAL CONSULTATION & REGISTRATION",
       description:
-        "A warm intake consultation to understand each child's strengths and goals, and match them with the right Radiant program.",
+        "A warm intake consultation to understand your child's strengths and goals and match them with the right Radiant program.",
     },
     {
       id: 2,
@@ -26,7 +26,7 @@ export default function OurApproachProcess() {
       icon: FileBadge,
       title: "CLINICAL ASSESSMENT",
       description:
-        "A comprehensive assessment conducted by our registered clinical team to evaluate current abilities and developmental milestones.",
+        "A comprehensive evaluation by our registered clinical team of current abilities and developmental milestones.",
     },
     {
       id: 3,
@@ -34,7 +34,7 @@ export default function OurApproachProcess() {
       icon: ClipboardCheck,
       title: "PERSONALIZED PLANNING",
       description:
-        "A collaborative session to craft an individualized, goal-focused therapy roadmap tailored to your family's priorities.",
+        "A collaborative session to create an individualized, goal-focused therapy roadmap based on your family's priorities.",
     },
     {
       id: 4,
@@ -42,7 +42,7 @@ export default function OurApproachProcess() {
       icon: Brain,
       title: "ACTIVE TREATMENT",
       description:
-        "Evidence-based therapy sessions delivered in a structured, nurturing setting to foster communication, daily skills, and growth.",
+        "Evidence-based therapy sessions in a structured, nurturing setting to build communication, daily living skills, and growth.",
     },
     {
       id: 5,
@@ -50,7 +50,7 @@ export default function OurApproachProcess() {
       icon: HeartHandshake,
       title: "ONGOING SUPPORT",
       description:
-        "Regular progress reviews, parent coaching, and continuous clinical adjustments to ensure steady long-term success.",
+        "Regular progress reviews, parent coaching, and ongoing clinical adjustments to support steady, long-term success.",
     },
   ];
 

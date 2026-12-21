@@ -34,15 +34,15 @@ const DEFAULT_DETAIL: AboutDetailData = {
   description1: DEFAULT_ABOUT_DESCRIPTION_1,
   centerImage: DEFAULT_ABOUT_IMAGE,
   highlights: DEFAULT_ABOUT_HIGHLIGHTS,
-  facilityHeading: "Our Purpose-Built Facility & Spaces",
+  facilityHeading: "A Modern, Sensory-Rich Clinical Environment",
   facilityDesc:
-    "Our Radiant Autism Center facility offers purpose-built space thoughtfully designed to support learning, sensory comfort, dignity, and child safety.",
+    "Our center features custom sensory play and movement areas, private one-on-one learning rooms, gross motor play zones, and comfortable family areas designed for safety, focus, and warmth.",
   facilityImage: "/gallery_sensory_gym.jpg",
   facilityPoints: [
-    "On-site large gymnasium area for gross motor skills, movement, and play.",
-    "A dedicated life skills area to practice real-world daily routines (self-care, dressing, structured tasks).",
+    "A dedicated space where children can explore movement, develop coordination, and enjoy active play.",
+    "A dedicated life skills area to practice real-world daily routines (self-care, dressing, and structured tasks).",
     "Sensory integration rooms equipped with swings, foam pits, and sensory regulation tools.",
-    "Quiet 1:1 learning suites designed for focused ABA and Speech-Language sessions.",
+    "Quiet one-on-one learning rooms designed for focused ABA and speech-language sessions.",
   ],
 };
 
@@ -177,53 +177,61 @@ export default function AboutCentreDetail({ initialData }: { initialData?: Parti
           </div>
         </div>
 
-        {/* Row 2: Text Left + Image Right (Our Purpose-Built Facility & Spaces) */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          <div className="lg:col-span-6 space-y-6 order-2 lg:order-1">
-            <ScrollReveal direction="right">
-              <div className="space-y-4">
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#233F8C]/10 text-[#233F8C] border border-[#233F8C]/25 text-xs font-black tracking-wide">
-                  <HeartHandshake className="w-4 h-4 text-[#233F8C]" />
-                  <span>{detail.facilityHeading ? "Facility Highlights" : "Designed for Learning & Comfort"}</span>
-                </div>
+        {/* Row 2: Centered Header + Points Left & Image Right (Our Purpose-Built Facility & Spaces) */}
+        <div className="space-y-10">
+          <ScrollReveal direction="up">
+            <div className="text-center space-y-4 max-w-3xl mx-auto">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#233F8C]/10 text-[#233F8C] border border-[#233F8C]/25 text-xs font-black tracking-wide">
+                <HeartHandshake className="w-4 h-4 text-[#233F8C]" />
+                <span>{detail.facilityHeading ? "Facility Highlights" : "Designed for Learning & Comfort"}</span>
+              </div>
 
-                <h2 className="text-2xl sm:text-3xl lg:text-[31px] xl:text-[34px] font-black text-slate-900 tracking-tight leading-[1.15]">
-                  {detail.facilityHeading || "Our Purpose-Built Facility & Spaces"}
-                </h2>
+              <h2 className="text-2xl sm:text-3xl lg:text-[31px] xl:text-[34px] font-black text-slate-900 tracking-tight leading-[1.15]">
+                {detail.facilityHeading || "Our Purpose-Built Facility & Spaces"}
+              </h2>
 
-                <div className="text-slate-800 text-base sm:text-[17px] leading-[1.7] font-medium whitespace-pre-line">
-                  {detail.facilityDesc}
-                </div>
+              <div className="text-slate-800 text-base sm:text-[17px] leading-[1.7] font-medium whitespace-pre-line">
+                {detail.facilityDesc}
+              </div>
+            </div>
+          </ScrollReveal>
 
-                {/* DYNAMIC FACILITY POINTS FROM DATABASE */}
-                <div className="space-y-3 pt-2">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            {/* Left Column: All Facility Points */}
+            <div className="lg:col-span-5 order-2 lg:order-1">
+              <ScrollReveal direction="right" delay={100}>
+                <div className="space-y-3">
                   {detail.facilityPoints.map((item, idx) => (
-                    <div key={idx} className="flex items-start gap-3 p-3 rounded-2xl bg-slate-50 border border-slate-200/80">
+                    <div
+                      key={idx}
+                      className="flex items-start gap-3 p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-2xs"
+                    >
                       <CheckCircle2 className="w-5 h-5 text-[#233F8C] shrink-0 mt-0.5" />
                       <span className="text-slate-800 text-sm font-bold leading-normal">{item}</span>
                     </div>
                   ))}
                 </div>
-              </div>
-            </ScrollReveal>
-          </div>
+              </ScrollReveal>
+            </div>
 
-          <div className="lg:col-span-6 order-1 lg:order-2">
-            <ScrollReveal direction="left">
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-slate-100 group">
-                <div className="aspect-4/3 w-full overflow-hidden">
-                  <img
-                    src={detail.facilityImage || "/gallery_sensory_gym.jpg"}
-                    alt="Sensory gym equipment and play facility"
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
+            {/* Right Column: Facility Image */}
+            <div className="lg:col-span-7 order-1 lg:order-2">
+              <ScrollReveal direction="left" delay={100}>
+                <div className="w-full max-w-[600px] mx-auto lg:ml-auto relative rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-slate-100 group">
+                  <div className="aspect-video w-full overflow-hidden">
+                    <img
+                      src={detail.facilityImage || "/gallery_sensory_gym.jpg"}
+                      alt="Sensory gym equipment and play facility"
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="absolute top-3.5 left-3.5 bg-slate-900/85 backdrop-blur-md border border-white/20 text-white px-3 py-1 rounded-full text-xs font-extrabold shadow-md flex items-center gap-2">
+                    <Building className="w-3.5 h-3.5 text-blue-400" />
+                    <span>Sensory Gym & Play Space</span>
+                  </div>
                 </div>
-                <div className="absolute top-4 left-4 bg-slate-900/85 backdrop-blur-md border border-white/20 text-white px-3.5 py-1.5 rounded-full text-xs font-extrabold shadow-md flex items-center gap-2">
-                  <Building className="w-4 h-4 text-blue-400" />
-                  <span>Sensory Gym & Play Space</span>
-                </div>
-              </div>
-            </ScrollReveal>
+              </ScrollReveal>
+            </div>
           </div>
         </div>
       </div>

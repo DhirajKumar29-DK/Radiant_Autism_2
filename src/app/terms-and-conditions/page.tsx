@@ -17,7 +17,7 @@ const TERMS_SECTIONS: LegalSection[] = [
     number: "01",
     title: "Acceptance of Website Terms",
     paragraphs: [
-      "Welcome to the website of Radiant Autism Center ('we', 'our', 'the Center'), operating in Courtice, Ontario, Canada. By browsing this website, reading guides, or submitting an appointment/consultation inquiry, you agree to comply with and be bound by these Terms & Conditions and our Privacy Policy.",
+      "Welcome to the website of Radiant Autism Center ('we,' 'our,' 'the Center'), operating in Courtice, Ontario, Canada. By browsing this website, reading guides, or submitting an appointment or consultation inquiry, you agree to comply with and be bound by these Terms & Conditions and our Privacy Policy.",
     ],
   },
   {
@@ -25,12 +25,12 @@ const TERMS_SECTIONS: LegalSection[] = [
     number: "02",
     title: "Medical, Diagnostic & Emergency Disclaimer",
     paragraphs: [
-      "All program descriptions, blog articles, therapeutic summaries, and developmental guides published on this website are provided strictly for general educational and informational purposes.",
-      "Website content does NOT constitute medical advice, psychological diagnosis, psychiatric evaluation, or individualized behavioral prescriptions. Always consult qualified regulated healthcare professionals regarding your child's specific clinical needs.",
+      "All program descriptions, blog articles, therapy summaries, and developmental guides published on this website are provided strictly for general educational and informational purposes.",
+      "Website content does NOT constitute medical advice, psychological diagnosis, psychiatric evaluation, or individualized behavioral prescriptions. Always consult qualified, regulated healthcare professionals regarding your child's specific clinical needs.",
     ],
     callout: {
       type: "warning",
-      title: "Not an Emergency Service — Call 911 in Crisis",
+      title: "Not an Emergency Service: Call 911 in a Crisis",
       text: "Our website contact form, email links, and scheduling desk are NOT monitored for urgent medical or behavioral emergencies. If your child or family faces an immediate safety, medical, or mental health emergency in Ontario, call 911 immediately or go to your nearest hospital emergency room.",
     },
   },
@@ -39,8 +39,8 @@ const TERMS_SECTIONS: LegalSection[] = [
     number: "03",
     title: "Website Inquiries vs. Formal Client Service Agreements",
     paragraphs: [
-      "Submitting an online booking or consultation inquiry creates an initial scheduling request only—it does NOT automatically establish a therapist-client relationship or guarantee immediate program placement.",
-      "Active therapy services (ABA, Speech-Language Pathology, Occupational Therapy, or Group Programs) commence only after clinical intake review, scheduling confirmation, and execution of a written Client Service Agreement and Informed Consent Form.",
+      "Submitting an online booking or consultation inquiry creates an initial scheduling request only. It does NOT automatically establish a therapist-client relationship or guarantee immediate program placement.",
+      "Active therapy services (ABA, Speech-Language Pathology, Occupational Therapy, or Group Programs) begin only after clinical intake review, scheduling confirmation, and signing of a written Client Service Agreement and Informed Consent Form.",
     ],
   },
   {
@@ -48,7 +48,7 @@ const TERMS_SECTIONS: LegalSection[] = [
     number: "04",
     title: "Parent, Guardian & Age of Majority Eligibility",
     paragraphs: [
-      "Appointment bookings and consultation forms on this website may only be submitted by adults aged 18 years or older who are the parent, legal guardian, or legally authorized Substitute Decision-Maker for the child under Ontario law.",
+      "Appointment bookings and consultation forms on this website may only be submitted by adults age 18 or older who are the parent, legal guardian, or legally authorized Substitute Decision-Maker for the child under Ontario law.",
       "You agree to provide accurate, truthful contact and intake information when submitting consultation forms.",
     ],
   },
@@ -57,7 +57,7 @@ const TERMS_SECTIONS: LegalSection[] = [
     number: "05",
     title: "Funding Options & Client Service Agreements",
     bullets: [
-      "Program & Fee Details After Consultation: Specific program recommendations, fee details, and scheduling terms are discussed after booking an initial consultation and set out clearly in your written Client Service Agreement before services begin.",
+      "Program & Fee Details After Consultation: Specific program recommendations, fee details, and scheduling terms are discussed after you book an initial consultation and are clearly set out in your written Client Service Agreement before services begin.",
       "Funded & Out-of-Pocket Clients: Radiant Autism Center welcomes both funded clients (Ontario Autism Program and private insurance, where applicable) and out-of-pocket clients. Families remain responsible for confirming their own OAP funding eligibility or private insurance coverage with their provider.",
     ],
   },
@@ -67,7 +67,7 @@ const TERMS_SECTIONS: LegalSection[] = [
     title: "Intellectual Property & Acceptable Use",
     bullets: [
       "Ownership: All text, curriculum descriptions, branding, logos ('RADIANT AUTISM CENTER'), educational articles, and layout elements on this website are the protected intellectual property of Radiant Autism Center or its licensors.",
-      "Restrictions: You may view and print pages for personal family reference only. Automated data scraping, unauthorized commercial reproduction, impersonation, or submitting spam/abusive content through contact forms is strictly prohibited.",
+      "Restrictions: You may view and print pages for personal family reference only. Automated data scraping, unauthorized commercial reproduction, impersonation, or submitting spam or abusive content through contact forms is strictly prohibited.",
     ],
   },
   {
@@ -75,7 +75,7 @@ const TERMS_SECTIONS: LegalSection[] = [
     number: "07",
     title: "Third-Party Links, Maps & Communication Tools",
     paragraphs: [
-      "Our website includes convenience integrations such as Google Maps directions to Courtice, Ontario, and direct Gmail compose links. Radiant Autism Center does not control the uptime, security, or privacy practices of external third-party platforms.",
+      "Our website includes convenience features such as Google Maps directions to Courtice, Ontario, and direct Gmail compose links. Radiant Autism Center does not control the uptime, security, or privacy practices of external third-party platforms.",
     ],
   },
   {
@@ -95,7 +95,7 @@ export default function TermsConditionsPage() {
       activeSlug="terms-and-conditions"
       badge="Ontario Healthcare & Website Terms"
       title="Terms & Conditions"
-      subtitle="Terms of website use, medical and emergency disclaimers, Ontario Autism Program (OAP) responsibilities, and governing law for Radiant Autism Center."
+      subtitle="Website terms of use, medical and emergency disclaimers, Ontario Autism Program (OAP) responsibilities, and governing law for Radiant Autism Center."
       lastUpdated="December 2026"
       sections={TERMS_SECTIONS}
       topAlert={{

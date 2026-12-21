@@ -79,7 +79,7 @@ export default function ClinicalPillars({ initialPillars }: { initialPillars?: P
             </h2>
 
             <p className="text-slate-600 text-base sm:text-lg leading-[1.65] font-medium">
-              We uphold evidence-based local clinical standards to ensure every client receives gentle, respectful, and compassionate support.
+              We uphold evidence-based local clinical standards so every client receives gentle, respectful, and compassionate support.
             </p>
           </div>
         </ScrollReveal>

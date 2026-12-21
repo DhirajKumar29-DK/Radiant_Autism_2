@@ -42,7 +42,7 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
   "aba-therapy": {
     id: "aba-therapy",
     title: "ABA Therapy (Applied Behavior Analysis)",
-    tagline: "Evidence-based Applied Behavior Analysis for autism & developmental goals.",
+    tagline: "Evidence-based Applied Behavior Analysis for autism and developmental goals.",
     badge: "OAP Covered",
     badgeBg: "bg-blue-600",
     iconBg: "bg-blue-600",
@@ -51,23 +51,24 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
     image: "/hero_child_therapy.jpg",
     heroImage: "/hero_child_therapy.jpg",
     shortDescription:
-      "Client-centered Applied Behaviour Analysis (ABA) using research-based methods to target communication, self-help, play, and social goals for ages 2 years to 14 years.",
+      "Client-centered Applied Behavior Analysis (ABA) using research-based methods to target communication, self-help, play, and social goals for ages 2 to 14.",
     overviewParagraphs: [
-      "Applied Behaviour Analysis (ABA) is a scientific, client-centered approach to understanding behaviour and building meaningful skills. At Radiant Autism Center, our ABA programs target each client's individual goals across verbal communication, self-help, play, academics, and social skills.",
-      "We utilize positive reinforcement and motivating, structured activities to support steady growth safely and ethically. All ABA programs are supervised by a Registered Behaviour Analyst (RBA, Ontario) to ensure clinical quality and individualized progress.",
-      "We support clients with ASD and other developmental needs aged 2 years to 14 years through 1:1 and small group sessions, welcoming funded (OAP / private insurance) and out-of-pocket clients."
+      "Applied Behavior Analysis (ABA) is a scientific, client-centered approach to understanding behavior and building meaningful everyday skills for children ages 2 to 14.",
+      "Using positive reinforcement and motivating, structured activities, our programs target verbal communication, self-help, play, academics, and social skills, all supervised by a Registered Behaviour Analyst (RBA, Ontario).",
+      "Our team also works with schools, families, and other service providers as needed to support consistent progress across settings.",
+      "We welcome OAP-funded families, privately insured clients, and self-pay clients."
     ],
-    ageGroup: "2 Years to 14 Years",
-    sessionFormat: "1:1 & Small Group Individualized Sessions",
-    duration: "Based on Program Selection",
-    clinicalLead: "Jesenia Duran, RBA (Registered Behaviour Analyst, Ontario)",
-    features: ["Ages 2 Years to 14 Years", "Registered Behaviour Analyst", "Client-Centered Goals"],
+    ageGroup: "2 to 14 years",
+    sessionFormat: "One-on-one and small group sessions",
+    duration: "Depends on the program selected",
+    clinicalLead: "RBA (Registered Behaviour Analyst, Ontario)",
+    features: ["Ages 2 to 14", "Registered Behaviour Analyst", "Client-Centered Goals"],
     whoNeedsThis: {
-      subtitle: "Key developmental and behavioral areas supported in ABA:",
+      subtitle: "Supporting meaningful developmental and behavioral goals through individualized care:",
       signs: [
         "Building verbal communication, functional requests, and language skills",
         "Developing self-help skills such as dressing, feeding, and daily routines",
-        "Using positive reinforcement strategies for home, school, and community success",
+        "Using positive reinforcement strategies for success at home, at school, and in the community",
         "Strengthening turn-taking, interactive play, and social engagement"
       ]
     },
@@ -93,28 +94,28 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
       {
         stepNumber: "01",
         title: "Initial Intake & Assessment",
-        description: "Evaluating current skill levels, motivation factors, and communication baseline."
+        description: "Evaluating current skill levels, motivation, and communication baseline."
       },
       {
         stepNumber: "02",
         title: "Individualized Goal Setting",
-        description: "Formulating targeted, socially significant goals across play, verbal, and life skills."
+        description: "Creating targeted, socially meaningful goals across play, verbal, and life skills."
       },
       {
         stepNumber: "03",
         title: "Active Clinical Sessions",
-        description: "Engaging 1:1 sessions utilizing natural environment teaching and play-based reinforcement."
+        description: "Engaging one-on-one sessions that use natural environment teaching and play-based reinforcement."
       },
       {
         stepNumber: "04",
         title: "Progress Tracking & Parent Review",
-        description: "Continuous data collection and regular RBA supervisory parent progress meetings."
+        description: "Ongoing data collection and regular parent progress meetings led by the supervising RBA."
       }
     ],
     faqs: [
       {
         question: "What age group is eligible for ABA/IBI therapy?",
-        answer: "We support neurodivergent individuals (Autism, ADHD, ADD, ID) from 2 years old up to 20 years old."
+        answer: "We support neurodivergent individuals (Autism, ADHD, ADD, ID) from 2 years old up to 14 years old."
       },
       {
         question: "Is ABA Therapy covered by OAP funding?",
@@ -125,8 +126,8 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
 
   "speech-therapy": {
     id: "speech-therapy",
-    title: "Speech and Language Service (SLP)",
-    tagline: "Fun, effective speech & language therapy combining SLP expertise with ABA practices.",
+    title: "Speech and Language Services (SLP)",
+    tagline: "Fun, effective speech and language therapy that combines SLP expertise with ABA practices.",
     badge: "Communication Care",
     badgeBg: "bg-teal-600",
     iconBg: "bg-teal-600",
@@ -135,24 +136,24 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
     image: "/hero_speech_therapy.jpg",
     heroImage: "/hero_speech_therapy.jpg",
     shortDescription:
-      "Trusted standardized assessments and individualized treatment combining Speech-Language Pathology (SLP) and ABA practices to make communication fun and effective.",
+      "Trusted standardized assessments and individualized treatment that combine Speech-Language Pathology (SLP) and ABA practices to make communication fun and effective.",
     overviewParagraphs: [
-      "Our Speech and Language Service (SLP) program supports clients ages 2–14 in developing stronger communication skills through individualized, client-centered care.",
-      "Using evidence-based approaches coordinated with ABA practices, sessions focus on each client's unique communication needs and goals—supporting speech clarity, language development, fluency, and Alternative and Augmentative Communication (AAC).",
-      "Our team works closely with families and other service providers when needed to support consistent communication across home, school, and community settings.",
-      "We welcome OAP-funded families, privately insured clients (please check with your provider), and out-of-pocket clients."
+      "Our Speech and Language Services (SLP) program helps children ages 2–14 develop stronger communication skills through individualized, client-centered care.",
+      "Using evidence-based approaches coordinated with ABA practices, sessions focus on each client's unique communication needs and goals, supporting speech clarity, language development, fluency, and augmentative and alternative communication (AAC).",
+      "Our team works closely with families and other service providers as needed to support consistent communication at home, at school, and in the community.",
+      "We welcome OAP-funded families, privately insured clients, and self-pay clients."
     ],
-    ageGroup: "2 Years to 14 Years",
-    sessionFormat: "1:1 Clinical Speech & AAC Therapy",
-    duration: "45 to 60 Min Sessions",
-    clinicalLead: "Speech & Language Therapy Team (SLP)",
+    ageGroup: "2 to 14 years",
+    sessionFormat: "One-on-one clinical speech and AAC therapy",
+    duration: "45- to 60-minute sessions",
+    clinicalLead: "Speech and Language Therapy Team (SLP)",
     features: ["Speech & Language Team", "Language & Articulation Skills", "Combined SLP + ABA Methods"],
     whoNeedsThis: {
       subtitle: "Supporting meaningful communication skills through individualized care:",
       signs: [
         "Building clear speech sounds, pronunciation, and expressive vocabulary",
-        "Strengthening language comprehension and following spoken instructions",
-        "Supporting Alternative and Augmentative Communication (AAC) strategies",
+        "Strengthening language comprehension and the ability to follow spoken instructions",
+        "Supporting augmentative and alternative communication (AAC) strategies",
         "Developing social conversation, turn-taking, and functional communication"
       ]
     },
@@ -178,28 +179,28 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
       {
         stepNumber: "01",
         title: "Standardized SLP Assessment",
-        description: "Conducting clinical evaluation to identify specific speech, language, or articulation needs."
+        description: "A clinical evaluation to identify specific speech, language, or articulation needs."
       },
       {
         stepNumber: "02",
         title: "Customized Therapy Plan",
-        description: "Designing play-infused speech exercises tailored to your child's communication level."
+        description: "Designing play-based speech exercises matched to your child's communication level."
       },
       {
         stepNumber: "03",
         title: "Interactive Therapy Sessions",
-        description: "Engaging in 1:1 sessions using toys, games, and speech tools for natural learning."
+        description: "One-on-one sessions using toys, games, and speech tools for natural learning."
       },
       {
         stepNumber: "04",
-        title: "Home Carryover Guidance",
-        description: "Providing parents with practical speech exercises to practice at home every day."
+        title: "Home Practice Guidance",
+        description: "Giving parents practical speech exercises to use at home every day."
       }
     ],
     faqs: [
       {
         question: "Who leads the Speech Therapy sessions?",
-        answer: "Sessions are led by our Registered Speech and Language Pathologist (SLP), April Adebayo."
+        answer: "Sessions are led by our Registered Speech and Language Pathologist (SLP) team."
       },
       {
         question: "Is Speech Therapy covered by OAP funding?",
@@ -211,7 +212,7 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
   "occupational-therapy": {
     id: "occupational-therapy",
     title: "Occupational Therapy (OT)",
-    tagline: "Building fine and gross motor skills, sensory regulation, and daily living independence.",
+    tagline: "Building fine and gross motor skills, sensory regulation, and independence in daily living.",
     badge: "Motor & Sensory",
     badgeBg: "bg-indigo-600",
     iconBg: "bg-indigo-600",
@@ -220,22 +221,23 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
     image: "/gallery_sensory_gym.jpg",
     heroImage: "/gallery_sensory_gym.jpg",
     shortDescription:
-      "Tailored occupational therapy focusing on fine & gross motor skills, sensory regulation, core strength, handwriting, and building essential daily living independence.",
+      "Customized occupational therapy focused on fine and gross motor skills, sensory regulation, core strength, handwriting, and essential independence in daily living.",
     overviewParagraphs: [
-      "After a comprehensive assessment, our Registered Occupational Therapist, Saghar Baqizada, tailors services to help your child build essential life skills.",
-      "We focus on developing fine motor and gross motor skills, enhancing sensory regulation, strengthening core muscles, and fostering independence in daily activities. Through play-based and evidence-based strategies, we create a supportive environment where your child can thrive.",
-      "Whether it's improving handwriting, coordination, or self-care routines, we are here to support every step of their journey. Our goal is to empower children with the tools they need to navigate their world with confidence. (Covered with OAP funding)."
+      "Our Occupational Therapy (OT) program helps children ages 2 to 14 build essential motor, sensory, and everyday life skills through individualized, client-centered care.",
+      "Led by Registered Occupational Therapist Saghar Baqizada, sessions focus on fine and gross motor coordination, sensory regulation, core strength, handwriting, and practical self-care routines.",
+      "We collaborate with families, schools, and other service providers as needed so skills carry over naturally into daily life.",
+      "We welcome OAP-funded families, privately insured clients, and self-pay clients."
     ],
-    ageGroup: "Children & Youth",
-    sessionFormat: "1:1 Sensory Gym & OT Clinical Sessions",
-    duration: "45 to 60 Min Sessions",
+    ageGroup: "2 to 14 years",
+    sessionFormat: "One-on-one sensory gym and OT sessions",
+    duration: "45- to 60-minute sessions",
     clinicalLead: "Saghar Baqizada (Registered Occupational Therapist)",
-    features: ["Registered OT Lead", "Sensory Regulation", "Fine & Gross Motor Skills"],
+    features: ["Registered OT", "Sensory Regulation", "Fine & Gross Motor Skills"],
     whoNeedsThis: {
       subtitle: "Supporting motor, sensory, and daily independence goals through individualized care:",
       signs: [
         "Sensory processing support for sound, textures, movement, and focus",
-        "Fine motor skills including pencil grasp, cutting, and buttoning",
+        "Fine motor skills, including pencil grip, cutting, and buttoning",
         "Gross motor strength, balance, and physical coordination",
         "Independent self-care routines and emotional self-regulation strategies"
       ]
@@ -267,17 +269,17 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
       {
         stepNumber: "02",
         title: "Sensory & Motor Roadmap",
-        description: "Crafting an individualized plan incorporating sensory integration and motor goals."
+        description: "Creating an individualized plan with sensory integration and motor goals."
       },
       {
         stepNumber: "03",
         title: "Sensory Gym & Play Sessions",
-        description: "Executing fun, movement-filled sessions in our state-of-the-art indoor sensory gym."
+        description: "Fun, movement-filled sessions in our state-of-the-art indoor sensory gym."
       },
       {
         stepNumber: "04",
         title: "Home & School Integration",
-        description: "Equipping parents and teachers with sensory strategies for home and classroom success."
+        description: "Equipping parents and teachers with sensory strategies for success at home and in the classroom."
       }
     ],
     faqs: [
@@ -295,7 +297,7 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
   "life-skills": {
     id: "life-skills",
     title: "Life Skills & Group Programs",
-    tagline: "Small social groups, community engagement, and practical daily life skills for ages 2–14.",
+    tagline: "Small group activities, opportunities for social interaction, and practical daily living skills for children ages 2–14.",
     badge: "Ages 2–14 & Groups",
     badgeBg: "bg-purple-600",
     iconBg: "bg-purple-600",
@@ -304,29 +306,29 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
     image: "/gallery_group_play.jpg",
     heroImage: "/gallery_group_play.jpg",
     shortDescription:
-      "Level-based small groups and community engagement for ages 2–14, building everyday independence in meal preparation, cooking, laundry, locks, money skills, and public transit.",
+      "Level-based small groups and community outings for ages 2–14 that build everyday independence in meal prep, cooking, laundry, locks, money skills, and public transit.",
     overviewParagraphs: [
-      "Our Life Skills & Group Programs help clients aged 2 to 14 build practical everyday independence through structured, supportive instruction tailored to each participant's current skill level.",
-      "Participants practice essential daily routines including meal preparation, basic cooking, doing laundry, safely opening and closing locks, understanding numbers and handling money, and taking public transit with confidence.",
-      "Small group sessions and guided community engagement activities give learners real-world opportunities to practice social communication, teamwork, and everyday problem solving alongside compatible peers.",
-      "All group placements are organized by developmental and functional level rather than strict age, and both funded (OAP / private insurance) and out-of-pocket clients are welcome."
+      "Our Life Skills & Group Programs help children ages 2 to 14 build practical everyday independence through structured instruction matched to each participant's current skill level.",
+      "Participants practice essential life skills, including meal prep, basic cooking, laundry, household safety, understanding numbers and money, using public transportation, and basic social manners such as greetings, polite communication, taking turns, and respecting others.",
+      "Small group sessions are organized by skill level rather than strictly by age, along with guided community activities that build real-world confidence.",
+      "We welcome OAP-funded families, privately insured clients, and self-pay clients."
     ],
-    ageGroup: "Ages 2 to 14",
-    sessionFormat: "Small Group & Community Engagement",
-    duration: "Based on Program Selection",
-    clinicalLead: "RBA & Senior Behaviour Technician Team",
+    ageGroup: "2 to 14 years",
+    sessionFormat: "Small group and community engagement",
+    duration: "Depends on the program selected",
+    clinicalLead: "RBA and Senior Behavior Technician Team",
     features: [
-      "Ages 2–14 Small Group Focus",
+      "Small Group Focus for Ages 2–14",
       "Community Engagement",
       "Cooking, Laundry & Transit Skills"
     ],
     whoNeedsThis: {
-      subtitle: "Key everyday independence and social skills covered in this program:",
+      subtitle: "Supporting practical independence and social confidence for ages 2 to 14:",
       signs: [
-        "Meal preparation, safe kitchen habits, and basic cooking skills",
-        "Laundry routines, opening and closing door locks, and household organization",
-        "Understanding numbers, making purchases, and practical money handling",
-        "Taking public transit safely and small group community engagement"
+        "Meal prep, safe kitchen habits, and basic cooking skills",
+        "Laundry routines, locking and unlocking doors, and household organization",
+        "Understanding numbers, making purchases, and handling money",
+        "Riding public transit safely and small group community engagement"
       ]
     },
     keyBenefits: [
@@ -344,39 +346,39 @@ export const SERVICES_DATA: Record<string, ServiceDetail> = {
       },
       {
         title: "OAP & Flexible Access",
-        description: "Available for OAP funded, privately insured, and out-of-pocket clients."
+        description: "Available for OAP funded, privately insured, and self-pay clients."
       }
     ],
     clinicalProcess: [
       {
         stepNumber: "01",
-        title: "Functional Skill Intake",
-        description: "Reviewing current independence skills, comfort level, and communication goals."
+        title: "Independence Assessment",
+        description: "Evaluating current self-help, community, and career-readiness skills."
       },
       {
         stepNumber: "02",
-        title: "Level-Based Small Group Match",
-        description: "Placing each client into a small group aligned with their abilities and goals."
+        title: "Personalized Life Roadmap",
+        description: "Setting concrete goals for transit, meal prep, budgeting, and self-advocacy."
       },
       {
         stepNumber: "03",
-        title: "Hands-On Skills & Community Practice",
-        description: "Guided instruction in cooking, laundry, money skills, locks, and transit."
+        title: "Hands-On Community Practice",
+        description: "Practicing real-world skills directly in community and workshop settings."
       },
       {
         stepNumber: "04",
-        title: "Everyday Independence Growth",
-        description: "Reinforcing practical habits across home, school, and community environments."
+        title: "Transition & Goal Mastery",
+        description: "Reviewing independence milestones as participants transition to school, work, or daily living."
       }
     ],
     faqs: [
       {
         question: "What practical skills are covered in Life Skills & Group Programs?",
-        answer: "Sessions focus on everyday independence for ages 2 to 14, including meal preparation, basic cooking, laundry, opening and closing locks, money and number awareness, public transit skills, and small group social interaction."
+        answer: "For ages 2–14, we focus on meal prep, basic cooking, laundry, door locks, money and number awareness, public transit skills, and small group social interaction."
       },
       {
         question: "How are small groups organized?",
-        answer: "Participants are grouped by current skill level and learning goals rather than solely by age, allowing everyone to progress comfortably."
+        answer: "Participants are grouped by current skill level and learning goals rather than solely by age."
       }
     ]
   }

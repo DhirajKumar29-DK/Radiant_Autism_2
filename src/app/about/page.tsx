@@ -145,7 +145,7 @@ export default async function AboutPage() {
             href="/contact"
             className="inline-flex items-center gap-2 px-9 py-4 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-extrabold text-sm shadow-xl shadow-[#233F8C]/25 transition-all group"
           >
-            <span>Schedule A Visit To Our Center</span>
+            <span>Schedule a Visit to Our Center</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </Link>
         </div>

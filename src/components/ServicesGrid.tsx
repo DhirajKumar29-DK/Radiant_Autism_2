@@ -37,16 +37,16 @@ const DEFAULT_SERVICES = [
     image: "/hero_child_therapy.jpg",
     imgAlt: "ABA Therapy session",
     description:
-      "Evidence-based Applied Behaviour Analysis (ABA) targeting functional communication, positive reinforcement, social skills, self-help, and individualized goals for ages 2 years to 14 years.",
+      "Evidence-based Applied Behavior Analysis (ABA) focused on functional communication, positive reinforcement, social skills, self-help, and individualized goals for ages 2 to 14.",
     features: [
-      "RBA Supervised Clinical Care",
-      "Ages 2 Years to 14 Years",
-      "OAP & Out-of-Pocket Options",
+      "RBA-supervised clinical care",
+      "Ages 2 to 14",
+      "OAP and out-of-pocket options",
     ],
   },
   {
     id: "speech-therapy",
-    title: "Speech and Language Service (SLP)",
+    title: "Speech and Language Services (SLP)",
     badge: "Communication Care",
     badgeBg: "bg-teal-600",
     iconBg: "bg-teal-600",
@@ -55,11 +55,11 @@ const DEFAULT_SERVICES = [
     image: "/hero_speech_therapy.jpg",
     imgAlt: "Speech and language therapy session",
     description:
-      "Comprehensive Speech-Language Pathology (SLP) assessments and individualized therapy targeting verbal articulation, early vocalizations, receptive language, and alternative communication (AAC).",
+      "Comprehensive Speech-Language Pathology (SLP) assessments and individualized therapy targeting speech articulation, early vocalizations, receptive language, and augmentative and alternative communication (AAC).",
     features: [
-      "Registered SLP Clinical Lead",
-      "Language & Articulation Skills",
-      "Combined SLP + ABA Methods",
+      "Registered SLP clinical lead",
+      "Language and articulation skills",
+      "Combined SLP + ABA methods",
     ],
   },
   {
@@ -73,11 +73,11 @@ const DEFAULT_SERVICES = [
     image: "/gallery_sensory_gym.jpg",
     imgAlt: "Sensory gym occupational therapy",
     description:
-      "Targeted occupational therapy directly addressing fine and gross motor development, sensory regulation, core coordination, handwriting, and essential daily living independence.",
+      "Targeted occupational therapy that addresses fine and gross motor development, sensory regulation, core coordination, handwriting, and essential independence in daily living.",
     features: [
-      "Fine & Gross Motor Skills",
-      "Sensory Processing & Regulation",
-      "Daily Living Independence",
+      "Fine and gross motor skills",
+      "Sensory processing and regulation",
+      "Daily living independence",
     ],
   },
   {
@@ -91,11 +91,11 @@ const DEFAULT_SERVICES = [
     image: "/gallery_group_play.jpg",
     imgAlt: "Life skills and small group community engagement session",
     description:
-      "Level-based small groups and community engagement for ages 2–14, building everyday independence in meal preparation, cooking, laundry, locks, money awareness, and public transit.",
+      "Level-based small groups and community outings for ages 2–14 that build everyday independence in meal prep, cooking, laundry, locks, money awareness, and public transit.",
     features: [
-      "Ages 2–14 Small Group Focus",
-      "Community Engagement",
-      "Practical Daily Living Skills",
+      "Small group focus for ages 2–14",
+      "Community engagement",
+      "Practical daily living skills",
     ],
   },
 ];
@@ -195,7 +195,7 @@ export default function ServicesGrid({
           <SectionHeading
             badgeText="OUR CORE PROGRAMS"
             title="Evidence-Based Clinical Services"
-            subtitle="Explore our clinical offerings designed to empower communication, motor independence, and social confidence."
+            subtitle="Explore our programs designed to build communication, motor independence, and social confidence."
             align="center"
           />
         </ScrollReveal>

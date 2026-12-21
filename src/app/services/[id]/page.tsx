@@ -145,7 +145,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                       <Users className="w-5 h-5" />
                     </div>
                     <div>
-                      <span className="text-[11px] font-extrabold uppercase text-slate-500 tracking-wider block">Target Age Group</span>
+                      <span className="text-[11px] font-extrabold uppercase text-slate-500 tracking-wider block">Age Group</span>
                       <span className="text-sm font-black text-slate-900">{service.ageGroup}</span>
                     </div>
                   </div>
@@ -309,7 +309,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                               : "OUR PROGRAM APPROACH"}
                     </span>
                     <h3 className="text-xl sm:text-2xl font-black text-slate-900 leading-snug">
-                      Some of the Areas Covered
+                      Some of the Areas We Cover
                     </h3>
                     <p className="text-xs text-slate-600 font-medium">
                       {service.whoNeedsThis.subtitle}
@@ -348,8 +348,8 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
             <SectionHeading
               badgeText="Our Process"
               badgeVariant="blue"
-              title="Our Step-By-Step Process"
-              subtitle="A structured, transparent clinical roadmap from initial diagnostic intake to independent milestone mastery."
+              title="Our Step-by-Step Process"
+              subtitle="A clear, structured clinical roadmap from the initial diagnostic intake to independent mastery of milestones."
             />
           </ScrollReveal>
 
@@ -418,7 +418,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
           <div className="flex items-center justify-between mb-8">
             <div>
               <h3 className="text-xl sm:text-2xl font-black text-slate-900">Explore Other Therapy Services</h3>
-              <p className="text-xs text-slate-500 font-medium mt-0.5">Comprehensive clinical programs personalized for developmental milestones.</p>
+              <p className="text-xs text-slate-500 font-medium mt-0.5">Comprehensive clinical programs tailored to developmental milestones.</p>
             </div>
             <Link href="/services" className="text-xs font-extrabold text-blue-600 hover:text-blue-800 transition-colors flex items-center gap-1 group">
               <span>View All Services</span>
@@ -445,7 +445,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                   </p>
                 </div>
                 <div className="pt-4 flex items-center gap-1 text-xs font-bold text-blue-600 group-hover:text-blue-700">
-                  <span>Explore Detail</span>
+                  <span>Explore Details</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                 </div>
               </Link>

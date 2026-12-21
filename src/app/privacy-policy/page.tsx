@@ -17,7 +17,7 @@ const PRIVACY_SECTIONS: LegalSection[] = [
     number: "01",
     title: "Our Privacy Commitment & Ontario Regulatory Framework (PHIPA & PIPEDA)",
     paragraphs: [
-      "Radiant Autism Center ('we', 'our', 'the Center'), located in Courtice, Ontario, Canada, is dedicated to safeguarding the confidentiality, dignity, and security of the families and children we serve.",
+      "Radiant Autism Center ('we,' 'our,' 'the Center'), located in Courtice, Ontario, Canada, is dedicated to protecting the confidentiality, dignity, and security of the families and children we serve.",
       "As a developmental and behavioral therapy center operating in Ontario, our handling of clinical client records and Personal Health Information (PHI) is governed by Ontario's Personal Health Information Protection Act, 2004 (PHIPA). General website interactions, appointment inquiries, and administrative records are governed by Canada's Personal Information Protection and Electronic Documents Act (PIPEDA).",
     ],
     callout: {
@@ -34,9 +34,9 @@ const PRIVACY_SECTIONS: LegalSection[] = [
       "We limit data collection to the minimum information reasonably necessary to respond to inquiries, schedule assessments, deliver therapy services, and comply with clinical regulations in Ontario:",
     ],
     bullets: [
-      "Website Consultation & Booking Inquiries: Parent or legal guardian full name, email address, phone number, selected service interest (e.g., ABA, SLP, OT, Life Skills), preferred consultation date/time, and optional introductory notes submitted via our online booking form.",
-      "Personal Health Information (PHI) Collected During Formal Clinical Intake: Autism Spectrum Disorder (ASD) or neurodevelopmental diagnostic reports, medical referrals, developmental histories, VB-MAPP / ABLLS-R baseline evaluations, clinical progress data, and Ontario Autism Program (OAP) funding documentation. Clinical records are collected separately after formal parent/guardian consent—not through public website browsing.",
-      "Technical & Essential Website Data: Standard server logs and security session tokens required to operate our website safely and deliver requested page performance. Website analytics are never merged with confidential clinical health files.",
+      "Website Consultation & Booking Inquiries: Parent or legal guardian's full name, email address, phone number, selected service of interest (e.g., ABA, SLP, OT, Life Skills), preferred consultation date and time, and optional introductory notes submitted through our online booking form.",
+      "Personal Health Information (PHI) Collected During Formal Clinical Intake: Autism Spectrum Disorder (ASD) or neurodevelopmental diagnostic reports, medical referrals, developmental histories, VB-MAPP / ABLLS-R baseline evaluations, clinical progress data, and Ontario Autism Program (OAP) funding documentation. Clinical records are collected separately after formal parent or guardian consent, not through public website browsing.",
+      "Technical & Essential Website Data: Standard server logs and security session tokens required to operate our website safely and deliver the requested page performance. Website analytics are never merged with confidential clinical health files.",
     ],
   },
   {
@@ -44,12 +44,12 @@ const PRIVACY_SECTIONS: LegalSection[] = [
     number: "03",
     title: "How We Use Information & Ontario Autism Program (OAP) Sharing",
     paragraphs: [
-      "Information shared with Radiant Autism Center is used strictly to evaluate client support needs, schedule intake consultations, formulate RBA-supervised service plans, coordinate care as needed, and administer funding or billing.",
+      "Information shared with Radiant Autism Center is used strictly to evaluate client support needs, schedule intake consultations, develop RBA-supervised service plans, coordinate care as needed, and administer funding or billing.",
     ],
     bullets: [
       "Explicit Consent for OAP & Insurance Coordination: Treatment summaries, attendance verifications, or invoices are shared with AccessOAP, the Ministry of Children, Community and Social Services (MCCSS), extended health insurance providers, family physicians, or schools ONLY with the explicit written consent of a parent or legal guardian.",
       "No Selling or Commercial Sharing: We never sell, rent, or trade parent, guardian, or child information to third-party marketers or unrelated entities.",
-      "Legal & Safety Exceptions Under PHIPA: Disclosure without prior consent occurs strictly where mandated by Ontario law (such as statutory child protection obligations or imminent risk of serious bodily harm).",
+      "Legal & Safety Exceptions Under PHIPA: Disclosure without prior consent occurs strictly where required by Ontario law (such as statutory child protection obligations or imminent risk of serious bodily harm).",
     ],
   },
   {
@@ -57,7 +57,7 @@ const PRIVACY_SECTIONS: LegalSection[] = [
     number: "04",
     title: "Children's Privacy & Authorized Substitute Decision-Makers",
     paragraphs: [
-      "Our digital booking forms and inquiry tools are intended exclusively for parents, legal guardians, or authorized Substitute Decision-Makers aged 18 or older under Ontario law.",
+      "Our digital booking forms and inquiry tools are intended exclusively for parents, legal guardians, or authorized Substitute Decision-Makers age 18 or older under Ontario law.",
       "Clinical photographs or session media are never published in our gallery or promotional materials without separate, explicit written parental consent.",
     ],
   },
@@ -68,7 +68,7 @@ const PRIVACY_SECTIONS: LegalSection[] = [
     bullets: [
       "Technical & Administrative Safeguards: Our website enforces HTTPS/TLS encryption in transit, restricted role-based access in our clinical administration portal, and strict staff confidentiality training.",
       "Retention & Secure Disposal: Client personal and clinical information is kept secure and confidential at all times, and is safely destroyed once services are completed and records are no longer required under applicable legal obligations.",
-      "CASL Compliance: In compliance with Canada's Anti-Spam Legislation (CASL), we communicate regarding appointment confirmations, clinical care updates, or resources you explicitly request, and honor opt-out requests promptly.",
+      "CASL Compliance: In compliance with Canada's Anti-Spam Legislation (CASL), we communicate about appointment confirmations, clinical care updates, or resources you explicitly request, and we honor opt-out requests promptly.",
     ],
   },
   {
@@ -93,7 +93,7 @@ export default function PrivacyPolicyPage() {
       activeSlug="privacy-policy"
       badge="PHIPA & PIPEDA Privacy Compliance"
       title="Privacy Policy"
-      subtitle="How Radiant Autism Center collects, safeguards, and respects your family's contact details and Personal Health Information (PHI) in Courtice, Ontario."
+      subtitle="How Radiant Autism Center in Courtice, Ontario collects, protects, and respects your family's contact details and Personal Health Information (PHI)."
       lastUpdated="December 2026"
       sections={PRIVACY_SECTIONS}
     />

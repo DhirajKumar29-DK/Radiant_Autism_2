@@ -116,7 +116,7 @@ export default function AboutSection({ initialData }: { initialData?: AboutData 
                   </div>
                   <div>
                     <h5 className="font-bold text-xs text-slate-900">100% Client-Centered Care</h5>
-                    <p className="text-[11px] text-slate-500">Client dignity & safety first</p>
+                    <p className="text-[11px] text-slate-500">Your child&apos;s dignity and safety come first</p>
                   </div>
                 </div>
               </div>
@@ -165,7 +165,7 @@ export default function AboutSection({ initialData }: { initialData?: AboutData 
                     href="/contact"
                     className="px-6 py-3 rounded-2xl bg-white hover:bg-slate-100 text-slate-800 font-bold text-sm border border-slate-200 shadow-xs transition-all"
                   >
-                    Schedule Facility Tour
+                    Schedule a Facility Tour
                   </Link>
                 </div>
               </div>

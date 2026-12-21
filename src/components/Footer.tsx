@@ -24,7 +24,7 @@ export default function Footer() {
 
   const serviceLinks = [
     { name: "ABA Therapy (Applied Behavior Analysis)", path: "/services/aba-therapy" },
-    { name: "Speech and Language Service (SLP)", path: "/services/speech-therapy" },
+    { name: "Speech and Language Services (SLP)", path: "/services/speech-therapy" },
     { name: "Occupational Therapy (OT)", path: "/services/occupational-therapy" },
     { name: "Life Skills & Group Programs", path: "/services/life-skills" },
   ];
@@ -76,12 +76,12 @@ export default function Footer() {
                 />
               </Link>
               <p className="text-slate-200/90 text-sm leading-relaxed">
-                Empowering children with autism and determination through compassionate, evidence-based ABA, speech, and occupational therapy supervised by Registered Behaviour Analysts (RBA, Ontario).
+                Empowering children with autism and diverse abilities through compassionate, evidence-based ABA, speech, and occupational therapy, supervised by Registered Behaviour Analysts (RBA, Ontario).
               </p>
               <div className="pt-1 flex flex-wrap items-center gap-3">
                 <span className="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-400/35 flex items-center gap-1.5">
                   <ShieldCheck className="w-3.5 h-3.5" />
-                  OAP Covered Services
+                  OAP-Covered Services
                 </span>
                 <SocialIcons size="md" />
               </div>

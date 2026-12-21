@@ -89,17 +89,17 @@ export default async function ServicesPage() {
                 Personalized Care Assessment
               </span>
               <h3 className="text-2xl sm:text-3xl font-black tracking-tight">
-                Not sure which clinical therapy fits your child?
+                Not sure which therapy is right for your child?
               </h3>
               <p className="text-slate-300 text-xs sm:text-sm font-medium max-w-xl">
-                Our registered clinical team will conduct a comprehensive initial intake and create a milestone roadmap.
+                Our registered clinical team will complete a comprehensive initial intake and create a milestone roadmap.
               </p>
             </div>
             <Link
               href="/contact"
               className="px-8 py-3.5 rounded-2xl bg-[#233F8C] hover:bg-[#1a3070] text-white font-black text-xs uppercase tracking-wider shadow-lg transition-all shrink-0 cursor-pointer"
             >
-              Book An Intake Consultation
+              Book an Intake Consultation
             </Link>
           </div>
         </section>

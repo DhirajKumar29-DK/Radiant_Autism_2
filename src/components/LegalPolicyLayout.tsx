@@ -228,13 +228,13 @@ export default function LegalPolicyLayout({
           <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
             <div className="md:col-span-7 space-y-3">
               <span className="inline-block px-3 py-1 rounded-full bg-[#233F8C] text-white border border-white/25 text-[11px] font-black uppercase tracking-wider">
-                Radiant Autism Center — Care & Compliance Desk
+                Radiant Autism Center: Care & Compliance Desk
               </span>
               <h3 className="text-2xl font-black tracking-tight">
                 Questions About Our Policies or Your Family&apos;s Privacy?
               </h3>
               <p className="text-slate-300 text-sm leading-relaxed">
-                Reach out to our clinical administration team in Courtice, Ontario for privacy requests, OAP billing clarification, or appointment scheduling assistance.
+                Contact our clinical administration team in Courtice, Ontario for privacy requests, OAP billing questions, or help scheduling an appointment.
               </p>
               <div className="flex flex-wrap gap-4 pt-2 text-xs sm:text-sm text-slate-200">
                 <a
